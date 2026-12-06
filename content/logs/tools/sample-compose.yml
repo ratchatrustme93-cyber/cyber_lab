@@ -1,0 +1,14 @@
+services:
+  web:
+    image: nginx:latest
+    ports: ["8080:80"]
+    environment: ["DB_PASSWORD=hunter2"]
+  agent:
+    image: myorg/agent:1.4.2
+    privileged: true
+    volumes: ["/var/run/docker.sock:/var/run/docker.sock"]
+  db:
+    image: postgres:17
+    user: "999:999"
+    cap_drop: [ALL]
+    ports: ["127.0.0.1:5432:5432"]

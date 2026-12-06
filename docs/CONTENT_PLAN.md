@@ -2,7 +2,7 @@
 
 อัปเดต: 2026-12-06 · ไฟล์นี้สร้างจากสถานะจริงของ `content/` · ผังบททั้งหมดอยู่ใน `content/modules.json`
 
-**ภาพรวม: เขียนแล้ว 103/221 บท (47%) · Lab 6 อัน · โมดูลเสร็จ 14/36**
+**ภาพรวม: เขียนแล้ว 132/221 บท (60%) · Lab 16 อัน · โมดูลเสร็จ 18/36**
 
 ## หลักการเขียนแต่ละบท
 - อ่านบทจริงใน PDF ก่อน แล้วเรียบเรียงเป็นไทย (ไม่คัดลอกยาว) ระบุแหล่งอ้างอิงท้ายบท
@@ -22,16 +22,16 @@
 | A6 | เว็บและฐานข้อมูลพื้นฐาน | เริ่มต้น | 5 | 5 | 0 | เสร็จ |
 | A7 | การเข้ารหัสลับพื้นฐาน (Cryptography) | กลาง | 5 | 5 | 0 | เสร็จ |
 | A8 | เตรียมห้อง Lab ของตัวเอง | เริ่มต้น | 5 | 5 | 0 | เสร็จ |
-| B1 | Hardening เซิร์ฟเวอร์ Linux | กลาง | 9 | 9 | 0 | เสร็จ |
-| B2 | Logging และการอ่าน Log | กลาง | 7 | 7 | 0 | เสร็จ |
-| B3 | Network Defense | สูง | 7 | 7 | 0 | เสร็จ |
-| B4 | Threat Intelligence และ IOC | สูง | 7 | 7 | 0 | เสร็จ |
-| B5 | Digital Forensics และ Incident Response | สูง | 8 | 8 | 0 | เสร็จ |
-| B6 | SIEM และ Detection Engineering | สูง | 8 | 8 | 0 | เสร็จ |
-| B7 | Windows Event Log และ AD ฝั่งป้องกัน | สูง | 0 | 6 | 0 | ยังไม่เริ่ม |
-| B8 | ป้องกันเว็บแอปและ Secure Coding | สูง | 0 | 8 | 0 | ยังไม่เริ่ม |
-| B9 | SOC Operations, Cloud และ Container | Pro | 0 | 8 | 0 | ยังไม่เริ่ม |
-| C1 | Recon และ Scanning | กลาง | 0 | 7 | 0 | ยังไม่เริ่ม |
+| B1 | Hardening เซิร์ฟเวอร์ Linux | กลาง | 9 | 9 | 1 | เสร็จ |
+| B2 | Logging และการอ่าน Log | กลาง | 7 | 7 | 1 | เสร็จ |
+| B3 | Network Defense | สูง | 7 | 7 | 1 | เสร็จ |
+| B4 | Threat Intelligence และ IOC | สูง | 7 | 7 | 1 | เสร็จ |
+| B5 | Digital Forensics และ Incident Response | สูง | 8 | 8 | 1 | เสร็จ |
+| B6 | SIEM และ Detection Engineering | สูง | 8 | 8 | 1 | เสร็จ |
+| B7 | Windows Event Log และ AD ฝั่งป้องกัน | สูง | 6 | 6 | 1 | เสร็จ |
+| B8 | ป้องกันเว็บแอปและ Secure Coding | สูง | 8 | 8 | 1 | เสร็จ |
+| B9 | SOC Operations, Cloud และ Container | Pro | 8 | 8 | 1 | เสร็จ |
+| C1 | Recon และ Scanning | กลาง | 7 | 7 | 0 | เสร็จ |
 | C2 | ช่องโหว่เว็บ (OWASP Top 10) | สูง | 0 | 10 | 0 | ยังไม่เริ่ม |
 | C3 | Exploitation และ Privilege Escalation บน Linux | สูง | 0 | 8 | 0 | ยังไม่เริ่ม |
 | C4 | เขียนเครื่องมือเอง | สูง | 0 | 6 | 0 | ยังไม่เริ่ม |

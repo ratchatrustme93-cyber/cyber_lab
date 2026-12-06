@@ -1,0 +1,18 @@
+# ข้อมูลสังเคราะห์สำหรับฝึก passive recon (โดเมน .test/.example เท่านั้น ไม่มีอยู่จริง)
+# ที่มาจำลอง: certificate transparency log + DNS ประวัติ + ประกาศงาน
+www.shop.example.test
+WWW.SHOP.EXAMPLE.TEST
+api.shop.example.test
+staging.shop.example.test
+dev-admin.shop.example.test
+mail.shop.example.test
+vpn.shop.example.test
+old-wiki.shop.example.test
+*.cdn.shop.example.test
+cdn1.shop.example.test
+cdn2.shop.example.test
+jira.shop.example.test
+api.shop.example.test
+git.shop.example.test
+backup.shop.example.test
+# ประกาศงาน: "ต้องการ DevOps ชำนาญ Jenkins 2.3, Tomcat 8.5, Oracle 11g" (บอก stack)

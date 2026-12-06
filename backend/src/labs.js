@@ -41,6 +41,9 @@ function check(st, g) {
   if (c.type === 'service') { const v = st.services.find((x) => x.name === c.name); return !!v && v.active === c.active && v.enabled === c.enabled }
   if (c.type === 'procGone') return !st.procs.some((p) => p.cmd.includes(c.name))
   if (c.type === 'noText') { const f = st.fs.get(c.path); return !!f && !String(f.content ?? '').includes(c.text) }
+  if (c.type === 'fileHas') { const f = st.fs.get(c.path); if (!f || f.type === 'd') return false; const t = String(f.content ?? ''); return c.all.every((r) => new RegExp(r).test(t)) }
+  if (c.type === 'fwBlocksOut') return st.net.fw.enabled && st.net.fw.rules.some((r) => r.act === 'deny' && r.dir === 'out' && r.who === c.ip)
+  if (c.type === 'fwBlocksIn') return st.net.fw.enabled && st.net.fw.rules.some((r) => r.act === 'deny' && r.dir === 'in' && r.from === c.ip)
   if (c.type === 'fwBlocks') return st.net.fw.enabled && st.net.fw.rules.some((r) => r.act === 'deny' && r.dir === 'out' && r.who === c.ip)
   if (c.type === 'fileLines') { const f = st.fs.get(c.path); if (!f || f.type === 'd') return false; const ls = String(f.content ?? '').split('\n').filter(Boolean); const re = new RegExp(c.re); return ls.length >= (c.min ?? 1) && ls.every((l) => re.test(l)) }
   if (c.type === 'upgraded') return st.upgradable.length === 0

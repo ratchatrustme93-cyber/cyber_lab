@@ -1,0 +1,214 @@
+{
+ "id": "A5-L01",
+ "module": "A5",
+ "level": "กลาง",
+ "minutes": 35,
+ "learner": "somchai",
+ "title": "อ่าน Windows Security Event Log: RDP ถูกเดารหัสแล้วมีคนสร้างบัญชีแอดมิน",
+ "story": "ทีม IT ส่งออก Windows Event Log ของเซิร์ฟเวอร์ไฟล์ WIN-FS01 มาเป็นไฟล์ CSV (/home/somchai/Security.csv) คอลัมน์: Time, EventID, Account, SourceIP, LogonType, Detail คุณยังไม่มี SIEM จึงใช้ awk, grep, sort, uniq ที่เรียนมาไล่หาสิ่งที่เกิดขึ้นช่วงตี 2 ข้อมูลเป็นข้อมูลจำลอง (IP ช่วงตัวอย่าง) EventID ที่ต้องจำ: 4624 login สำเร็จ · 4625 login ล้มเหลว · 4672 สิทธิ์พิเศษ · 4688 สร้างโปรเซส · 4720 สร้างบัญชี · 4732 เพิ่มเข้ากลุ่ม · 7045 ติดตั้งบริการ · 4698 สร้าง scheduled task · 1102 ล้าง audit log LogonType: 2 หน้าเครื่อง, 3 เครือข่าย, 10 RDP",
+ "host": "WIN-FS01",
+ "login": false,
+ "uptime": "1 day",
+ "nextPid": 7000,
+ "groups": {
+  "somchai": 1000,
+  "adm": 4
+ },
+ "users": {
+  "somchai": {
+   "uid": 1000,
+   "primary": "somchai",
+   "groups": [
+    "adm"
+   ],
+   "home": "/home/somchai"
+  }
+ },
+ "passwords": {
+  "root": "x"
+ },
+ "start": {
+  "user": "somchai",
+  "cwd": "/home/somchai"
+ },
+ "files": [
+  {
+   "path": "/home/somchai",
+   "type": "d",
+   "owner": "somchai",
+   "mode": "750"
+  },
+  {
+   "path": "/home/somchai/Security.csv",
+   "owner": "somchai",
+   "mode": "640",
+   "content": "Time,EventID,Account,SourceIP,LogonType,Detail\n2026-12-05 02:10:00,4625,administrator,198.51.100.7,3,Bad password\n2026-12-05 02:10:03,4625,administrator,198.51.100.7,3,Bad password\n2026-12-05 02:10:06,4625,administrator,198.51.100.7,3,Bad password\n2026-12-05 02:10:09,4625,administrator,198.51.100.7,3,Bad password\n2026-12-05 02:10:12,4625,administrator,198.51.100.7,3,Bad password\n2026-12-05 02:10:15,4625,administrator,198.51.100.7,3,Bad password\n2026-12-05 02:10:18,4625,administrator,198.51.100.7,3,Bad password\n2026-12-05 02:10:21,4625,administrator,198.51.100.7,3,Bad password\n2026-12-05 02:10:24,4625,administrator,198.51.100.7,3,Bad password\n2026-12-05 02:10:27,4625,administrator,198.51.100.7,3,Bad password\n2026-12-05 02:10:30,4625,administrator,198.51.100.7,3,Bad password\n2026-12-05 02:10:33,4625,administrator,198.51.100.7,3,Bad password\n2026-12-05 02:10:36,4625,administrator,198.51.100.7,3,Bad password\n2026-12-05 02:10:39,4625,administrator,198.51.100.7,3,Bad password\n2026-12-05 02:10:42,4625,administrator,198.51.100.7,3,Bad password\n2026-12-05 02:10:45,4625,administrator,198.51.100.7,3,Bad password\n2026-12-05 02:10:48,4625,administrator,198.51.100.7,3,Bad password\n2026-12-05 02:10:51,4625,administrator,198.51.100.7,3,Bad password\n2026-12-05 02:10:54,4625,administrator,198.51.100.7,3,Bad password\n2026-12-05 02:10:57,4625,administrator,198.51.100.7,3,Bad password\n2026-12-05 02:11:00,4625,it-admin,198.51.100.7,3,Bad password\n2026-12-05 02:11:04,4625,it-admin,198.51.100.7,3,Bad password\n2026-12-05 02:11:08,4625,it-admin,198.51.100.7,3,Bad password\n2026-12-05 02:11:12,4625,it-admin,198.51.100.7,3,Bad password\n2026-12-05 02:11:16,4625,it-admin,198.51.100.7,3,Bad password\n2026-12-05 02:11:20,4625,it-admin,198.51.100.7,3,Bad password\n2026-12-05 02:11:24,4625,it-admin,198.51.100.7,3,Bad password\n2026-12-05 02:11:28,4625,it-admin,198.51.100.7,3,Bad password\n2026-12-05 02:11:32,4625,it-admin,198.51.100.7,3,Bad password\n2026-12-05 02:11:36,4625,it-admin,198.51.100.7,3,Bad password\n2026-12-05 02:12:05,4625,it-admin,198.51.100.7,3,Bad password\n2026-12-05 02:12:31,4624,it-admin,198.51.100.7,10,Logon success (RDP)\n2026-12-05 02:12:31,4672,it-admin,-,0,Special privileges assigned\n2026-12-05 02:14:02,4688,it-admin,-,0,powershell.exe -nop -w hidden -enc SQBFAFgAIAAoAE4AZQB3AC0ATwBiAGoAZQBjAHQA...\n2026-12-05 02:15:40,4720,it-admin,-,0,User account created: support01\n2026-12-05 02:15:52,4732,it-admin,-,0,support01 added to group Administrators\n2026-12-05 02:17:08,7045,it-admin,-,0,Service installed: WinUpdateSvc C:\\ProgramData\\wus.exe\n2026-12-05 02:18:30,4698,it-admin,-,0,Scheduled task created: \\Microsoft\\Update\\Sync\n2026-12-05 02:20:03,1102,it-admin,-,0,The audit log was cleared\n2026-12-05 08:05:28,4624,somchai,10.0.0.21,2,Logon success\n2026-12-05 08:12:55,4624,malee,10.0.0.22,3,Logon success\n2026-12-05 08:19:35,4624,anan,10.0.0.23,2,Logon success\n2026-12-05 08:26:54,4624,somchai,10.0.0.21,3,Logon success\n2026-12-05 08:33:59,4624,malee,10.0.0.22,2,Logon success\n2026-12-05 08:50:12,4625,malee,10.0.0.22,2,Bad password\n2026-12-05 09:02:01,4688,somchai,-,0,C:\\Windows\\System32\\notepad.exe\n"
+  }
+ ],
+ "processes": [],
+ "services": [],
+ "journal": [],
+ "crontabs": {},
+ "goals": [
+  {
+   "id": "g1",
+   "text": "ดูหัวตารางและ 3 บรรทัดแรกของ Security.csv",
+   "check": {
+    "type": "ran",
+    "re": "^head\\s.*Security\\.csv"
+   },
+   "hints": [
+    "head -n 4 ไฟล์",
+    "ไฟล์อยู่ใน /home/somchai",
+    "head -n 4 Security.csv"
+   ]
+  },
+  {
+   "id": "q1",
+   "text": "คำถาม: มี event ทั้งหมดกี่บรรทัดข้อมูล (ไม่นับหัวตาราง)",
+   "check": {
+    "type": "answer",
+    "accept": [
+     "46"
+    ]
+   },
+   "hints": [
+    "wc -l นับรวมหัวตาราง",
+    "ต้องลบ 1",
+    "wc -l Security.csv แล้วลบหนึ่ง"
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "คำถาม: มี login ล้มเหลว (EventID 4625) กี่ครั้งรวม",
+   "check": {
+    "type": "answer",
+    "accept": [
+     "32"
+    ]
+   },
+   "hints": [
+    "คอลัมน์ 2 คือ EventID ใช้ -F, กับ awk",
+    "awk -F, '$2==4625' Security.csv | wc -l",
+    "awk -F, '$2==4625{n++} END{print n}' Security.csv"
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "คำถาม: IP ใดล้มเหลว (4625) มากที่สุด",
+   "check": {
+    "type": "answer",
+    "accept": [
+     "198.51.100.7"
+    ]
+   },
+   "hints": [
+    "คอลัมน์ 4 คือ SourceIP",
+    "กรอง 4625 แล้ว awk -F, '{print $4}' | sort | uniq -c | sort -rn",
+    "awk -F, '$2==4625{print $4}' Security.csv | sort | uniq -c | sort -rn | head"
+   ]
+  },
+  {
+   "id": "q4",
+   "text": "คำถาม: บัญชีใดถูกเดารหัสมากที่สุด (ชื่อบัญชีตัวพิมพ์เล็กตามไฟล์)",
+   "check": {
+    "type": "answer",
+    "accept": [
+     "administrator"
+    ]
+   },
+   "hints": [
+    "คอลัมน์ 3 คือ Account",
+    "ทำเหมือนข้อก่อนแต่พิมพ์ $3",
+    "awk -F, '$2==4625{print $3}' Security.csv | sort | uniq -c | sort -rn"
+   ]
+  },
+  {
+   "id": "q5",
+   "text": "คำถาม: บัญชีใดถูกเดาสำเร็จ (มี 4624 LogonType 10 = RDP จาก IP ผู้โจมตี)",
+   "check": {
+    "type": "answer",
+    "accept": [
+     "it-admin"
+    ]
+   },
+   "hints": [
+    "กรอง EventID 4624 และ LogonType (คอลัมน์ 5) = 10",
+    "awk -F, '$2==4624 && $5==10' Security.csv",
+    "ดูคอลัมน์ Account"
+   ]
+  },
+  {
+   "id": "q6",
+   "text": "คำถาม: บัญชีใหม่ที่ผู้โจมตีสร้างชื่ออะไร (EventID 4720)",
+   "check": {
+    "type": "answer",
+    "accept": [
+     "support01"
+    ]
+   },
+   "hints": [
+    "awk -F, '$2==4720' Security.csv",
+    "ชื่ออยู่คอลัมน์ Detail",
+    "support..."
+   ]
+  },
+  {
+   "id": "q7",
+   "text": "คำถาม: ผู้โจมตีติดตั้งบริการ (7045) ชื่ออะไร",
+   "check": {
+    "type": "answer",
+    "accept": [
+     "winupdatesvc"
+    ]
+   },
+   "hints": [
+    "awk -F, '$2==7045' Security.csv",
+    "ดูคอลัมน์ Detail",
+    "ชื่อหลอกให้เหมือนการอัปเดตของ Windows"
+   ]
+  },
+  {
+   "id": "g2",
+   "text": "เก็บไทม์ไลน์ของผู้โจมตีหลังเข้าได้: บันทึกทุกบรรทัดของบัญชี it-admin ที่ EventID ไม่ใช่ 4625 ลง /home/somchai/timeline.csv",
+   "check": {
+    "type": "fileLines",
+    "path": "/home/somchai/timeline.csv",
+    "re": ",it-admin,",
+    "min": 8
+   },
+   "hints": [
+    "awk -F, มี && และ != ได้",
+    "เงื่อนไข: $3==\"it-admin\" && $2!=4625",
+    "awk -F, '$3==\"it-admin\" && $2!=4625' Security.csv > timeline.csv"
+   ]
+  },
+  {
+   "id": "g3",
+   "text": "สรุปจำนวน event แยกตาม EventID (ภาพรวมของไฟล์)",
+   "check": {
+    "type": "ran",
+    "re": "awk\\s+.*\\$2.*\\|\\s*sort\\s*\\|\\s*uniq\\s+-c"
+   },
+   "hints": [
+    "แยกคอลัมน์ 2 ด้วย -F,",
+    "ต้อง sort ก่อน uniq -c",
+    "awk -F, '{print $2}' Security.csv | sort | uniq -c"
+   ]
+  },
+  {
+   "id": "g4",
+   "text": "หาเหตุการณ์ที่บอกว่าผู้โจมตีพยายามลบร่องรอย (EventID 1102)",
+   "check": {
+    "type": "ran",
+    "re": "1102"
+   },
+   "hints": [
+    "1102 = ล้าง audit log",
+    "awk -F, '$2==1102' Security.csv หรือ grep 1102",
+    "grep 1102 Security.csv"
+   ]
+  }
+ ],
+ "debrief": "สรุปไทม์ไลน์ (ตี 2): 02:10-02:12 ผู้โจมตี 198.51.100.7 เดารหัสผ่าน RDP กับ administrator (20 ครั้ง) และ it-admin (11 ครั้ง) → 02:12 เข้า it-admin ได้ (4624 type 10) → ได้สิทธิ์สูง (4672) → 02:14 รัน PowerShell แบบซ่อนหน้าต่างและเข้ารหัส (4688 -enc) → 02:15 สร้างบัญชี support01 และเพิ่มเข้า Administrators (4720, 4732) → 02:17 ติดตั้งบริการ WinUpdateSvc (7045) → 02:18 สร้าง scheduled task (4698) → 02:20 ล้าง audit log (1102) ตัวชี้วัดสำคัญ: ล้มเหลวจำนวนมากแล้วสำเร็จจาก IP เดียว, RDP จากอินเทอร์เน็ต, ชุด event สร้างบัญชี/เพิ่มกลุ่ม/บริการ/task หลังเข้าได้ ตอบสนอง: ตัด RDP จากอินเทอร์เน็ต (ใช้ VPN+MFA), ปิดบัญชี it-admin และ support01, หยุด/ลบบริการและ task, เก็บหลักฐานก่อนล้างเครื่อง, หมุนรหัสผ่านทุกบัญชีที่เกี่ยวข้อง, ตรวจ event 1102 ว่าส่ง log ไปเก็บส่วนกลางแล้วหรือยัง"
+}
