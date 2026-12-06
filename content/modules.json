@@ -1,0 +1,547 @@
+[
+ {
+  "id": "A1",
+  "phase": "A",
+  "title": "Linux Shell และสิทธิ์ไฟล์",
+  "level": "เริ่มต้น",
+  "summary": "ใช้เทอร์มินัลเป็น เข้าใจผู้ใช้ กลุ่ม สิทธิ์ไฟล์ — ฐานของทุกสายใน security",
+  "planned": [
+   "ใครเป็นเจ้าของอะไร — ผู้ใช้และกลุ่มใน Linux",
+   "อ่านสิทธิ์ไฟล์ให้ออก — rwx และเลข 755",
+   "เดินในระบบไฟล์: โครงสร้าง /etc /var /home /tmp และคำสั่ง ls cd pwd",
+   "จัดการไฟล์: cp mv rm mkdir และ wildcard",
+   "อ่านและค้นข้อความ: cat less head tail grep",
+   "Pipe และ Redirect: ต่อคำสั่งเป็นสายพาน",
+   "ค้นหาไฟล์ด้วย find และ locate",
+   "สิทธิ์พิเศษ SUID SGID Sticky bit และ umask",
+   "sudo, su และการจัดการผู้ใช้ (useradd, passwd)",
+   "ตัวแปรสภาพแวดล้อมและ PATH"
+  ]
+ },
+ {
+  "id": "A2",
+  "phase": "A",
+  "title": "Process, Service และ Log",
+  "level": "เริ่มต้น",
+  "summary": "โปรแกรมที่กำลังรัน บริการเบื้องหลัง และร่องรอยที่ระบบทิ้งไว้",
+  "planned": [
+   "Process คืออะไร: ps top kill และสัญญาณ (signal)",
+   "Service และ systemd: systemctl, unit file",
+   "Cron และงานตามเวลา (จุดซ่อนตัวยอดฮิต)",
+   "ระบบ Log ของ Linux: /var/log, rsyslog, journalctl",
+   "อ่าน auth.log: ใคร login เมื่อไหร่ ผิดกี่ครั้ง",
+   "จัดการแพ็กเกจและการอัปเดต apt/dnf",
+   "ดิสก์ พาร์ติชัน และ mount",
+   "เริ่มบูตถึง login: boot process ที่ผู้ป้องกันต้องรู้"
+  ]
+ },
+ {
+  "id": "A3",
+  "phase": "A",
+  "title": "เครือข่ายพื้นฐาน",
+  "level": "เริ่มต้น",
+  "summary": "IP, port, DNS, TCP/UDP, HTTP — ภาษาที่ทุกการโจมตีและการป้องกันใช้",
+  "planned": [
+   "โมเดล OSI และ TCP/IP แบบเข้าใจง่าย",
+   "IP address, subnet และ CIDR (คำนวณจริง)",
+   "MAC, ARP, switch และ router",
+   "TCP vs UDP: handshake 3 ทาง และ port",
+   "DNS: การแปลงชื่อ และทำไมถึงเป็นเป้าโจมตี",
+   "HTTP/HTTPS: request, response, header, cookie",
+   "เครื่องมือ: ip, ss, ping, traceroute, dig, curl",
+   "จับแพ็กเก็ตด้วย tcpdump และ Wireshark เบื้องต้น",
+   "Firewall พื้นฐาน: iptables / nftables / ufw",
+   "VPN, NAT และ proxy"
+  ]
+ },
+ {
+  "id": "A4",
+  "phase": "A",
+  "title": "Bash และ Python สำหรับ Automation",
+  "level": "กลาง",
+  "summary": "เขียนสคริปต์ช่วยงานซ้ำๆ — ทักษะที่แยกมือใหม่ออกจากมืออาชีพ",
+  "planned": [
+   "Bash script: ตัวแปร เงื่อนไข ลูป ฟังก์ชัน",
+   "จัดการข้อความ: awk, sed, cut, sort, uniq",
+   "Python พื้นฐานสำหรับสาย security",
+   "Python: อ่านไฟล์ log และสรุปผล",
+   "Python: socket และการเขียน port scanner ใน lab",
+   "Python: requests และการเรียก API",
+   "Regular Expression ที่ใช้งานจริง",
+   "เขียนเครื่องมือเล็กๆ ที่ใช้ได้จริง (log parser, IOC checker)"
+  ]
+ },
+ {
+  "id": "A5",
+  "phase": "A",
+  "title": "Windows และ Active Directory พื้นฐาน",
+  "level": "กลาง",
+  "summary": "ระบบที่องค์กรส่วนใหญ่ใช้ — เป้าหมายหลักของผู้โจมตี ไม่มีใน PDF เขียนจากความรู้ทั่วไป",
+  "planned": [
+   "โครงสร้าง Windows: registry, service, process",
+   "PowerShell พื้นฐานสำหรับ security",
+   "ผู้ใช้ กลุ่ม และสิทธิ์ใน Windows (NTFS, UAC)",
+   "Active Directory: domain, OU, GPO",
+   "Kerberos และ NTLM แบบเข้าใจง่าย",
+   "Windows Event Log: ID สำคัญที่ต้องจำ"
+  ]
+ },
+ {
+  "id": "A6",
+  "phase": "A",
+  "title": "เว็บและฐานข้อมูลพื้นฐาน",
+  "level": "เริ่มต้น",
+  "summary": "เข้าใจว่าเว็บทำงานอย่างไรก่อนจะโจมตีหรือป้องกัน",
+  "planned": [
+   "HTML, JavaScript และเบราว์เซอร์ทำงานอย่างไร",
+   "Session, cookie และ authentication ของเว็บ",
+   "SQL พื้นฐานและโครงสร้างฐานข้อมูล",
+   "REST API และ JSON",
+   "Web server: nginx/Apache และ log ของมัน"
+  ]
+ },
+ {
+  "id": "A7",
+  "phase": "A",
+  "title": "การเข้ารหัสลับพื้นฐาน (Cryptography)",
+  "level": "กลาง",
+  "summary": "Hash, encryption, certificate — ใช้ถูกและใช้ผิดต่างกันอย่างไร",
+  "planned": [
+   "Hash vs Encryption vs Encoding",
+   "Symmetric และ asymmetric encryption",
+   "TLS และ certificate: HTTPS ทำงานอย่างไร",
+   "การเก็บรหัสผ่านที่ถูกต้อง (salt, bcrypt, scrypt)",
+   "SSH key และ GPG"
+  ]
+ },
+ {
+  "id": "A8",
+  "phase": "A",
+  "title": "เตรียมห้อง Lab ของตัวเอง",
+  "level": "เริ่มต้น",
+  "summary": "สร้างพื้นที่ฝึกที่ปลอดภัยและถูกกฎหมาย",
+  "planned": [
+   "หลักจริยธรรมและกฎหมายสาย security (ฝึกเฉพาะระบบของตัวเอง)",
+   "VirtualBox/KVM: สร้าง VM และ snapshot",
+   "Docker พื้นฐาน และเครือข่ายแยกวง (isolated)",
+   "ติดตั้ง Kali และเครื่องเป้าหมายใน lab",
+   "จดบันทึกและทำ checklist แบบมืออาชีพ"
+  ]
+ },
+ {
+  "id": "B1",
+  "phase": "B",
+  "title": "Hardening เซิร์ฟเวอร์ Linux",
+  "level": "กลาง",
+  "summary": "ทำให้เครื่องแข็งแรง: SSH, user, sudo, firewall, auditd",
+  "planned": [
+   "หลักการ Hardening และ CIS Benchmark",
+   "ล็อกบัญชีและนโยบายรหัสผ่าน (PAM)",
+   "SSH แข็งแรง: key, ปิด root, fail2ban",
+   "sudo และ least privilege",
+   "Firewall ฝั่ง host และปิด service ที่ไม่ใช้",
+   "Auditd: ตรวจจับการแก้ไขไฟล์สำคัญ",
+   "SELinux และ AppArmor",
+   "เข้ารหัสดิสก์และ backup ที่กู้คืนได้",
+   "สแกนช่องโหว่ตัวเองด้วย Lynis/OpenSCAP"
+  ]
+ },
+ {
+  "id": "B2",
+  "phase": "B",
+  "title": "Logging และการอ่าน Log",
+  "level": "กลาง",
+  "summary": "หาเหตุการณ์ผิดปกติจาก log — ทักษะแกนของ SOC",
+  "planned": [
+   "ทำไม log ถึงสำคัญ และ log อะไรควรเก็บ",
+   "อ่าน auth.log และตรวจ brute force",
+   "อ่าน web access log: หา SQLi, scanner, webshell",
+   "Log ของ DNS และ firewall",
+   "รวม log ศูนย์กลาง (rsyslog, Filebeat)",
+   "Timeline: เรียงเหตุการณ์ข้ามหลายแหล่ง",
+   "Log tampering: ผู้โจมตีลบร่องรอยอย่างไร"
+  ]
+ },
+ {
+  "id": "B3",
+  "phase": "B",
+  "title": "Network Defense",
+  "level": "สูง",
+  "summary": "segmentation, IDS/IPS, การออกแบบเครือข่ายที่ปลอดภัย",
+  "planned": [
+   "แบ่งโซนเครือข่าย: DMZ, VLAN, zero trust",
+   "IDS/IPS: Suricata และ Snort",
+   "เขียน rule ตรวจจับของ Suricata",
+   "วิเคราะห์ traffic ด้วย Wireshark/Zeek",
+   "ตรวจจับ scanning, beaconing และ data exfiltration",
+   "ป้องกัน DNS, ARP spoofing, DDoS",
+   "NAC, 802.1X และ VPN ที่ปลอดภัย"
+  ]
+ },
+ {
+  "id": "B4",
+  "phase": "B",
+  "title": "Threat Intelligence และ IOC",
+  "level": "สูง",
+  "summary": "รู้จักศัตรูและร่องรอยของมัน",
+  "planned": [
+   "Threat intel คืออะไร: strategic, tactical, operational",
+   "IOC vs TTP: ชนิดของหลักฐาน",
+   "Pyramid of Pain",
+   "แหล่งข้อมูล: MISP, OTX, VirusTotal (และข้อควรระวัง)",
+   "Visual threat intelligence: วิเคราะห์และนำเสนอภาพ",
+   "OSINT สำหรับฝ่ายป้องกัน",
+   "เปลี่ยน intel เป็น detection ที่ใช้ได้"
+  ]
+ },
+ {
+  "id": "B5",
+  "phase": "B",
+  "title": "Digital Forensics และ Incident Response",
+  "level": "สูง",
+  "summary": "ตอบสนองเมื่อถูกบุกรุก",
+  "planned": [
+   "วงจร Incident Response (NIST/SANS)",
+   "เก็บหลักฐานอย่างถูกต้อง: chain of custody",
+   "Forensics บน Linux: disk image และ timeline",
+   "วิเคราะห์ memory เบื้องต้น (Volatility)",
+   "ตามรอย persistence: cron, systemd, ssh key, rc.local",
+   "ตรวจ rootkit และ backdoor",
+   "Containment, eradication และ recovery",
+   "เขียนรายงาน Incident"
+  ]
+ },
+ {
+  "id": "B6",
+  "phase": "B",
+  "title": "SIEM และ Detection Engineering",
+  "level": "สูง",
+  "summary": "เขียนกฎตรวจจับแบบ Sigma — ทักษะที่ตลาดงานต้องการสูง",
+  "planned": [
+   "SIEM คืออะไร และสถาปัตยกรรม",
+   "ภาษา query: Elastic/Splunk SPL เบื้องต้น",
+   "Sigma rule: เขียนครั้งเดียว ใช้ได้หลายระบบ",
+   "ลด false positive: tuning และ baseline",
+   "Correlation และ use case ที่ดี",
+   "Alert triage: คัดแยกแจ้งเตือน",
+   "Detection-as-code และการทดสอบ rule",
+   "Metrics ของ SOC: MTTD, MTTR"
+  ]
+ },
+ {
+  "id": "B7",
+  "phase": "B",
+  "title": "Windows Event Log และ AD ฝั่งป้องกัน",
+  "level": "สูง",
+  "summary": "ป้องกัน domain — ไม่มีใน PDF เขียนจากความรู้ทั่วไป",
+  "planned": [
+   "Event ID ที่ต้องเฝ้า (4624, 4625, 4688, 4768...)",
+   "Sysmon: เห็นสิ่งที่ log ปกติไม่เห็น",
+   "ตรวจ Pass-the-Hash, Kerberoasting จาก log",
+   "Hardening AD: tiering, LAPS, Protected Users",
+   "GPO ด้านความปลอดภัย",
+   "PowerShell logging และ AMSI"
+  ]
+ },
+ {
+  "id": "B8",
+  "phase": "B",
+  "title": "ป้องกันเว็บแอปและ Secure Coding",
+  "level": "สูง",
+  "summary": "จากมุมนักพัฒนา — จุดแข็งของคุณ",
+  "planned": [
+   "OWASP Top 10 ฝั่งป้องกัน",
+   "Input validation และ output encoding",
+   "Authentication, session และ password storage ที่ถูก",
+   "SQL injection: ป้องกันด้วย prepared statement",
+   "XSS และ CSP",
+   "CSRF, CORS และ security headers",
+   "WAF: ModSecurity และข้อจำกัด",
+   "Secret management และ dependency scanning"
+  ]
+ },
+ {
+  "id": "B9",
+  "phase": "B",
+  "title": "SOC Operations, Cloud และ Container",
+  "level": "Pro",
+  "summary": "งานจริงของ SOC และการป้องกันยุคใหม่",
+  "planned": [
+   "โครงสร้างทีม SOC L1/L2/L3 และ playbook",
+   "Case management และการส่งต่อเหตุการณ์",
+   "SOAR และ automation ของงานซ้ำ",
+   "Docker/Kubernetes security พื้นฐาน",
+   "Cloud security: IAM, logging, misconfiguration",
+   "Ransomware: เตรียมรับและตอบสนอง",
+   "Business continuity และ disaster recovery",
+   "กรอบมาตรฐาน: ISO 27001, NIST CSF, PDPA"
+  ]
+ },
+ {
+  "id": "C1",
+  "phase": "C",
+  "title": "Recon และ Scanning",
+  "level": "กลาง",
+  "summary": "รวบรวมข้อมูลเป้าหมาย — ฝึกกับระบบใน lab ของตัวเองเท่านั้น",
+  "planned": [
+   "กระบวนการ pentest และ kill chain",
+   "Passive recon และ OSINT",
+   "Active recon: Nmap ตั้งแต่พื้นฐาน",
+   "Nmap ขั้นสูง: NSE script, timing, การเลี่ยง firewall (ใน lab)",
+   "Service enumeration: SMB, FTP, SSH, HTTP",
+   "Vulnerability scanning: OpenVAS/Nessus และการอ่านผล",
+   "จัดระเบียบผลสแกนและบันทึก"
+  ]
+ },
+ {
+  "id": "C2",
+  "phase": "C",
+  "title": "ช่องโหว่เว็บ (OWASP Top 10)",
+  "level": "สูง",
+  "summary": "ฝึกกับ target ใน lab เท่านั้น",
+  "planned": [
+   "Burp Suite: proxy และ repeater",
+   "SQL Injection: ตรวจและพิสูจน์ช่องโหว่",
+   "XSS: reflected, stored, DOM",
+   "Authentication & session attacks",
+   "Broken access control และ IDOR",
+   "File upload, LFI/RFI, path traversal",
+   "SSRF, XXE และ deserialization",
+   "Command injection",
+   "API security testing",
+   "เขียนรายงานช่องโหว่เว็บ"
+  ]
+ },
+ {
+  "id": "C3",
+  "phase": "C",
+  "title": "Exploitation และ Privilege Escalation บน Linux",
+  "level": "สูง",
+  "summary": "ใน lab เท่านั้น",
+  "planned": [
+   "แนวคิด exploit: buffer overflow เชิงทฤษฎี",
+   "Metasploit: โครงสร้างและการใช้ใน lab",
+   "Reverse shell, bind shell และการทำให้ shell เสถียร",
+   "Linux privesc: SUID, sudo, cron, capabilities",
+   "Privesc: kernel exploit และ misconfiguration",
+   "Password cracking: hashcat และ john",
+   "Pivoting และ port forwarding",
+   "ปฏิบัติจริงกับเครื่องแบบ CTF (HTB-style) ใน lab"
+  ]
+ },
+ {
+  "id": "C4",
+  "phase": "C",
+  "title": "เขียนเครื่องมือเอง",
+  "level": "สูง",
+  "summary": "Python / Bash / Go — Black Hat series",
+  "planned": [
+   "Python: network sniffer และ packet crafting (Scapy)",
+   "Python: web scraper และ brute-forcer สำหรับ lab",
+   "Bash one-liners ของนักทดสอบ",
+   "Go สำหรับเขียนเครื่องมือโจมตี/ป้องกัน",
+   "Burp extension และการทำ automation",
+   "Fuzzing เบื้องต้น"
+  ]
+ },
+ {
+  "id": "C5",
+  "phase": "C",
+  "title": "Active Directory Attack",
+  "level": "Pro",
+  "summary": "ไม่มีใน PDF — ทำใน lab AD ของตัวเอง",
+  "planned": [
+   "Enumeration ของ AD: BloodHound และ ldap",
+   "Password spraying และ Kerberoasting",
+   "AS-REP roasting และ pass-the-hash/ticket",
+   "Lateral movement",
+   "ยกระดับสู่ Domain Admin: ACL abuse, delegation",
+   "Persistence ใน AD และการตรวจจับ"
+  ]
+ },
+ {
+  "id": "C6",
+  "phase": "C",
+  "title": "Evasion เชิงแนวคิด (AV/EDR)",
+  "level": "Pro",
+  "summary": "ทำความเข้าใจ EDR/AV และวิธีที่ฝ่ายป้องกันตรวจจับ",
+  "planned": [
+   "AV ทำงานอย่างไร: signature, heuristic, sandbox",
+   "EDR: hook, telemetry และสิ่งที่มันเห็น",
+   "เทคนิคหลบเลี่ยงเชิงแนวคิด และจุดที่ยังถูกจับได้",
+   "ข้อสรุปสำหรับฝ่ายป้องกัน: ตรวจจับอะไรแม้ถูกหลบ"
+  ]
+ },
+ {
+  "id": "C7",
+  "phase": "C",
+  "title": "โจมตีเครือข่ายและ Wireless",
+  "level": "สูง",
+  "summary": "ใน lab เท่านั้น",
+  "planned": [
+   "ARP spoofing และ MITM ใน lab",
+   "Sniffing และ SSL stripping (แนวคิด)",
+   "Wi-Fi: WPA2 handshake และ lab ของตัวเอง",
+   "VLAN hopping และ network pivoting",
+   "DoS: เข้าใจเพื่อป้องกัน (ไม่ทำกับระบบจริง)"
+  ]
+ },
+ {
+  "id": "C8",
+  "phase": "C",
+  "title": "Post-Exploitation และ C2",
+  "level": "Pro",
+  "summary": "หลังเข้าได้แล้วทำอะไร และฝ่ายป้องกันเห็นอะไร",
+  "planned": [
+   "Post-exploitation checklist",
+   "Persistence: วิธีทั่วไปและรอยที่ทิ้งไว้",
+   "C2 framework: โครงสร้างและสัญญาณ beaconing",
+   "Data exfiltration และการตรวจจับ",
+   "Cleanup และการลบร่องรอย (เข้าใจเพื่อไล่ตาม)"
+  ]
+ },
+ {
+  "id": "C9",
+  "phase": "C",
+  "title": "ระเบียบวิธี Pentest และการรายงาน",
+  "level": "Pro",
+  "summary": "ทำให้เป็นงานมืออาชีพ",
+  "planned": [
+   "Rules of engagement และสัญญา",
+   "Scoping และ threat modeling",
+   "มาตรฐาน: PTES, OSSTMM, OWASP WSTG",
+   "CVSS และการประเมินความเสี่ยง",
+   "เขียนรายงาน pentest ที่ลูกค้าอ่านรู้เรื่อง",
+   "นำเสนอผลและให้คำแนะนำแก้ไข"
+  ]
+ },
+ {
+  "id": "D1",
+  "phase": "D",
+  "title": "MITRE ATT&CK",
+  "level": "สูง",
+  "summary": "ภาษากลางของ Purple Team",
+  "planned": [
+   "ATT&CK คืออะไร: tactic, technique, sub-technique",
+   "อ่าน matrix และ ATT&CK Navigator",
+   "จับคู่ log กับเทคนิค (data source)",
+   "ใช้ ATT&CK ในรายงานและ detection"
+  ]
+ },
+ {
+  "id": "D2",
+  "phase": "D",
+  "title": "วงจร Attack → Detect → Tune",
+  "level": "สูง",
+  "summary": "หัวใจของ Purple Team",
+  "planned": [
+   "วงจร Purple Team และบทบาทของ Red/Blue",
+   "เลือกเทคนิค: ทำไมต้องเริ่มจากที่เจอบ่อย",
+   "Atomic Red Team: ทดสอบทีละเทคนิค",
+   "วัดผล: ตรวจจับได้ไหม ช้าแค่ไหน",
+   "Tune rule และวนซ้ำ"
+  ]
+ },
+ {
+  "id": "D3",
+  "phase": "D",
+  "title": "Adversary Simulation Lab",
+  "level": "Pro",
+  "summary": "จำลองศัตรูจริงทั้งสาย",
+  "planned": [
+   "สร้าง lab: AD + SIEM + endpoint",
+   "จำลองกลุ่มโจมตี (Adversary emulation plan)",
+   "ทำ scenario ครบ kill chain",
+   "Caldera และเครื่องมือจำลอง",
+   "Debrief ร่วมกันของสองทีม"
+  ]
+ },
+ {
+  "id": "D4",
+  "phase": "D",
+  "title": "Detection Coverage Map",
+  "level": "Pro",
+  "summary": "มองภาพรวมว่าเราจับอะไรได้บ้าง",
+  "planned": [
+   "วาด coverage map ด้วย Navigator",
+   "หา gap และจัดลำดับความสำคัญ",
+   "Threat-informed defense",
+   "Metrics ของ Purple Team"
+  ]
+ },
+ {
+  "id": "D5",
+  "phase": "D",
+  "title": "Threat Hunting",
+  "level": "Pro",
+  "summary": "ล่าภัยเชิงรุก",
+  "planned": [
+   "Hypothesis-driven hunting",
+   "Hunt จาก log: stack counting, rare events",
+   "Hunt บน endpoint และ network",
+   "บันทึกผล hunt เป็น detection ถาวร"
+  ]
+ },
+ {
+  "id": "D6",
+  "phase": "D",
+  "title": "เขียนรายงานมืออาชีพ",
+  "level": "Pro",
+  "summary": "",
+  "planned": [
+   "โครงรายงาน: executive vs technical",
+   "ภาษาและการเล่าเรื่องให้ผู้บริหารเข้าใจ",
+   "จัดลำดับความเสี่ยงและแผนแก้ไข"
+  ]
+ },
+ {
+  "id": "E1",
+  "phase": "E",
+  "title": "เตรียมสัมภาษณ์",
+  "level": "กลาง",
+  "summary": "",
+  "planned": [
+   "คำถามสัมภาษณ์ SOC analyst (พร้อมคำตอบไทย + อังกฤษสั้นๆ)",
+   "คำถามสัมภาษณ์ pentester",
+   "Scenario questions: ตอบอย่างไรให้มีโครงสร้าง",
+   "อังกฤษสำหรับสาย security: ศัพท์และประโยคที่ใช้บ่อย"
+  ]
+ },
+ {
+  "id": "E2",
+  "phase": "E",
+  "title": "Portfolio และ Home Lab",
+  "level": "กลาง",
+  "summary": "",
+  "planned": [
+   "สร้าง home lab ที่โชว์ได้",
+   "เขียน blog/write-up จากผล lab",
+   "GitHub: เก็บ detection rules และสคริปต์",
+   "CTF: TryHackMe, HackTheBox, picoCTF — แผนฝึก"
+  ]
+ },
+ {
+  "id": "E3",
+  "phase": "E",
+  "title": "แผนสอบ Cert",
+  "level": "กลาง",
+  "summary": "",
+  "planned": [
+   "เส้นทาง cert สาย Blue (Security+, BTL1, CySA+)",
+   "เส้นทาง cert สาย Red (eJPT, PNPT, OSCP, CEH)",
+   "วิธีเตรียมสอบและจัดตารางเรียน"
+  ]
+ },
+ {
+  "id": "E4",
+  "phase": "E",
+  "title": "Capstone: โปรเจกต์รวม",
+  "level": "Pro",
+  "summary": "",
+  "planned": [
+   "Capstone Blue: สร้าง SOC mini-lab และเขียน detection",
+   "Capstone Red: pentest เต็มวงจรบน lab",
+   "Capstone Purple: จำลองโจมตี + ตรวจจับ + รายงาน"
+  ]
+ }
+]

@@ -1,0 +1,613 @@
+Dec  5 00:00:00 shop-server CRON[2007]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 00:00:01 shop-server CRON[2008]: pam_unix(cron:session): session closed for user root
+Dec  5 00:30:00 shop-server CRON[2014]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 00:30:01 shop-server CRON[2019]: pam_unix(cron:session): session closed for user root
+Dec  5 01:00:00 shop-server CRON[2022]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 01:00:01 shop-server CRON[2024]: pam_unix(cron:session): session closed for user root
+Dec  5 01:30:00 shop-server CRON[2027]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 01:30:01 shop-server CRON[2032]: pam_unix(cron:session): session closed for user root
+Dec  5 02:00:00 shop-server CRON[2033]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 02:00:01 shop-server CRON[2036]: pam_unix(cron:session): session closed for user root
+Dec  5 02:30:00 shop-server CRON[2044]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 02:30:01 shop-server CRON[2052]: pam_unix(cron:session): session closed for user root
+Dec  5 03:00:00 shop-server CRON[2054]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 03:00:01 shop-server CRON[2059]: pam_unix(cron:session): session closed for user root
+Dec  5 03:27:29 shop-server sshd[4818]: Invalid user user from 203.0.113.50 port 60773
+Dec  5 03:27:44 shop-server sshd[4822]: Invalid user user from 203.0.113.50 port 60218
+Dec  5 03:27:59 shop-server sshd[4831]: Invalid user pi from 203.0.113.50 port 41829
+Dec  5 03:28:14 shop-server sshd[4835]: Invalid user oracle from 203.0.113.50 port 39811
+Dec  5 03:28:29 shop-server sshd[4837]: Invalid user postgres from 203.0.113.50 port 46570
+Dec  5 03:28:44 shop-server sshd[4841]: Invalid user oracle from 203.0.113.50 port 32503
+Dec  5 03:28:59 shop-server sshd[4848]: Invalid user user from 203.0.113.50 port 38141
+Dec  5 03:29:14 shop-server sshd[4856]: Invalid user postgres from 203.0.113.50 port 58977
+Dec  5 03:29:29 shop-server sshd[4861]: Invalid user ftp from 203.0.113.50 port 60919
+Dec  5 03:29:44 shop-server sshd[4868]: Invalid user postgres from 203.0.113.50 port 57319
+Dec  5 03:29:59 shop-server sshd[4871]: Invalid user oracle from 203.0.113.50 port 63582
+Dec  5 03:30:00 shop-server CRON[2066]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 03:30:01 shop-server CRON[2072]: pam_unix(cron:session): session closed for user root
+Dec  5 03:30:01 shop-server sshd[2749]: Failed password for invalid user support from 203.0.113.50 port 42895 ssh2
+Dec  5 03:30:01 shop-server sshd[2755]: Failed password for invalid user oracle from 203.0.113.50 port 47108 ssh2
+Dec  5 03:30:01 shop-server sshd[2763]: Failed password for invalid user postgres from 203.0.113.50 port 59947 ssh2
+Dec  5 03:30:01 shop-server sshd[2765]: Failed password for root from 203.0.113.50 port 44944 ssh2
+Dec  5 03:30:02 shop-server sshd[2772]: Failed password for invalid user ftp from 203.0.113.50 port 52134 ssh2
+Dec  5 03:30:02 shop-server sshd[2777]: Failed password for invalid user ubuntu from 203.0.113.50 port 34194 ssh2
+Dec  5 03:30:03 shop-server sshd[2779]: Failed password for invalid user user from 203.0.113.50 port 36105 ssh2
+Dec  5 03:30:03 shop-server sshd[2781]: Failed password for invalid user admin from 203.0.113.50 port 51128 ssh2
+Dec  5 03:30:04 shop-server sshd[2785]: Failed password for invalid user postgres from 203.0.113.50 port 35958 ssh2
+Dec  5 03:30:05 shop-server sshd[2790]: Failed password for invalid user postgres from 203.0.113.50 port 45607 ssh2
+Dec  5 03:30:05 shop-server sshd[2793]: Failed password for root from 203.0.113.50 port 35625 ssh2
+Dec  5 03:30:06 shop-server sshd[2796]: Failed password for invalid user admin from 203.0.113.50 port 39596 ssh2
+Dec  5 03:30:06 shop-server sshd[2803]: Failed password for invalid user oracle from 203.0.113.50 port 62356 ssh2
+Dec  5 03:30:06 shop-server sshd[2804]: Failed password for invalid user guest from 203.0.113.50 port 57431 ssh2
+Dec  5 03:30:07 shop-server sshd[2806]: Failed password for invalid user postgres from 203.0.113.50 port 37673 ssh2
+Dec  5 03:30:08 shop-server sshd[2815]: Failed password for invalid user user from 203.0.113.50 port 30033 ssh2
+Dec  5 03:30:08 shop-server sshd[2819]: Failed password for invalid user oracle from 203.0.113.50 port 33202 ssh2
+Dec  5 03:30:09 shop-server sshd[2821]: Failed password for root from 203.0.113.50 port 43555 ssh2
+Dec  5 03:30:10 shop-server sshd[2823]: Failed password for invalid user test from 203.0.113.50 port 43497 ssh2
+Dec  5 03:30:11 shop-server sshd[2825]: Failed password for invalid user test from 203.0.113.50 port 30388 ssh2
+Dec  5 03:30:12 shop-server sshd[2831]: Failed password for invalid user ubuntu from 203.0.113.50 port 40070 ssh2
+Dec  5 03:30:12 shop-server sshd[2840]: Failed password for invalid user guest from 203.0.113.50 port 34992 ssh2
+Dec  5 03:30:12 shop-server sshd[2841]: Failed password for invalid user ubuntu from 203.0.113.50 port 52882 ssh2
+Dec  5 03:30:12 shop-server sshd[2848]: Failed password for invalid user postgres from 203.0.113.50 port 55513 ssh2
+Dec  5 03:30:12 shop-server sshd[2850]: Failed password for root from 203.0.113.50 port 45416 ssh2
+Dec  5 03:30:13 shop-server sshd[2854]: Failed password for invalid user git from 203.0.113.50 port 39696 ssh2
+Dec  5 03:30:13 shop-server sshd[2860]: Failed password for invalid user admin from 203.0.113.50 port 43863 ssh2
+Dec  5 03:30:14 shop-server sshd[2866]: Failed password for invalid user git from 203.0.113.50 port 59250 ssh2
+Dec  5 03:30:14 shop-server sshd[4878]: Invalid user admin from 203.0.113.50 port 59138
+Dec  5 03:30:15 shop-server sshd[2869]: Failed password for invalid user ubuntu from 203.0.113.50 port 44313 ssh2
+Dec  5 03:30:16 shop-server sshd[2871]: Failed password for invalid user oracle from 203.0.113.50 port 56173 ssh2
+Dec  5 03:30:16 shop-server sshd[2875]: Failed password for invalid user user from 203.0.113.50 port 34846 ssh2
+Dec  5 03:30:17 shop-server sshd[2882]: Failed password for root from 203.0.113.50 port 40369 ssh2
+Dec  5 03:30:18 shop-server sshd[2885]: Failed password for invalid user postgres from 203.0.113.50 port 30991 ssh2
+Dec  5 03:30:19 shop-server sshd[2890]: Failed password for invalid user oracle from 203.0.113.50 port 63752 ssh2
+Dec  5 03:30:20 shop-server sshd[2893]: Failed password for invalid user user from 203.0.113.50 port 49134 ssh2
+Dec  5 03:30:21 shop-server sshd[2902]: Failed password for invalid user ubuntu from 203.0.113.50 port 46126 ssh2
+Dec  5 03:30:21 shop-server sshd[2903]: Failed password for invalid user ftp from 203.0.113.50 port 31817 ssh2
+Dec  5 03:30:22 shop-server sshd[2904]: Failed password for invalid user test from 203.0.113.50 port 33777 ssh2
+Dec  5 03:30:22 shop-server sshd[2906]: Failed password for root from 203.0.113.50 port 36622 ssh2
+Dec  5 03:30:23 shop-server sshd[2910]: Failed password for invalid user git from 203.0.113.50 port 38224 ssh2
+Dec  5 03:30:23 shop-server sshd[2913]: Failed password for invalid user pi from 203.0.113.50 port 47262 ssh2
+Dec  5 03:30:23 shop-server sshd[2916]: Failed password for invalid user ansible from 203.0.113.50 port 62834 ssh2
+Dec  5 03:30:24 shop-server sshd[2925]: Failed password for invalid user oracle from 203.0.113.50 port 38817 ssh2
+Dec  5 03:30:24 shop-server sshd[2928]: Failed password for invalid user pi from 203.0.113.50 port 45484 ssh2
+Dec  5 03:30:25 shop-server sshd[2931]: Failed password for invalid user ubuntu from 203.0.113.50 port 34389 ssh2
+Dec  5 03:30:25 shop-server sshd[2934]: Failed password for root from 203.0.113.50 port 64443 ssh2
+Dec  5 03:30:25 shop-server sshd[2938]: Failed password for invalid user admin from 203.0.113.50 port 49461 ssh2
+Dec  5 03:30:26 shop-server sshd[2939]: Failed password for invalid user test from 203.0.113.50 port 50198 ssh2
+Dec  5 03:30:27 shop-server sshd[2946]: Failed password for invalid user ftp from 203.0.113.50 port 51200 ssh2
+Dec  5 03:30:28 shop-server sshd[2952]: Failed password for invalid user support from 203.0.113.50 port 63710 ssh2
+Dec  5 03:30:28 shop-server sshd[2954]: Failed password for invalid user git from 203.0.113.50 port 35112 ssh2
+Dec  5 03:30:29 shop-server sshd[2955]: Failed password for invalid user guest from 203.0.113.50 port 44251 ssh2
+Dec  5 03:30:29 shop-server sshd[4882]: Invalid user pi from 203.0.113.50 port 30970
+Dec  5 03:30:30 shop-server sshd[2961]: Failed password for root from 203.0.113.50 port 50417 ssh2
+Dec  5 03:30:31 shop-server sshd[2969]: Failed password for invalid user test from 203.0.113.50 port 44837 ssh2
+Dec  5 03:30:32 shop-server sshd[2972]: Failed password for invalid user pi from 203.0.113.50 port 50475 ssh2
+Dec  5 03:30:33 shop-server sshd[2979]: Failed password for invalid user pi from 203.0.113.50 port 51252 ssh2
+Dec  5 03:30:34 shop-server sshd[2980]: Failed password for invalid user ansible from 203.0.113.50 port 60458 ssh2
+Dec  5 03:30:35 shop-server sshd[2984]: Failed password for invalid user git from 203.0.113.50 port 45152 ssh2
+Dec  5 03:30:36 shop-server sshd[2992]: Failed password for invalid user guest from 203.0.113.50 port 58560 ssh2
+Dec  5 03:30:37 shop-server sshd[2993]: Failed password for root from 203.0.113.50 port 52703 ssh2
+Dec  5 03:30:37 shop-server sshd[2997]: Failed password for invalid user ubuntu from 203.0.113.50 port 49404 ssh2
+Dec  5 03:30:37 shop-server sshd[2999]: Failed password for invalid user test from 203.0.113.50 port 46247 ssh2
+Dec  5 03:30:38 shop-server sshd[3000]: Failed password for invalid user git from 203.0.113.50 port 45684 ssh2
+Dec  5 03:30:39 shop-server sshd[3004]: Failed password for invalid user pi from 203.0.113.50 port 31371 ssh2
+Dec  5 03:30:40 shop-server sshd[3010]: Failed password for invalid user oracle from 203.0.113.50 port 43763 ssh2
+Dec  5 03:30:40 shop-server sshd[3017]: Failed password for invalid user user from 203.0.113.50 port 56088 ssh2
+Dec  5 03:30:41 shop-server sshd[3020]: Failed password for root from 203.0.113.50 port 33370 ssh2
+Dec  5 03:30:42 shop-server sshd[3022]: Failed password for invalid user oracle from 203.0.113.50 port 30865 ssh2
+Dec  5 03:30:43 shop-server sshd[3023]: Failed password for invalid user admin from 203.0.113.50 port 50214 ssh2
+Dec  5 03:30:43 shop-server sshd[3026]: Failed password for invalid user test from 203.0.113.50 port 50121 ssh2
+Dec  5 03:30:43 shop-server sshd[3035]: Failed password for invalid user postgres from 203.0.113.50 port 52729 ssh2
+Dec  5 03:30:44 shop-server sshd[3044]: Failed password for invalid user ftp from 203.0.113.50 port 44006 ssh2
+Dec  5 03:30:44 shop-server sshd[4885]: Invalid user guest from 203.0.113.50 port 30921
+Dec  5 03:30:45 shop-server sshd[3045]: Failed password for invalid user ubuntu from 203.0.113.50 port 38754 ssh2
+Dec  5 03:30:46 shop-server sshd[3048]: Failed password for root from 203.0.113.50 port 53908 ssh2
+Dec  5 03:30:46 shop-server sshd[3056]: Failed password for invalid user admin from 203.0.113.50 port 62912 ssh2
+Dec  5 03:30:47 shop-server sshd[3058]: Failed password for invalid user ftp from 203.0.113.50 port 53824 ssh2
+Dec  5 03:30:47 shop-server sshd[3061]: Failed password for invalid user oracle from 203.0.113.50 port 35935 ssh2
+Dec  5 03:30:47 shop-server sshd[3064]: Failed password for invalid user user from 203.0.113.50 port 58716 ssh2
+Dec  5 03:30:47 shop-server sshd[3073]: Failed password for invalid user test from 203.0.113.50 port 37616 ssh2
+Dec  5 03:30:48 shop-server sshd[3075]: Failed password for invalid user pi from 203.0.113.50 port 41010 ssh2
+Dec  5 03:30:49 shop-server sshd[3081]: Failed password for root from 203.0.113.50 port 50069 ssh2
+Dec  5 03:30:49 shop-server sshd[3089]: Failed password for invalid user ftp from 203.0.113.50 port 63756 ssh2
+Dec  5 03:30:50 shop-server sshd[3091]: Failed password for invalid user ubuntu from 203.0.113.50 port 48583 ssh2
+Dec  5 03:30:50 shop-server sshd[3098]: Failed password for invalid user support from 203.0.113.50 port 51956 ssh2
+Dec  5 03:30:51 shop-server sshd[3103]: Failed password for invalid user postgres from 203.0.113.50 port 33027 ssh2
+Dec  5 03:30:52 shop-server sshd[3112]: Failed password for invalid user oracle from 203.0.113.50 port 45772 ssh2
+Dec  5 03:30:52 shop-server sshd[3114]: Failed password for invalid user postgres from 203.0.113.50 port 41064 ssh2
+Dec  5 03:30:52 shop-server sshd[3120]: Failed password for root from 203.0.113.50 port 50693 ssh2
+Dec  5 03:30:53 shop-server sshd[3127]: Failed password for invalid user user from 203.0.113.50 port 61456 ssh2
+Dec  5 03:30:53 shop-server sshd[3134]: Failed password for invalid user admin from 203.0.113.50 port 35929 ssh2
+Dec  5 03:30:54 shop-server sshd[3140]: Failed password for invalid user support from 203.0.113.50 port 51740 ssh2
+Dec  5 03:30:55 shop-server sshd[3148]: Failed password for invalid user guest from 203.0.113.50 port 58088 ssh2
+Dec  5 03:30:56 shop-server sshd[3149]: Failed password for invalid user ansible from 203.0.113.50 port 33180 ssh2
+Dec  5 03:30:57 shop-server sshd[3152]: Failed password for invalid user admin from 203.0.113.50 port 50195 ssh2
+Dec  5 03:30:57 shop-server sshd[3157]: Failed password for root from 203.0.113.50 port 61291 ssh2
+Dec  5 03:30:57 shop-server sshd[3164]: Failed password for invalid user oracle from 203.0.113.50 port 37420 ssh2
+Dec  5 03:30:57 shop-server sshd[3170]: Failed password for invalid user ubuntu from 203.0.113.50 port 36091 ssh2
+Dec  5 03:30:58 shop-server sshd[3176]: Failed password for invalid user support from 203.0.113.50 port 61061 ssh2
+Dec  5 03:30:58 shop-server sshd[3185]: Failed password for invalid user pi from 203.0.113.50 port 55212 ssh2
+Dec  5 03:30:58 shop-server sshd[3189]: Failed password for invalid user git from 203.0.113.50 port 40012 ssh2
+Dec  5 03:30:59 shop-server sshd[3191]: Failed password for invalid user git from 203.0.113.50 port 64198 ssh2
+Dec  5 03:30:59 shop-server sshd[4890]: Invalid user support from 203.0.113.50 port 57321
+Dec  5 03:31:00 shop-server sshd[3195]: Failed password for root from 203.0.113.50 port 60283 ssh2
+Dec  5 03:31:01 shop-server sshd[3197]: Failed password for invalid user admin from 203.0.113.50 port 54685 ssh2
+Dec  5 03:31:02 shop-server sshd[3204]: Failed password for invalid user guest from 203.0.113.50 port 34956 ssh2
+Dec  5 03:31:03 shop-server sshd[3207]: Failed password for invalid user test from 203.0.113.50 port 52440 ssh2
+Dec  5 03:31:04 shop-server sshd[3212]: Failed password for invalid user pi from 203.0.113.50 port 61586 ssh2
+Dec  5 03:31:04 shop-server sshd[3221]: Failed password for invalid user test from 203.0.113.50 port 35845 ssh2
+Dec  5 03:31:04 shop-server sshd[3228]: Failed password for invalid user pi from 203.0.113.50 port 59536 ssh2
+Dec  5 03:31:05 shop-server sshd[3231]: Failed password for root from 203.0.113.50 port 47972 ssh2
+Dec  5 03:31:05 shop-server sshd[3237]: Failed password for invalid user support from 203.0.113.50 port 37455 ssh2
+Dec  5 03:31:06 shop-server sshd[3245]: Failed password for invalid user postgres from 203.0.113.50 port 41622 ssh2
+Dec  5 03:31:07 shop-server sshd[3246]: Failed password for invalid user git from 203.0.113.50 port 31583 ssh2
+Dec  5 03:31:07 shop-server sshd[3253]: Failed password for invalid user pi from 203.0.113.50 port 30739 ssh2
+Dec  5 03:31:08 shop-server sshd[3261]: Failed password for invalid user user from 203.0.113.50 port 60312 ssh2
+Dec  5 03:31:08 shop-server sshd[3268]: Failed password for invalid user admin from 203.0.113.50 port 58713 ssh2
+Dec  5 03:31:09 shop-server sshd[3269]: Failed password for root from 203.0.113.50 port 41797 ssh2
+Dec  5 03:31:10 shop-server sshd[3277]: Failed password for invalid user postgres from 203.0.113.50 port 34326 ssh2
+Dec  5 03:31:10 shop-server sshd[3282]: Failed password for invalid user ftp from 203.0.113.50 port 60965 ssh2
+Dec  5 03:31:10 shop-server sshd[3288]: Failed password for invalid user git from 203.0.113.50 port 64744 ssh2
+Dec  5 03:31:11 shop-server sshd[3293]: Failed password for invalid user guest from 203.0.113.50 port 50722 ssh2
+Dec  5 03:31:12 shop-server sshd[3294]: Failed password for invalid user pi from 203.0.113.50 port 49213 ssh2
+Dec  5 03:31:12 shop-server sshd[3303]: Failed password for invalid user guest from 203.0.113.50 port 45592 ssh2
+Dec  5 03:31:12 shop-server sshd[3310]: Failed password for root from 203.0.113.50 port 51708 ssh2
+Dec  5 03:31:12 shop-server sshd[3318]: Failed password for invalid user admin from 203.0.113.50 port 35001 ssh2
+Dec  5 03:31:13 shop-server sshd[3320]: Failed password for invalid user postgres from 203.0.113.50 port 33486 ssh2
+Dec  5 03:31:14 shop-server sshd[3324]: Failed password for invalid user oracle from 203.0.113.50 port 46371 ssh2
+Dec  5 03:31:14 shop-server sshd[4891]: Invalid user admin from 203.0.113.50 port 56316
+Dec  5 03:31:15 shop-server sshd[3330]: Failed password for invalid user ftp from 203.0.113.50 port 34697 ssh2
+Dec  5 03:31:16 shop-server sshd[3337]: Failed password for invalid user ubuntu from 203.0.113.50 port 49118 ssh2
+Dec  5 03:31:16 shop-server sshd[3346]: Failed password for invalid user oracle from 203.0.113.50 port 41721 ssh2
+Dec  5 03:31:16 shop-server sshd[3353]: Failed password for root from 203.0.113.50 port 48011 ssh2
+Dec  5 03:31:17 shop-server sshd[3361]: Failed password for invalid user git from 203.0.113.50 port 61875 ssh2
+Dec  5 03:31:17 shop-server sshd[3362]: Failed password for invalid user ansible from 203.0.113.50 port 54507 ssh2
+Dec  5 03:31:17 shop-server sshd[3363]: Failed password for invalid user ftp from 203.0.113.50 port 61157 ssh2
+Dec  5 03:31:18 shop-server sshd[3370]: Failed password for invalid user postgres from 203.0.113.50 port 55128 ssh2
+Dec  5 03:31:19 shop-server sshd[3373]: Failed password for invalid user support from 203.0.113.50 port 54860 ssh2
+Dec  5 03:31:19 shop-server sshd[3376]: Failed password for invalid user guest from 203.0.113.50 port 57623 ssh2
+Dec  5 03:31:20 shop-server sshd[3379]: Failed password for root from 203.0.113.50 port 55009 ssh2
+Dec  5 03:31:21 shop-server sshd[3381]: Failed password for invalid user support from 203.0.113.50 port 52537 ssh2
+Dec  5 03:31:21 shop-server sshd[3383]: Failed password for invalid user user from 203.0.113.50 port 32882 ssh2
+Dec  5 03:31:22 shop-server sshd[3386]: Failed password for invalid user ansible from 203.0.113.50 port 33381 ssh2
+Dec  5 03:31:22 shop-server sshd[3389]: Failed password for invalid user git from 203.0.113.50 port 62860 ssh2
+Dec  5 03:31:23 shop-server sshd[3397]: Failed password for invalid user pi from 203.0.113.50 port 62167 ssh2
+Dec  5 03:31:23 shop-server sshd[3399]: Failed password for invalid user user from 203.0.113.50 port 57995 ssh2
+Dec  5 03:31:24 shop-server sshd[3403]: Failed password for root from 203.0.113.50 port 36417 ssh2
+Dec  5 03:31:25 shop-server sshd[3404]: Failed password for invalid user git from 203.0.113.50 port 52379 ssh2
+Dec  5 03:31:25 shop-server sshd[3410]: Failed password for invalid user ubuntu from 203.0.113.50 port 41690 ssh2
+Dec  5 03:31:26 shop-server sshd[3418]: Failed password for invalid user ubuntu from 203.0.113.50 port 30735 ssh2
+Dec  5 03:31:26 shop-server sshd[3421]: Failed password for invalid user postgres from 203.0.113.50 port 54552 ssh2
+Dec  5 03:31:27 shop-server sshd[3425]: Failed password for invalid user guest from 203.0.113.50 port 32861 ssh2
+Dec  5 03:31:27 shop-server sshd[3434]: Failed password for invalid user guest from 203.0.113.50 port 32917 ssh2
+Dec  5 03:31:28 shop-server sshd[3439]: Failed password for root from 203.0.113.50 port 41187 ssh2
+Dec  5 03:31:29 shop-server sshd[3441]: Failed password for invalid user pi from 203.0.113.50 port 60817 ssh2
+Dec  5 03:31:29 shop-server sshd[4894]: Invalid user test from 203.0.113.50 port 35716
+Dec  5 03:31:30 shop-server sshd[3447]: Failed password for invalid user oracle from 203.0.113.50 port 54872 ssh2
+Dec  5 03:31:30 shop-server sshd[3456]: Failed password for invalid user test from 203.0.113.50 port 64713 ssh2
+Dec  5 03:31:30 shop-server sshd[3458]: Failed password for invalid user test from 203.0.113.50 port 58788 ssh2
+Dec  5 03:31:31 shop-server sshd[3460]: Failed password for invalid user guest from 203.0.113.50 port 64873 ssh2
+Dec  5 03:31:31 shop-server sshd[3466]: Failed password for invalid user test from 203.0.113.50 port 51749 ssh2
+Dec  5 03:31:31 shop-server sshd[3473]: Failed password for root from 203.0.113.50 port 35551 ssh2
+Dec  5 03:31:32 shop-server sshd[3479]: Failed password for invalid user git from 203.0.113.50 port 41177 ssh2
+Dec  5 03:31:33 shop-server sshd[3480]: Failed password for invalid user test from 203.0.113.50 port 53326 ssh2
+Dec  5 03:31:34 shop-server sshd[3489]: Failed password for invalid user oracle from 203.0.113.50 port 52515 ssh2
+Dec  5 03:31:34 shop-server sshd[3497]: Failed password for invalid user git from 203.0.113.50 port 63663 ssh2
+Dec  5 03:31:35 shop-server sshd[3498]: Failed password for invalid user user from 203.0.113.50 port 58889 ssh2
+Dec  5 03:31:35 shop-server sshd[3502]: Failed password for invalid user support from 203.0.113.50 port 62612 ssh2
+Dec  5 03:31:36 shop-server sshd[3510]: Failed password for root from 203.0.113.50 port 35197 ssh2
+Dec  5 03:31:36 shop-server sshd[3518]: Failed password for invalid user postgres from 203.0.113.50 port 54697 ssh2
+Dec  5 03:31:37 shop-server sshd[3520]: Failed password for invalid user ansible from 203.0.113.50 port 41131 ssh2
+Dec  5 03:31:37 shop-server sshd[3526]: Failed password for invalid user ansible from 203.0.113.50 port 42578 ssh2
+Dec  5 03:31:37 shop-server sshd[3533]: Failed password for invalid user guest from 203.0.113.50 port 31127 ssh2
+Dec  5 03:31:37 shop-server sshd[3536]: Failed password for invalid user oracle from 203.0.113.50 port 41620 ssh2
+Dec  5 03:31:38 shop-server sshd[3542]: Failed password for invalid user ansible from 203.0.113.50 port 46037 ssh2
+Dec  5 03:31:38 shop-server sshd[3551]: Failed password for root from 203.0.113.50 port 64448 ssh2
+Dec  5 03:31:38 shop-server sshd[3557]: Failed password for invalid user admin from 203.0.113.50 port 38724 ssh2
+Dec  5 03:31:39 shop-server sshd[3562]: Failed password for invalid user test from 203.0.113.50 port 63059 ssh2
+Dec  5 03:31:40 shop-server sshd[3570]: Failed password for invalid user admin from 203.0.113.50 port 30198 ssh2
+Dec  5 03:31:41 shop-server sshd[3574]: Failed password for invalid user admin from 203.0.113.50 port 37525 ssh2
+Dec  5 03:31:42 shop-server sshd[3580]: Failed password for invalid user pi from 203.0.113.50 port 40461 ssh2
+Dec  5 03:31:43 shop-server sshd[3586]: Failed password for invalid user admin from 203.0.113.50 port 48140 ssh2
+Dec  5 03:31:44 shop-server sshd[3588]: Failed password for root from 203.0.113.50 port 44958 ssh2
+Dec  5 03:31:44 shop-server sshd[4898]: Invalid user ubuntu from 203.0.113.50 port 43446
+Dec  5 03:31:45 shop-server sshd[3591]: Failed password for invalid user test from 203.0.113.50 port 64200 ssh2
+Dec  5 03:31:46 shop-server sshd[3597]: Failed password for invalid user ftp from 203.0.113.50 port 58763 ssh2
+Dec  5 03:31:46 shop-server sshd[3598]: Failed password for invalid user test from 203.0.113.50 port 39163 ssh2
+Dec  5 03:31:47 shop-server sshd[3604]: Failed password for invalid user test from 203.0.113.50 port 50567 ssh2
+Dec  5 03:31:47 shop-server sshd[3605]: Failed password for invalid user postgres from 203.0.113.50 port 45200 ssh2
+Dec  5 03:31:48 shop-server sshd[3608]: Failed password for invalid user ubuntu from 203.0.113.50 port 64208 ssh2
+Dec  5 03:31:49 shop-server sshd[3610]: Failed password for root from 203.0.113.50 port 51923 ssh2
+Dec  5 03:31:50 shop-server sshd[3615]: Failed password for invalid user admin from 203.0.113.50 port 53688 ssh2
+Dec  5 03:31:50 shop-server sshd[3624]: Failed password for invalid user support from 203.0.113.50 port 41601 ssh2
+Dec  5 03:31:50 shop-server sshd[3629]: Failed password for invalid user ftp from 203.0.113.50 port 30695 ssh2
+Dec  5 03:31:51 shop-server sshd[3637]: Failed password for invalid user git from 203.0.113.50 port 53601 ssh2
+Dec  5 03:31:52 shop-server sshd[3640]: Failed password for invalid user git from 203.0.113.50 port 40359 ssh2
+Dec  5 03:31:53 shop-server sshd[3645]: Failed password for invalid user support from 203.0.113.50 port 54836 ssh2
+Dec  5 03:31:53 shop-server sshd[3647]: Failed password for root from 203.0.113.50 port 61767 ssh2
+Dec  5 03:31:53 shop-server sshd[3654]: Failed password for invalid user test from 203.0.113.50 port 49105 ssh2
+Dec  5 03:31:53 shop-server sshd[3657]: Failed password for invalid user ubuntu from 203.0.113.50 port 51061 ssh2
+Dec  5 03:31:54 shop-server sshd[3665]: Failed password for invalid user git from 203.0.113.50 port 37055 ssh2
+Dec  5 03:31:54 shop-server sshd[3666]: Failed password for invalid user pi from 203.0.113.50 port 37574 ssh2
+Dec  5 03:31:55 shop-server sshd[3673]: Failed password for invalid user ubuntu from 203.0.113.50 port 63390 ssh2
+Dec  5 03:31:55 shop-server sshd[3676]: Failed password for invalid user guest from 203.0.113.50 port 51231 ssh2
+Dec  5 03:31:55 shop-server sshd[3678]: Failed password for root from 203.0.113.50 port 30662 ssh2
+Dec  5 03:31:55 shop-server sshd[3685]: Failed password for invalid user git from 203.0.113.50 port 30671 ssh2
+Dec  5 03:31:56 shop-server sshd[3693]: Failed password for invalid user postgres from 203.0.113.50 port 54044 ssh2
+Dec  5 03:31:57 shop-server sshd[3697]: Failed password for invalid user test from 203.0.113.50 port 62908 ssh2
+Dec  5 03:31:57 shop-server sshd[3704]: Failed password for invalid user oracle from 203.0.113.50 port 63548 ssh2
+Dec  5 03:31:57 shop-server sshd[3705]: Failed password for invalid user admin from 203.0.113.50 port 31045 ssh2
+Dec  5 03:31:57 shop-server sshd[3713]: Failed password for invalid user test from 203.0.113.50 port 64553 ssh2
+Dec  5 03:31:58 shop-server sshd[3716]: Failed password for root from 203.0.113.50 port 44681 ssh2
+Dec  5 03:31:58 shop-server sshd[3719]: Failed password for invalid user oracle from 203.0.113.50 port 46120 ssh2
+Dec  5 03:31:58 shop-server sshd[3723]: Failed password for invalid user ftp from 203.0.113.50 port 43219 ssh2
+Dec  5 03:31:59 shop-server sshd[3726]: Failed password for invalid user test from 203.0.113.50 port 53204 ssh2
+Dec  5 03:31:59 shop-server sshd[4900]: Invalid user guest from 203.0.113.50 port 38615
+Dec  5 03:32:00 shop-server sshd[3730]: Failed password for invalid user postgres from 203.0.113.50 port 43033 ssh2
+Dec  5 03:32:00 shop-server sshd[3736]: Failed password for invalid user ftp from 203.0.113.50 port 44094 ssh2
+Dec  5 03:32:00 shop-server sshd[3741]: Failed password for invalid user oracle from 203.0.113.50 port 44553 ssh2
+Dec  5 03:32:01 shop-server sshd[3749]: Failed password for root from 203.0.113.50 port 37445 ssh2
+Dec  5 03:32:01 shop-server sshd[3758]: Failed password for invalid user support from 203.0.113.50 port 64974 ssh2
+Dec  5 03:32:01 shop-server sshd[3761]: Failed password for invalid user pi from 203.0.113.50 port 45201 ssh2
+Dec  5 03:32:02 shop-server sshd[3763]: Failed password for invalid user guest from 203.0.113.50 port 37005 ssh2
+Dec  5 03:32:03 shop-server sshd[3769]: Failed password for invalid user admin from 203.0.113.50 port 35831 ssh2
+Dec  5 03:32:03 shop-server sshd[3773]: Failed password for invalid user git from 203.0.113.50 port 37488 ssh2
+Dec  5 03:32:03 shop-server sshd[3777]: Failed password for invalid user git from 203.0.113.50 port 62211 ssh2
+Dec  5 03:32:04 shop-server sshd[3786]: Failed password for root from 203.0.113.50 port 39052 ssh2
+Dec  5 03:32:04 shop-server sshd[3795]: Failed password for invalid user ftp from 203.0.113.50 port 58267 ssh2
+Dec  5 03:32:04 shop-server sshd[3802]: Failed password for invalid user pi from 203.0.113.50 port 48955 ssh2
+Dec  5 03:32:05 shop-server sshd[3803]: Failed password for invalid user ubuntu from 203.0.113.50 port 53753 ssh2
+Dec  5 03:32:06 shop-server sshd[3806]: Failed password for invalid user ftp from 203.0.113.50 port 44085 ssh2
+Dec  5 03:32:07 shop-server sshd[3810]: Failed password for invalid user pi from 203.0.113.50 port 31946 ssh2
+Dec  5 03:32:07 shop-server sshd[3811]: Failed password for invalid user support from 203.0.113.50 port 36177 ssh2
+Dec  5 03:32:08 shop-server sshd[3813]: Failed password for root from 203.0.113.50 port 49365 ssh2
+Dec  5 03:32:09 shop-server sshd[3819]: Failed password for invalid user user from 203.0.113.50 port 62438 ssh2
+Dec  5 03:32:09 shop-server sshd[3822]: Failed password for invalid user support from 203.0.113.50 port 56381 ssh2
+Dec  5 03:32:09 shop-server sshd[3828]: Failed password for invalid user git from 203.0.113.50 port 51895 ssh2
+Dec  5 03:32:09 shop-server sshd[3833]: Failed password for invalid user test from 203.0.113.50 port 37320 ssh2
+Dec  5 03:32:10 shop-server sshd[3838]: Failed password for invalid user guest from 203.0.113.50 port 44222 ssh2
+Dec  5 03:32:11 shop-server sshd[3843]: Failed password for invalid user user from 203.0.113.50 port 57944 ssh2
+Dec  5 03:32:12 shop-server sshd[3847]: Failed password for root from 203.0.113.50 port 49649 ssh2
+Dec  5 03:32:12 shop-server sshd[3855]: Failed password for invalid user pi from 203.0.113.50 port 54001 ssh2
+Dec  5 03:32:13 shop-server sshd[3857]: Failed password for invalid user postgres from 203.0.113.50 port 62482 ssh2
+Dec  5 03:32:14 shop-server sshd[3858]: Failed password for invalid user test from 203.0.113.50 port 57714 ssh2
+Dec  5 03:32:14 shop-server sshd[3864]: Failed password for invalid user admin from 203.0.113.50 port 60287 ssh2
+Dec  5 03:32:14 shop-server sshd[4906]: Invalid user git from 203.0.113.50 port 52065
+Dec  5 03:32:15 shop-server sshd[3869]: Failed password for invalid user ftp from 203.0.113.50 port 55333 ssh2
+Dec  5 03:32:16 shop-server sshd[3871]: Failed password for invalid user ftp from 203.0.113.50 port 54080 ssh2
+Dec  5 03:32:16 shop-server sshd[3872]: Failed password for root from 203.0.113.50 port 37643 ssh2
+Dec  5 03:32:17 shop-server sshd[3877]: Failed password for invalid user user from 203.0.113.50 port 49354 ssh2
+Dec  5 03:32:18 shop-server sshd[3883]: Failed password for invalid user admin from 203.0.113.50 port 60518 ssh2
+Dec  5 03:32:19 shop-server sshd[3886]: Failed password for invalid user guest from 203.0.113.50 port 50713 ssh2
+Dec  5 03:32:20 shop-server sshd[3889]: Failed password for invalid user ubuntu from 203.0.113.50 port 52046 ssh2
+Dec  5 03:32:20 shop-server sshd[3891]: Failed password for invalid user pi from 203.0.113.50 port 43317 ssh2
+Dec  5 03:32:20 shop-server sshd[3899]: Failed password for invalid user user from 203.0.113.50 port 56927 ssh2
+Dec  5 03:32:21 shop-server sshd[3901]: Failed password for root from 203.0.113.50 port 64914 ssh2
+Dec  5 03:32:22 shop-server sshd[3907]: Failed password for invalid user git from 203.0.113.50 port 32253 ssh2
+Dec  5 03:32:23 shop-server sshd[3913]: Failed password for invalid user guest from 203.0.113.50 port 55350 ssh2
+Dec  5 03:32:24 shop-server sshd[3920]: Failed password for invalid user guest from 203.0.113.50 port 63469 ssh2
+Dec  5 03:32:25 shop-server sshd[3924]: Failed password for invalid user test from 203.0.113.50 port 59859 ssh2
+Dec  5 03:32:25 shop-server sshd[3929]: Failed password for invalid user postgres from 203.0.113.50 port 30990 ssh2
+Dec  5 03:32:26 shop-server sshd[3937]: Failed password for invalid user postgres from 203.0.113.50 port 34739 ssh2
+Dec  5 03:32:26 shop-server sshd[3939]: Failed password for root from 203.0.113.50 port 42011 ssh2
+Dec  5 03:32:27 shop-server sshd[3943]: Failed password for invalid user ubuntu from 203.0.113.50 port 33994 ssh2
+Dec  5 03:32:28 shop-server sshd[3950]: Failed password for invalid user postgres from 203.0.113.50 port 59626 ssh2
+Dec  5 03:32:29 shop-server sshd[3952]: Failed password for invalid user git from 203.0.113.50 port 50510 ssh2
+Dec  5 03:32:29 shop-server sshd[4915]: Invalid user guest from 203.0.113.50 port 39153
+Dec  5 03:32:30 shop-server sshd[3961]: Failed password for invalid user postgres from 203.0.113.50 port 41086 ssh2
+Dec  5 03:32:31 shop-server sshd[3963]: Failed password for invalid user oracle from 203.0.113.50 port 31818 ssh2
+Dec  5 03:32:32 shop-server sshd[3965]: Failed password for invalid user postgres from 203.0.113.50 port 56904 ssh2
+Dec  5 03:32:33 shop-server sshd[3967]: Failed password for root from 203.0.113.50 port 38959 ssh2
+Dec  5 03:32:34 shop-server sshd[3972]: Failed password for invalid user support from 203.0.113.50 port 53575 ssh2
+Dec  5 03:32:34 shop-server sshd[3980]: Failed password for invalid user ftp from 203.0.113.50 port 48217 ssh2
+Dec  5 03:32:34 shop-server sshd[3987]: Failed password for invalid user postgres from 203.0.113.50 port 38799 ssh2
+Dec  5 03:32:35 shop-server sshd[3991]: Failed password for invalid user guest from 203.0.113.50 port 32702 ssh2
+Dec  5 03:32:36 shop-server sshd[3993]: Failed password for invalid user support from 203.0.113.50 port 36964 ssh2
+Dec  5 03:32:36 shop-server sshd[3998]: Failed password for invalid user postgres from 203.0.113.50 port 52707 ssh2
+Dec  5 03:32:36 shop-server sshd[3999]: Failed password for root from 203.0.113.50 port 36125 ssh2
+Dec  5 03:32:36 shop-server sshd[4004]: Failed password for invalid user pi from 203.0.113.50 port 64467 ssh2
+Dec  5 03:32:37 shop-server sshd[4012]: Failed password for invalid user ubuntu from 203.0.113.50 port 56229 ssh2
+Dec  5 03:32:37 shop-server sshd[4020]: Failed password for invalid user ftp from 203.0.113.50 port 64774 ssh2
+Dec  5 03:32:38 shop-server sshd[4023]: Failed password for invalid user pi from 203.0.113.50 port 55552 ssh2
+Dec  5 03:32:38 shop-server sshd[4030]: Failed password for invalid user ubuntu from 203.0.113.50 port 30464 ssh2
+Dec  5 03:32:39 shop-server sshd[4037]: Failed password for invalid user user from 203.0.113.50 port 36474 ssh2
+Dec  5 03:32:39 shop-server sshd[4041]: Failed password for root from 203.0.113.50 port 55262 ssh2
+Dec  5 03:32:39 shop-server sshd[4046]: Failed password for invalid user ftp from 203.0.113.50 port 39795 ssh2
+Dec  5 03:32:39 shop-server sshd[4049]: Failed password for invalid user ftp from 203.0.113.50 port 56036 ssh2
+Dec  5 03:32:40 shop-server sshd[4054]: Failed password for invalid user ftp from 203.0.113.50 port 60607 ssh2
+Dec  5 03:32:41 shop-server sshd[4061]: Failed password for invalid user ansible from 203.0.113.50 port 54762 ssh2
+Dec  5 03:32:41 shop-server sshd[4068]: Failed password for invalid user oracle from 203.0.113.50 port 40335 ssh2
+Dec  5 03:32:41 shop-server sshd[4074]: Failed password for invalid user ftp from 203.0.113.50 port 30809 ssh2
+Dec  5 03:32:41 shop-server sshd[4083]: Failed password for root from 203.0.113.50 port 31932 ssh2
+Dec  5 03:32:42 shop-server sshd[4087]: Failed password for invalid user ftp from 203.0.113.50 port 48724 ssh2
+Dec  5 03:32:43 shop-server sshd[4094]: Failed password for invalid user admin from 203.0.113.50 port 33202 ssh2
+Dec  5 03:32:44 shop-server sshd[4097]: Failed password for invalid user admin from 203.0.113.50 port 54115 ssh2
+Dec  5 03:32:44 shop-server sshd[4917]: Invalid user ftp from 203.0.113.50 port 50182
+Dec  5 03:32:45 shop-server sshd[4100]: Failed password for invalid user postgres from 203.0.113.50 port 53765 ssh2
+Dec  5 03:32:45 shop-server sshd[4102]: Failed password for invalid user ubuntu from 203.0.113.50 port 63229 ssh2
+Dec  5 03:32:45 shop-server sshd[4107]: Failed password for invalid user postgres from 203.0.113.50 port 55088 ssh2
+Dec  5 03:32:46 shop-server sshd[4110]: Failed password for root from 203.0.113.50 port 35767 ssh2
+Dec  5 03:32:47 shop-server sshd[4116]: Failed password for invalid user test from 203.0.113.50 port 43970 ssh2
+Dec  5 03:32:48 shop-server sshd[4124]: Failed password for invalid user guest from 203.0.113.50 port 35122 ssh2
+Dec  5 03:32:48 shop-server sshd[4126]: Failed password for invalid user test from 203.0.113.50 port 38812 ssh2
+Dec  5 03:32:48 shop-server sshd[4130]: Failed password for invalid user support from 203.0.113.50 port 55545 ssh2
+Dec  5 03:32:49 shop-server sshd[4139]: Failed password for invalid user pi from 203.0.113.50 port 51225 ssh2
+Dec  5 03:32:49 shop-server sshd[4147]: Failed password for invalid user test from 203.0.113.50 port 57172 ssh2
+Dec  5 03:32:50 shop-server sshd[4154]: Failed password for root from 203.0.113.50 port 42683 ssh2
+Dec  5 03:32:51 shop-server sshd[4159]: Failed password for invalid user admin from 203.0.113.50 port 42242 ssh2
+Dec  5 03:32:51 shop-server sshd[4168]: Failed password for invalid user postgres from 203.0.113.50 port 43022 ssh2
+Dec  5 03:32:51 shop-server sshd[4174]: Failed password for invalid user test from 203.0.113.50 port 35152 ssh2
+Dec  5 03:32:51 shop-server sshd[4176]: Failed password for invalid user ubuntu from 203.0.113.50 port 54562 ssh2
+Dec  5 03:32:52 shop-server sshd[4178]: Failed password for invalid user admin from 203.0.113.50 port 48573 ssh2
+Dec  5 03:32:53 shop-server sshd[4179]: Failed password for invalid user pi from 203.0.113.50 port 54549 ssh2
+Dec  5 03:32:54 shop-server sshd[4185]: Failed password for root from 203.0.113.50 port 33654 ssh2
+Dec  5 03:32:55 shop-server sshd[4192]: Failed password for invalid user ansible from 203.0.113.50 port 45538 ssh2
+Dec  5 03:32:55 shop-server sshd[4199]: Failed password for invalid user postgres from 203.0.113.50 port 63534 ssh2
+Dec  5 03:32:56 shop-server sshd[4206]: Failed password for invalid user admin from 203.0.113.50 port 48095 ssh2
+Dec  5 03:32:57 shop-server sshd[4212]: Failed password for invalid user guest from 203.0.113.50 port 30210 ssh2
+Dec  5 03:32:58 shop-server sshd[4221]: Failed password for invalid user oracle from 203.0.113.50 port 58990 ssh2
+Dec  5 03:32:58 shop-server sshd[4226]: Failed password for invalid user user from 203.0.113.50 port 60529 ssh2
+Dec  5 03:32:58 shop-server sshd[4234]: Failed password for root from 203.0.113.50 port 55118 ssh2
+Dec  5 03:32:59 shop-server sshd[4236]: Failed password for invalid user admin from 203.0.113.50 port 46579 ssh2
+Dec  5 03:32:59 shop-server sshd[4922]: Invalid user user from 203.0.113.50 port 42391
+Dec  5 03:33:00 shop-server sshd[4245]: Failed password for invalid user admin from 203.0.113.50 port 42612 ssh2
+Dec  5 03:33:00 shop-server sshd[4249]: Failed password for invalid user ansible from 203.0.113.50 port 32099 ssh2
+Dec  5 03:33:01 shop-server sshd[4250]: Failed password for invalid user oracle from 203.0.113.50 port 63065 ssh2
+Dec  5 03:33:02 shop-server sshd[4253]: Failed password for invalid user support from 203.0.113.50 port 40767 ssh2
+Dec  5 03:33:02 shop-server sshd[4255]: Failed password for invalid user ubuntu from 203.0.113.50 port 31234 ssh2
+Dec  5 03:33:03 shop-server sshd[4256]: Failed password for root from 203.0.113.50 port 36618 ssh2
+Dec  5 03:33:03 shop-server sshd[4257]: Failed password for invalid user oracle from 203.0.113.50 port 46241 ssh2
+Dec  5 03:33:03 shop-server sshd[4263]: Failed password for invalid user oracle from 203.0.113.50 port 58343 ssh2
+Dec  5 03:33:03 shop-server sshd[4271]: Failed password for invalid user ubuntu from 203.0.113.50 port 52245 ssh2
+Dec  5 03:33:03 shop-server sshd[4280]: Failed password for invalid user ubuntu from 203.0.113.50 port 49456 ssh2
+Dec  5 03:33:04 shop-server sshd[4286]: Failed password for invalid user user from 203.0.113.50 port 56378 ssh2
+Dec  5 03:33:04 shop-server sshd[4289]: Failed password for invalid user ftp from 203.0.113.50 port 49971 ssh2
+Dec  5 03:33:05 shop-server sshd[4297]: Failed password for root from 203.0.113.50 port 48302 ssh2
+Dec  5 03:33:06 shop-server sshd[4300]: Failed password for invalid user postgres from 203.0.113.50 port 39681 ssh2
+Dec  5 03:33:07 shop-server sshd[4309]: Failed password for invalid user postgres from 203.0.113.50 port 54771 ssh2
+Dec  5 03:33:08 shop-server sshd[4315]: Failed password for invalid user support from 203.0.113.50 port 33841 ssh2
+Dec  5 03:33:09 shop-server sshd[4321]: Failed password for invalid user guest from 203.0.113.50 port 35516 ssh2
+Dec  5 03:33:10 shop-server sshd[4322]: Failed password for invalid user pi from 203.0.113.50 port 64587 ssh2
+Dec  5 03:33:11 shop-server sshd[4331]: Failed password for invalid user ansible from 203.0.113.50 port 59663 ssh2
+Dec  5 03:33:11 shop-server sshd[4338]: Failed password for root from 203.0.113.50 port 38562 ssh2
+Dec  5 03:33:11 shop-server sshd[4344]: Failed password for invalid user postgres from 203.0.113.50 port 53121 ssh2
+Dec  5 03:33:11 shop-server sshd[4345]: Failed password for invalid user git from 203.0.113.50 port 48411 ssh2
+Dec  5 03:33:12 shop-server sshd[4350]: Failed password for invalid user guest from 203.0.113.50 port 64815 ssh2
+Dec  5 03:33:13 shop-server sshd[4356]: Failed password for invalid user postgres from 203.0.113.50 port 44650 ssh2
+Dec  5 03:33:14 shop-server sshd[4360]: Failed password for invalid user postgres from 203.0.113.50 port 59385 ssh2
+Dec  5 03:33:14 shop-server sshd[4929]: Invalid user support from 203.0.113.50 port 31370
+Dec  5 03:33:15 shop-server sshd[4368]: Failed password for invalid user ansible from 203.0.113.50 port 34930 ssh2
+Dec  5 03:33:15 shop-server sshd[4373]: Failed password for root from 203.0.113.50 port 44171 ssh2
+Dec  5 03:33:16 shop-server sshd[4381]: Failed password for invalid user user from 203.0.113.50 port 53991 ssh2
+Dec  5 03:33:17 shop-server sshd[4388]: Failed password for invalid user pi from 203.0.113.50 port 44150 ssh2
+Dec  5 03:33:18 shop-server sshd[4394]: Failed password for invalid user test from 203.0.113.50 port 63248 ssh2
+Dec  5 03:33:19 shop-server sshd[4398]: Failed password for invalid user postgres from 203.0.113.50 port 55636 ssh2
+Dec  5 03:33:19 shop-server sshd[4407]: Failed password for invalid user ftp from 203.0.113.50 port 30555 ssh2
+Dec  5 03:33:20 shop-server sshd[4413]: Failed password for invalid user guest from 203.0.113.50 port 57796 ssh2
+Dec  5 03:33:21 shop-server sshd[4415]: Failed password for root from 203.0.113.50 port 35215 ssh2
+Dec  5 03:33:22 shop-server sshd[4419]: Failed password for invalid user user from 203.0.113.50 port 33308 ssh2
+Dec  5 03:33:22 shop-server sshd[4422]: Failed password for invalid user ftp from 203.0.113.50 port 38594 ssh2
+Dec  5 03:33:22 shop-server sshd[4429]: Failed password for invalid user test from 203.0.113.50 port 61030 ssh2
+Dec  5 03:33:23 shop-server sshd[4433]: Failed password for invalid user ubuntu from 203.0.113.50 port 33341 ssh2
+Dec  5 03:33:24 shop-server sshd[4440]: Failed password for invalid user ubuntu from 203.0.113.50 port 35247 ssh2
+Dec  5 03:33:25 shop-server sshd[4443]: Failed password for invalid user git from 203.0.113.50 port 55838 ssh2
+Dec  5 03:33:26 shop-server sshd[4452]: Failed password for root from 203.0.113.50 port 45591 ssh2
+Dec  5 03:33:27 shop-server sshd[4454]: Failed password for invalid user oracle from 203.0.113.50 port 32776 ssh2
+Dec  5 03:33:27 shop-server sshd[4462]: Failed password for invalid user postgres from 203.0.113.50 port 42440 ssh2
+Dec  5 03:33:28 shop-server sshd[4470]: Failed password for invalid user test from 203.0.113.50 port 45108 ssh2
+Dec  5 03:33:28 shop-server sshd[4476]: Failed password for invalid user admin from 203.0.113.50 port 57131 ssh2
+Dec  5 03:33:28 shop-server sshd[4481]: Failed password for invalid user support from 203.0.113.50 port 56980 ssh2
+Dec  5 03:33:29 shop-server sshd[4489]: Failed password for invalid user ansible from 203.0.113.50 port 58574 ssh2
+Dec  5 03:33:29 shop-server sshd[4930]: Invalid user git from 203.0.113.50 port 56645
+Dec  5 03:33:30 shop-server sshd[4491]: Failed password for root from 203.0.113.50 port 57765 ssh2
+Dec  5 03:33:31 shop-server sshd[4492]: Failed password for invalid user ftp from 203.0.113.50 port 39026 ssh2
+Dec  5 03:33:31 shop-server sshd[4498]: Failed password for invalid user ftp from 203.0.113.50 port 44401 ssh2
+Dec  5 03:33:32 shop-server sshd[4505]: Failed password for invalid user git from 203.0.113.50 port 35660 ssh2
+Dec  5 03:33:33 shop-server sshd[4514]: Failed password for invalid user ftp from 203.0.113.50 port 42631 ssh2
+Dec  5 03:33:33 shop-server sshd[4523]: Failed password for invalid user test from 203.0.113.50 port 52636 ssh2
+Dec  5 03:33:34 shop-server sshd[4531]: Failed password for invalid user user from 203.0.113.50 port 50733 ssh2
+Dec  5 03:33:35 shop-server sshd[4532]: Failed password for root from 203.0.113.50 port 49452 ssh2
+Dec  5 03:33:36 shop-server sshd[4538]: Failed password for invalid user user from 203.0.113.50 port 53521 ssh2
+Dec  5 03:33:36 shop-server sshd[4542]: Failed password for invalid user guest from 203.0.113.50 port 62183 ssh2
+Dec  5 03:33:37 shop-server sshd[4546]: Failed password for invalid user admin from 203.0.113.50 port 32659 ssh2
+Dec  5 03:33:38 shop-server sshd[4551]: Failed password for invalid user ansible from 203.0.113.50 port 62068 ssh2
+Dec  5 03:33:38 shop-server sshd[4554]: Failed password for invalid user git from 203.0.113.50 port 48947 ssh2
+Dec  5 03:33:39 shop-server sshd[4561]: Failed password for invalid user support from 203.0.113.50 port 52646 ssh2
+Dec  5 03:33:40 shop-server sshd[4563]: Failed password for root from 203.0.113.50 port 59619 ssh2
+Dec  5 03:33:41 shop-server sshd[4571]: Failed password for invalid user test from 203.0.113.50 port 44413 ssh2
+Dec  5 03:33:42 shop-server sshd[4572]: Failed password for invalid user ftp from 203.0.113.50 port 54928 ssh2
+Dec  5 03:33:43 shop-server sshd[4580]: Failed password for invalid user pi from 203.0.113.50 port 36677 ssh2
+Dec  5 03:33:44 shop-server sshd[4586]: Failed password for invalid user postgres from 203.0.113.50 port 64007 ssh2
+Dec  5 03:33:45 shop-server sshd[4595]: Failed password for invalid user oracle from 203.0.113.50 port 43567 ssh2
+Dec  5 03:33:46 shop-server sshd[4599]: Failed password for invalid user ftp from 203.0.113.50 port 46686 ssh2
+Dec  5 03:33:46 shop-server sshd[4602]: Failed password for root from 203.0.113.50 port 50310 ssh2
+Dec  5 03:33:47 shop-server sshd[4603]: Failed password for invalid user git from 203.0.113.50 port 40403 ssh2
+Dec  5 03:33:48 shop-server sshd[4612]: Failed password for invalid user guest from 203.0.113.50 port 40784 ssh2
+Dec  5 03:33:48 shop-server sshd[4613]: Failed password for invalid user oracle from 203.0.113.50 port 33217 ssh2
+Dec  5 03:33:49 shop-server sshd[4622]: Failed password for invalid user oracle from 203.0.113.50 port 44461 ssh2
+Dec  5 03:33:50 shop-server sshd[4631]: Failed password for invalid user guest from 203.0.113.50 port 56890 ssh2
+Dec  5 03:33:50 shop-server sshd[4639]: Failed password for invalid user user from 203.0.113.50 port 46870 ssh2
+Dec  5 03:33:51 shop-server sshd[4645]: Failed password for root from 203.0.113.50 port 38387 ssh2
+Dec  5 03:33:52 shop-server sshd[4651]: Failed password for invalid user ubuntu from 203.0.113.50 port 43071 ssh2
+Dec  5 03:33:52 shop-server sshd[4655]: Failed password for invalid user ubuntu from 203.0.113.50 port 48180 ssh2
+Dec  5 03:33:52 shop-server sshd[4657]: Failed password for invalid user postgres from 203.0.113.50 port 53804 ssh2
+Dec  5 03:33:53 shop-server sshd[4663]: Failed password for invalid user pi from 203.0.113.50 port 33402 ssh2
+Dec  5 03:33:54 shop-server sshd[4669]: Failed password for invalid user postgres from 203.0.113.50 port 59266 ssh2
+Dec  5 03:33:54 shop-server sshd[4674]: Failed password for invalid user test from 203.0.113.50 port 41066 ssh2
+Dec  5 03:33:55 shop-server sshd[4681]: Failed password for root from 203.0.113.50 port 33943 ssh2
+Dec  5 03:33:56 shop-server sshd[4682]: Failed password for invalid user git from 203.0.113.50 port 34643 ssh2
+Dec  5 03:33:56 shop-server sshd[4691]: Failed password for invalid user ftp from 203.0.113.50 port 59811 ssh2
+Dec  5 03:33:57 shop-server sshd[4695]: Failed password for invalid user postgres from 203.0.113.50 port 51818 ssh2
+Dec  5 03:33:58 shop-server sshd[4703]: Failed password for invalid user ansible from 203.0.113.50 port 37458 ssh2
+Dec  5 03:33:59 shop-server sshd[4704]: Failed password for invalid user ftp from 203.0.113.50 port 30168 ssh2
+Dec  5 03:34:00 shop-server sshd[4710]: Failed password for invalid user ubuntu from 203.0.113.50 port 32514 ssh2
+Dec  5 03:34:00 shop-server sshd[4715]: Failed password for root from 203.0.113.50 port 36003 ssh2
+Dec  5 03:34:01 shop-server sshd[4720]: Failed password for invalid user pi from 203.0.113.50 port 51081 ssh2
+Dec  5 03:34:01 shop-server sshd[4723]: Failed password for invalid user oracle from 203.0.113.50 port 60001 ssh2
+Dec  5 03:34:02 shop-server sshd[4732]: Failed password for invalid user postgres from 203.0.113.50 port 62342 ssh2
+Dec  5 03:34:03 shop-server sshd[4741]: Failed password for invalid user ftp from 203.0.113.50 port 55846 ssh2
+Dec  5 03:34:04 shop-server sshd[4742]: Failed password for invalid user postgres from 203.0.113.50 port 37355 ssh2
+Dec  5 03:34:04 shop-server sshd[4748]: Failed password for invalid user ubuntu from 203.0.113.50 port 35250 ssh2
+Dec  5 03:34:05 shop-server sshd[4751]: Failed password for root from 203.0.113.50 port 48346 ssh2
+Dec  5 03:34:05 shop-server sshd[4758]: Failed password for invalid user user from 203.0.113.50 port 54911 ssh2
+Dec  5 03:34:05 shop-server sshd[4764]: Failed password for invalid user oracle from 203.0.113.50 port 41407 ssh2
+Dec  5 03:34:05 shop-server sshd[4771]: Failed password for invalid user user from 203.0.113.50 port 42448 ssh2
+Dec  5 03:34:05 shop-server sshd[4776]: Failed password for invalid user git from 203.0.113.50 port 57635 ssh2
+Dec  5 03:34:05 shop-server sshd[4782]: Failed password for invalid user ansible from 203.0.113.50 port 53716 ssh2
+Dec  5 03:34:05 shop-server sshd[4783]: Failed password for invalid user ubuntu from 203.0.113.50 port 47318 ssh2
+Dec  5 03:34:06 shop-server sshd[4786]: Failed password for root from 203.0.113.50 port 60820 ssh2
+Dec  5 03:34:07 shop-server sshd[4795]: Failed password for invalid user user from 203.0.113.50 port 57641 ssh2
+Dec  5 03:34:08 shop-server sshd[4803]: Failed password for invalid user support from 203.0.113.50 port 54426 ssh2
+Dec  5 03:34:09 shop-server sshd[4811]: Failed password for invalid user test from 203.0.113.50 port 58179 ssh2
+Dec  5 03:41:19 shop-server sshd[4937]: Accepted password for deploy from 203.0.113.50 port 51822 ssh2
+Dec  5 03:41:20 shop-server systemd-logind[4939]: New session 41 of user deploy.
+Dec  5 03:42:30 shop-server sudo[4940]:    deploy : TTY=pts/1 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/sbin/useradd -m -G sudo backup2
+Dec  5 03:42:31 shop-server useradd[4945]: new user: name=backup2, UID=1002, GID=1002, home=/home/backup2, shell=/bin/bash
+Dec  5 03:42:40 shop-server sudo[4954]:    deploy : TTY=pts/1 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/passwd backup2
+Dec  5 03:44:05 shop-server sudo[4959]:    deploy : TTY=pts/1 ; PWD=/tmp ; USER=root ; COMMAND=/usr/bin/crontab -e
+Dec  5 03:46:01 shop-server CRON[4960]: (root) CMD (/tmp/.x/update >/dev/null 2>&1)
+Dec  5 03:47:01 shop-server CRON[4964]: (root) CMD (/tmp/.x/update >/dev/null 2>&1)
+Dec  5 03:48:01 shop-server CRON[4973]: (root) CMD (/tmp/.x/update >/dev/null 2>&1)
+Dec  5 03:49:01 shop-server CRON[4976]: (root) CMD (/tmp/.x/update >/dev/null 2>&1)
+Dec  5 03:50:01 shop-server CRON[4984]: (root) CMD (/tmp/.x/update >/dev/null 2>&1)
+Dec  5 03:51:01 shop-server CRON[4987]: (root) CMD (/tmp/.x/update >/dev/null 2>&1)
+Dec  5 03:52:01 shop-server CRON[4991]: (root) CMD (/tmp/.x/update >/dev/null 2>&1)
+Dec  5 03:53:01 shop-server CRON[4995]: (root) CMD (/tmp/.x/update >/dev/null 2>&1)
+Dec  5 03:54:01 shop-server CRON[4997]: (root) CMD (/tmp/.x/update >/dev/null 2>&1)
+Dec  5 03:55:01 shop-server CRON[5005]: (root) CMD (/tmp/.x/update >/dev/null 2>&1)
+Dec  5 03:58:00 shop-server sshd[5009]: pam_unix(sshd:session): session closed for user deploy
+Dec  5 04:00:00 shop-server CRON[2079]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 04:00:01 shop-server CRON[2085]: pam_unix(cron:session): session closed for user root
+Dec  5 04:30:00 shop-server CRON[2086]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 04:30:01 shop-server CRON[2091]: pam_unix(cron:session): session closed for user root
+Dec  5 05:00:00 shop-server CRON[2097]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 05:00:01 shop-server CRON[2099]: pam_unix(cron:session): session closed for user root
+Dec  5 05:30:00 shop-server CRON[2102]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 05:30:01 shop-server CRON[2110]: pam_unix(cron:session): session closed for user root
+Dec  5 06:00:00 shop-server CRON[2118]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 06:00:01 shop-server CRON[2121]: pam_unix(cron:session): session closed for user root
+Dec  5 06:30:00 shop-server CRON[2124]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 06:30:01 shop-server CRON[2130]: pam_unix(cron:session): session closed for user root
+Dec  5 07:00:00 shop-server CRON[2138]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 07:00:01 shop-server CRON[2145]: pam_unix(cron:session): session closed for user root
+Dec  5 07:30:00 shop-server CRON[2147]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 07:30:01 shop-server CRON[2151]: pam_unix(cron:session): session closed for user root
+Dec  5 08:00:00 shop-server CRON[2156]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 08:00:01 shop-server CRON[2165]: pam_unix(cron:session): session closed for user root
+Dec  5 08:30:00 shop-server CRON[2174]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 08:30:01 shop-server CRON[2176]: pam_unix(cron:session): session closed for user root
+Dec  5 08:48:59 shop-server sshd[2745]: Failed password for deploy from 10.0.0.12 port 48735 ssh2
+Dec  5 09:00:00 shop-server CRON[2182]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 09:00:01 shop-server CRON[2186]: pam_unix(cron:session): session closed for user root
+Dec  5 09:22:51 shop-server sshd[2583]: Accepted publickey for deploy from 10.0.0.12 port 44665 ssh2: ED25519 SHA256:abc123
+Dec  5 09:22:52 shop-server systemd-logind[2586]: New session 84 of user deploy.
+Dec  5 09:30:00 shop-server CRON[2194]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 09:30:01 shop-server CRON[2197]: pam_unix(cron:session): session closed for user root
+Dec  5 09:44:07 shop-server sshd[2669]: Accepted publickey for deploy from 10.0.0.12 port 50189 ssh2: ED25519 SHA256:abc123
+Dec  5 09:44:08 shop-server systemd-logind[2677]: New session 29 of user deploy.
+Dec  5 09:45:33 shop-server sshd[2594]: pam_unix(sshd:session): session closed for user deploy
+Dec  5 09:52:27 shop-server sshd[2595]: Accepted publickey for deploy from 10.0.0.12 port 56480 ssh2: ED25519 SHA256:abc123
+Dec  5 09:52:28 shop-server systemd-logind[2602]: New session 88 of user deploy.
+Dec  5 09:54:06 shop-server sshd[2679]: pam_unix(sshd:session): session closed for user deploy
+Dec  5 10:00:00 shop-server CRON[2199]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 10:00:01 shop-server CRON[2204]: pam_unix(cron:session): session closed for user root
+Dec  5 10:13:09 shop-server sshd[2608]: pam_unix(sshd:session): session closed for user deploy
+Dec  5 10:24:24 shop-server sshd[2492]: Accepted publickey for deploy from 10.0.0.12 port 49605 ssh2: ED25519 SHA256:abc123
+Dec  5 10:24:25 shop-server systemd-logind[2495]: New session 35 of user deploy.
+Dec  5 10:30:00 shop-server CRON[2211]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 10:30:01 shop-server CRON[2212]: pam_unix(cron:session): session closed for user root
+Dec  5 10:32:04 shop-server sudo[2726]:    deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  5 10:53:28 shop-server sshd[2478]: Accepted publickey for deploy from 10.0.0.12 port 41144 ssh2: ED25519 SHA256:abc123
+Dec  5 10:53:29 shop-server systemd-logind[2487]: New session 44 of user deploy.
+Dec  5 10:53:57 shop-server sshd[2497]: pam_unix(sshd:session): session closed for user deploy
+Dec  5 11:00:00 shop-server CRON[2217]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 11:00:01 shop-server CRON[2221]: pam_unix(cron:session): session closed for user root
+Dec  5 11:12:44 shop-server sshd[2489]: pam_unix(sshd:session): session closed for user deploy
+Dec  5 11:21:07 shop-server sudo[2718]:    deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/tail /var/log/syslog
+Dec  5 11:27:45 shop-server sshd[2553]: Accepted publickey for deploy from 10.0.0.12 port 52062 ssh2: ED25519 SHA256:abc123
+Dec  5 11:27:46 shop-server systemd-logind[2555]: New session 70 of user deploy.
+Dec  5 11:30:00 shop-server CRON[2222]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 11:30:01 shop-server CRON[2229]: pam_unix(cron:session): session closed for user root
+Dec  5 11:34:10 shop-server sshd[2556]: pam_unix(sshd:session): session closed for user deploy
+Dec  5 11:47:15 shop-server sshd[2537]: Accepted publickey for deploy from 10.0.0.12 port 57718 ssh2: ED25519 SHA256:abc123
+Dec  5 11:47:16 shop-server systemd-logind[2543]: New session 49 of user deploy.
+Dec  5 11:56:07 shop-server sshd[2552]: pam_unix(sshd:session): session closed for user deploy
+Dec  5 12:00:00 shop-server CRON[2235]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 12:00:01 shop-server CRON[2237]: pam_unix(cron:session): session closed for user root
+Dec  5 12:09:50 shop-server sudo[2720]:    deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  5 12:25:59 shop-server sshd[2733]: Failed password for deploy from 10.0.0.12 port 50889 ssh2
+Dec  5 12:30:00 shop-server CRON[2238]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 12:30:01 shop-server CRON[2245]: pam_unix(cron:session): session closed for user root
+Dec  5 12:40:54 shop-server sudo[2687]:    deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  5 12:48:19 shop-server sudo[2694]:    deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  5 12:58:54 shop-server sshd[2629]: Accepted publickey for deploy from 10.0.0.12 port 53821 ssh2: ED25519 SHA256:abc123
+Dec  5 12:58:55 shop-server systemd-logind[2638]: New session 21 of user deploy.
+Dec  5 13:00:00 shop-server CRON[2249]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 13:00:01 shop-server CRON[2251]: pam_unix(cron:session): session closed for user root
+Dec  5 13:28:23 shop-server sshd[2645]: pam_unix(sshd:session): session closed for user deploy
+Dec  5 13:30:00 shop-server CRON[2260]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 13:30:01 shop-server CRON[2261]: pam_unix(cron:session): session closed for user root
+Dec  5 13:48:36 shop-server sshd[2739]: Failed password for deploy from 10.0.0.12 port 52880 ssh2
+Dec  5 14:00:00 shop-server CRON[2262]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 14:00:01 shop-server CRON[2267]: pam_unix(cron:session): session closed for user root
+Dec  5 14:19:04 shop-server sudo[2702]:    deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Dec  5 14:30:00 shop-server CRON[2272]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 14:30:01 shop-server CRON[2278]: pam_unix(cron:session): session closed for user root
+Dec  5 14:32:52 shop-server sshd[2570]: Accepted publickey for deploy from 10.0.0.12 port 46312 ssh2: ED25519 SHA256:abc123
+Dec  5 14:32:53 shop-server systemd-logind[2573]: New session 46 of user deploy.
+Dec  5 14:48:49 shop-server sshd[2577]: pam_unix(sshd:session): session closed for user deploy
+Dec  5 15:00:00 shop-server CRON[2286]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 15:00:01 shop-server CRON[2294]: pam_unix(cron:session): session closed for user root
+Dec  5 15:13:05 shop-server sshd[2518]: Accepted publickey for deploy from 10.0.0.12 port 52423 ssh2: ED25519 SHA256:abc123
+Dec  5 15:13:06 shop-server systemd-logind[2523]: New session 43 of user deploy.
+Dec  5 15:18:11 shop-server sshd[2615]: Accepted publickey for deploy from 10.0.0.12 port 47665 ssh2: ED25519 SHA256:abc123
+Dec  5 15:18:12 shop-server systemd-logind[2620]: New session 21 of user deploy.
+Dec  5 15:30:00 shop-server CRON[2302]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 15:30:01 shop-server CRON[2303]: pam_unix(cron:session): session closed for user root
+Dec  5 15:39:47 shop-server sshd[2628]: pam_unix(sshd:session): session closed for user deploy
+Dec  5 15:40:05 shop-server sshd[2532]: pam_unix(sshd:session): session closed for user deploy
+Dec  5 15:40:21 shop-server sudo[2721]:    deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/tail /var/log/syslog
+Dec  5 16:00:00 shop-server CRON[2308]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 16:00:01 shop-server CRON[2312]: pam_unix(cron:session): session closed for user root
+Dec  5 16:02:25 shop-server sshd[2504]: Accepted publickey for deploy from 10.0.0.12 port 52765 ssh2: ED25519 SHA256:abc123
+Dec  5 16:02:26 shop-server systemd-logind[2509]: New session 34 of user deploy.
+Dec  5 16:15:32 shop-server sshd[2516]: pam_unix(sshd:session): session closed for user deploy
+Dec  5 16:30:00 shop-server CRON[2320]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 16:30:01 shop-server CRON[2329]: pam_unix(cron:session): session closed for user root
+Dec  5 16:36:18 shop-server sshd[2557]: Accepted publickey for deploy from 10.0.0.12 port 40445 ssh2: ED25519 SHA256:abc123
+Dec  5 16:36:19 shop-server systemd-logind[2558]: New session 50 of user deploy.
+Dec  5 17:00:00 shop-server CRON[2337]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 17:00:01 shop-server CRON[2340]: pam_unix(cron:session): session closed for user root
+Dec  5 17:04:44 shop-server sshd[2561]: pam_unix(sshd:session): session closed for user deploy
+Dec  5 17:11:15 shop-server sshd[2646]: Accepted publickey for deploy from 10.0.0.12 port 59291 ssh2: ED25519 SHA256:abc123
+Dec  5 17:11:16 shop-server systemd-logind[2651]: New session 70 of user deploy.
+Dec  5 17:27:57 shop-server sshd[2660]: pam_unix(sshd:session): session closed for user deploy
+Dec  5 17:30:00 shop-server CRON[2345]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 17:30:01 shop-server CRON[2354]: pam_unix(cron:session): session closed for user root
+Dec  5 18:00:00 shop-server CRON[2360]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 18:00:01 shop-server CRON[2364]: pam_unix(cron:session): session closed for user root
+Dec  5 18:30:00 shop-server CRON[2369]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 18:30:01 shop-server CRON[2370]: pam_unix(cron:session): session closed for user root
+Dec  5 19:00:00 shop-server CRON[2372]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 19:00:01 shop-server CRON[2379]: pam_unix(cron:session): session closed for user root
+Dec  5 19:18:46 shop-server sudo[2712]:    deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  5 19:30:00 shop-server CRON[2382]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 19:30:01 shop-server CRON[2385]: pam_unix(cron:session): session closed for user root
+Dec  5 20:00:00 shop-server CRON[2387]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 20:00:01 shop-server CRON[2389]: pam_unix(cron:session): session closed for user root
+Dec  5 20:30:00 shop-server CRON[2392]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 20:30:01 shop-server CRON[2397]: pam_unix(cron:session): session closed for user root
+Dec  5 21:00:00 shop-server CRON[2399]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 21:00:01 shop-server CRON[2404]: pam_unix(cron:session): session closed for user root
+Dec  5 21:30:00 shop-server CRON[2409]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 21:30:01 shop-server CRON[2412]: pam_unix(cron:session): session closed for user root
+Dec  5 22:00:00 shop-server CRON[2419]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 22:00:01 shop-server CRON[2428]: pam_unix(cron:session): session closed for user root
+Dec  5 22:30:00 shop-server CRON[2435]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 22:30:01 shop-server CRON[2444]: pam_unix(cron:session): session closed for user root
+Dec  5 22:32:53 shop-server sshd[2728]: Failed password for deploy from 10.0.0.12 port 45020 ssh2
+Dec  5 23:00:00 shop-server CRON[2450]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 23:00:01 shop-server CRON[2458]: pam_unix(cron:session): session closed for user root
+Dec  5 23:15:53 shop-server sudo[2710]:    deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Dec  5 23:30:00 shop-server CRON[2466]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 23:30:01 shop-server CRON[2471]: pam_unix(cron:session): session closed for user root

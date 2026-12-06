@@ -1,0 +1,258 @@
+{
+ "id": "LOG",
+ "title": "Log และ Event ID",
+ "cards": [
+  {
+   "en": "Event 4624",
+   "say": "โฟร์-ซิกซ์-ทู-โฟร์",
+   "th": "Windows: login สำเร็จ (ดู LogonType และ IP ต้นทาง)",
+   "ex": "4624 type 10 from an external IP is suspicious."
+  },
+  {
+   "en": "Event 4625",
+   "say": "โฟร์-ซิกซ์-ทู-ไฟฟ์",
+   "th": "Windows: login ล้มเหลว (brute force/spraying ถ้าเกิดซ้ำ)",
+   "ex": "Many 4625 events from one IP mean brute force."
+  },
+  {
+   "en": "Event 4634 / 4647",
+   "say": "โฟร์-ซิกซ์-ทรี-โฟร์",
+   "th": "Windows: logoff",
+   "ex": "4634 marks the end of a session."
+  },
+  {
+   "en": "Event 4648",
+   "say": "โฟร์-ซิกซ์-โฟร์-เอท",
+   "th": "Windows: login ด้วยข้อมูลยืนยันที่ระบุเอง (runas) มักพบใน lateral movement",
+   "ex": "4648 can reveal lateral movement."
+  },
+  {
+   "en": "Event 4672",
+   "say": "โฟร์-ซิกซ์-เซเวน-ทู",
+   "th": "Windows: ได้สิทธิ์พิเศษ (admin เข้ามา)",
+   "ex": "4672 follows an admin logon."
+  },
+  {
+   "en": "Event 4688",
+   "say": "โฟร์-ซิกซ์-เอท-เอท",
+   "th": "Windows: สร้าง process (ต้องเปิดบันทึก command line)",
+   "ex": "4688 shows powershell -enc."
+  },
+  {
+   "en": "Event 4720",
+   "say": "โฟร์-เซเวน-ทู-ซีโร",
+   "th": "Windows: สร้างบัญชีผู้ใช้",
+   "ex": "4720 creates a backdoor account."
+  },
+  {
+   "en": "Event 4728 / 4732 / 4756",
+   "say": "โฟร์-เซเวน-ทู-เอท",
+   "th": "Windows: เพิ่มสมาชิกเข้ากลุ่ม (ระวัง Administrators/Domain Admins)",
+   "ex": "4732 adds a user to Administrators."
+  },
+  {
+   "en": "Event 4740",
+   "say": "โฟร์-เซเวน-โฟร์-ซีโร",
+   "th": "Windows: บัญชีถูกล็อก",
+   "ex": "Many 4740 events suggest spraying."
+  },
+  {
+   "en": "Event 4768",
+   "say": "โฟร์-เซเวน-ซิกซ์-เอท",
+   "th": "Kerberos: ขอ TGT",
+   "ex": "4768 failures can show password guessing."
+  },
+  {
+   "en": "Event 4769",
+   "say": "โฟร์-เซเวน-ซิกซ์-ไนน์",
+   "th": "Kerberos: ขอตั๋ว service (enc=0x17 จำนวนมาก = สงสัย Kerberoasting)",
+   "ex": "A burst of 4769 with RC4 is suspicious."
+  },
+  {
+   "en": "Event 4776",
+   "say": "โฟร์-เซเวน-เซเวน-ซิกซ์",
+   "th": "DC ตรวจ NTLM credential",
+   "ex": "4776 appears for NTLM logons."
+  },
+  {
+   "en": "Event 7045",
+   "say": "เซเวน-ซีโร-โฟร์-ไฟฟ์",
+   "th": "System: มี service ถูกติดตั้ง (persistence)",
+   "ex": "7045 shows a new service."
+  },
+  {
+   "en": "Event 4698",
+   "say": "โฟร์-ซิกซ์-ไนน์-เอท",
+   "th": "Windows: สร้าง scheduled task (persistence)",
+   "ex": "4698 may hide persistence."
+  },
+  {
+   "en": "Event 1102",
+   "say": "วัน-วัน-ซีโร-ทู",
+   "th": "Windows: ล้าง Security audit log (ผู้โจมตีลบร่องรอย)",
+   "ex": "1102 means the audit log was cleared."
+  },
+  {
+   "en": "Event 4719",
+   "say": "โฟร์-เซเวน-วัน-ไนน์",
+   "th": "Windows: เปลี่ยนนโยบาย audit",
+   "ex": "4719 may turn off logging."
+  },
+  {
+   "en": "Event 4104",
+   "say": "โฟร์-วัน-ซีโร-โฟร์",
+   "th": "PowerShell: เนื้อโค้ด script block ที่รันจริง",
+   "ex": "4104 reveals decoded PowerShell."
+  },
+  {
+   "en": "LogonType 3 / 10",
+   "say": "ล็อกออน ไทป์ ทรี / เท็น",
+   "th": "3 = ผ่านเครือข่าย (SMB) · 10 = RDP",
+   "ex": "Type 10 is a remote desktop logon."
+  },
+  {
+   "en": "Failed password for invalid user",
+   "say": "เฟลด์ พาสเวิร์ด ฟอร์ อินวาลิด ยูสเซอร์",
+   "th": "auth.log: เดารหัสด้วยชื่อที่ไม่มีในระบบ (สแกน/brute force)",
+   "ex": "Many invalid user lines come from one IP."
+  },
+  {
+   "en": "Accepted password / Accepted publickey",
+   "say": "แอกเซปเท็ด พาสเวิร์ด",
+   "th": "auth.log: SSH login สำเร็จ (password หลังล้มเหลวมากๆ = น่ากังวล)",
+   "ex": "Accepted password after many failures means compromise."
+  },
+  {
+   "en": "sudo: COMMAND=",
+   "say": "ซูโด คอมมานด์",
+   "th": "auth.log: คำสั่งที่รันด้วยสิทธิ์ root ผ่าน sudo",
+   "ex": "Check sudo COMMAND after a new login."
+  },
+  {
+   "en": "useradd: new user",
+   "say": "ยูสเซอร์แอด นิว ยูสเซอร์",
+   "th": "auth.log: มีบัญชีใหม่ถูกสร้าง (ประตูหลัง?)",
+   "ex": "A new user after a break-in is a backdoor."
+  },
+  {
+   "en": "pam_unix session opened/closed",
+   "say": "แพม ยูนิกซ์ เซสชัน",
+   "th": "auth.log: เปิด/ปิดเซสชันของผู้ใช้ (CRON ปกติ เปิด-ปิดถี่)",
+   "ex": "CRON sessions are normal noise."
+  },
+  {
+   "en": "CRON CMD from /tmp",
+   "say": "ครอน ซีเอ็มดี",
+   "th": "cron รันโปรแกรมจาก /tmp หรือโฟลเดอร์ซ่อน = persistence",
+   "ex": "A cron job in /tmp is suspicious."
+  },
+  {
+   "en": "Connection closed by authenticating user",
+   "say": "คอนเนคชัน โคลสด์",
+   "th": "SSH: ผู้ใช้ตัดการเชื่อมต่อระหว่างยืนยันตัวตน (บอตสแกน)",
+   "ex": "Many closed connections show scanning."
+  },
+  {
+   "en": "access.log field order",
+   "say": "แอกเซส ล็อก ฟิลด์",
+   "th": "IP, -, user, [เวลา], \"METHOD PATH PROTO\", status, bytes, \"referer\", \"user-agent\"",
+   "ex": "$1 is the IP and $9 is the status."
+  },
+  {
+   "en": "HTTP 200 / 301 / 302",
+   "say": "เอชทีทีพี ทู-ฮันเดรด",
+   "th": "200 สำเร็จ · 301/302 เปลี่ยนเส้นทาง (302 หลัง POST login = login สำเร็จ)",
+   "ex": "A 302 after POST /login can mean success."
+  },
+  {
+   "en": "HTTP 401 / 403 / 404",
+   "say": "เอชทีทีพี โฟร์-ซีโร-วัน",
+   "th": "401 ต้องยืนยันตัวตน · 403 ไม่มีสิทธิ์ · 404 ไม่พบ (404 ถล่ม = สแกน)",
+   "ex": "A flood of 404s means scanning."
+  },
+  {
+   "en": "HTTP 500",
+   "say": "เอชทีทีพี ไฟว์-ฮันเดรด",
+   "th": "ข้อผิดพลาดฝั่งเซิร์ฟเวอร์ (พารามิเตอร์แปลกแล้ว 500 = สงสัย SQLi)",
+   "ex": "500 after a quote character is a clue."
+  },
+  {
+   "en": "%27 / UNION SELECT",
+   "say": "เปอร์เซ็นต์ ทู-เซเวน",
+   "th": "ร่องรอย SQL injection ใน URL (%27 คือเครื่องหมาย ')",
+   "ex": "Search for %27 and UNION."
+  },
+  {
+   "en": "../ and %2e%2e%2f",
+   "say": "ดอท ดอท สแลช",
+   "th": "ร่องรอย directory traversal (ออกนอกโฟลเดอร์เว็บ)",
+   "ex": "%2e%2e%2f is an encoded ../"
+  },
+  {
+   "en": "?cmd= on a script",
+   "say": "คอมมานด์ พารามิเตอร์",
+   "th": "สคริปต์ที่รับคำสั่งผ่าน URL = web shell",
+   "ex": "?cmd=id is a web shell call."
+  },
+  {
+   "en": "User-Agent sqlmap / python-requests",
+   "say": "ยูสเซอร์ เอเจนต์",
+   "th": "UA ของเครื่องมืออัตโนมัติ (ปลอมได้ ใช้เป็นเบาะแสเสริม)",
+   "ex": "A script User-Agent is a clue, not proof."
+  },
+  {
+   "en": "Googlebot (decoy)",
+   "say": "กูเกิลบอต",
+   "th": "บอตค้นหาที่ถูกกฎหมาย ยิงถี่ได้ ต้องตรวจ IP จริงก่อนสรุปว่าเป็นผู้โจมตี",
+   "ex": "High volume alone is not an attack."
+  },
+  {
+   "en": "Who / What / When / Where / How",
+   "say": "ฮู วอท เว็น แวร์ ฮาว",
+   "th": "คำถามหลักของการสืบสวน log: ใคร ทำอะไร เมื่อไร ที่ไหน อย่างไร",
+   "ex": "Answer who, what, when, where and how."
+  },
+  {
+   "en": "Pivot",
+   "say": "พิวอต",
+   "th": "เริ่มจากเบาะแสหนึ่งแล้วขยายค้น (IP → บัญชี → เวลา → คำสั่ง)",
+   "ex": "Pivot from the attacker IP."
+  },
+  {
+   "en": "Timeline",
+   "say": "ไทม์ไลน์",
+   "th": "เรียงเหตุการณ์ตามเวลาเพื่อเห็นเรื่องราวของการโจมตี",
+   "ex": "Build a timeline of the attack."
+  },
+  {
+   "en": "Baseline (normal)",
+   "say": "เบสไลน์",
+   "th": "รูปแบบปกติที่ใช้เทียบเพื่อหาความผิดปกติ",
+   "ex": "Compare against the baseline."
+  },
+  {
+   "en": "False positive",
+   "say": "ฟอลส์ โพสิทีฟ",
+   "th": "เตือนผิด (เช่นบอตเป็นมิตร ตัวตรวจสุขภาพ)",
+   "ex": "Health checks create false positives."
+  },
+  {
+   "en": "IOC (Indicator of Compromise)",
+   "say": "ไอโอซี",
+   "th": "ร่องรอยที่บ่งชี้การบุกรุก เช่น IP, hash, ชื่อไฟล์, บัญชี",
+   "ex": "Mark the IP as an IOC."
+  },
+  {
+   "en": "Log tampering",
+   "say": "ล็อก แทมเปอริง",
+   "th": "การลบ/แก้ log ของผู้โจมตี ส่ง log ไปเก็บส่วนกลางเพื่อกัน",
+   "ex": "Forward logs to prevent tampering."
+  },
+  {
+   "en": "Brute force vs Spraying",
+   "say": "บรูท ฟอร์ส / สเปรย์ยิง",
+   "th": "brute force = ลองหลายรหัสกับบัญชีเดียว · spraying = ลองรหัสเดียวกับหลายบัญชี",
+   "ex": "Spraying avoids account lockouts."
+  }
+ ]
+}

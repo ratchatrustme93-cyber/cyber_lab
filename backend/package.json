@@ -1,0 +1,23 @@
+{
+  "name": "cyber-lab-academy-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file=.env --watch src/index.js",
+    "start": "node --env-file=.env src/index.js",
+    "db:push": "prisma db push",
+    "db:seed": "node src/seed.js"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.22.0",
+    "cors": "^2.8.6",
+    "express": "^4.22.3",
+    "express-async-errors": "^3.1.1",
+    "gray-matter": "^4.0.3",
+    "helmet": "^8.3.0"
+  },
+  "devDependencies": {
+    "prisma": "^5.22.0"
+  }
+}

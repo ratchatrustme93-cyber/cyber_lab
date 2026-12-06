@@ -1,0 +1,207 @@
+{
+ "id": "A4-L01",
+ "module": "A4",
+ "level": "กลาง",
+ "minutes": 30,
+ "learner": "somchai",
+ "title": "วิเคราะห์ access log ด้วย awk และ sed",
+ "story": "เว็บร้านค้าถูกแจ้งว่ามีคนแปลกหน้าเข้ามากวาดหาไฟล์สำคัญ คุณได้ไฟล์ /var/log/nginx/access.log (รูปแบบ combined) มาแล้ว หน้าที่คือสกัดตัวเลขและหลักฐานด้วย awk, sed, sort, uniq แทนการอ่านด้วยตา คอลัมน์ที่ต้องจำ: $1 = IP, $6 = เมธอด (มี \" นำหน้า), $7 = path, $9 = สถานะ, $10 = ไบต์ที่ส่ง",
+ "host": "shop-server",
+ "login": false,
+ "uptime": "1 day",
+ "nextPid": 7000,
+ "groups": {
+  "somchai": 1000,
+  "adm": 4
+ },
+ "users": {
+  "somchai": {
+   "uid": 1000,
+   "primary": "somchai",
+   "groups": [
+    "adm"
+   ],
+   "home": "/home/somchai"
+  }
+ },
+ "passwords": {
+  "root": "x"
+ },
+ "start": {
+  "user": "somchai",
+  "cwd": "/home/somchai"
+ },
+ "files": [
+  {
+   "path": "/home/somchai",
+   "type": "d",
+   "owner": "somchai",
+   "mode": "750"
+  },
+  {
+   "path": "/var/log/nginx",
+   "type": "d",
+   "owner": "root",
+   "group": "adm",
+   "mode": "750"
+  },
+  {
+   "path": "/var/log/nginx/access.log",
+   "owner": "root",
+   "group": "adm",
+   "mode": "640",
+   "content": "203.0.113.20 - - [05/Dec/2026:02:01:42 +0700] \"GET / HTTP/1.1\" 200 2771 \"-\" \"Mozilla/5.0 (X11; Linux x86_64)\"\n203.0.113.20 - - [05/Dec/2026:02:03:43 +0700] \"GET /products HTTP/1.1\" 200 1091 \"-\" \"Mozilla/5.0 (X11; Linux x86_64)\"\n203.0.113.20 - - [05/Dec/2026:02:04:21 +0700] \"GET /products/12 HTTP/1.1\" 200 1842 \"-\" \"Mozilla/5.0 (X11; Linux x86_64)\"\n203.0.113.20 - - [05/Dec/2026:02:06:14 +0700] \"GET /cart HTTP/1.1\" 200 1250 \"-\" \"Mozilla/5.0 (X11; Linux x86_64)\"\n203.0.113.20 - - [05/Dec/2026:02:08:43 +0700] \"GET /checkout HTTP/1.1\" 200 3817 \"-\" \"Mozilla/5.0 (X11; Linux x86_64)\"\n203.0.113.20 - - [05/Dec/2026:02:09:12 +0700] \"GET /products/7 HTTP/1.1\" 200 1708 \"-\" \"Mozilla/5.0 (X11; Linux x86_64)\"\n203.0.113.20 - - [05/Dec/2026:02:11:23 +0700] \"GET /about HTTP/1.1\" 200 7151 \"-\" \"Mozilla/5.0 (X11; Linux x86_64)\"\n203.0.113.20 - - [05/Dec/2026:02:12:00 +0700] \"GET / HTTP/1.1\" 200 4243 \"-\" \"Mozilla/5.0 (X11; Linux x86_64)\"\n203.0.113.31 - - [05/Dec/2026:02:12:43 +0700] \"GET / HTTP/1.1\" 200 7255 \"-\" \"Mozilla/5.0 (X11; Linux x86_64)\"\n203.0.113.31 - - [05/Dec/2026:02:13:18 +0700] \"GET /products/3 HTTP/1.1\" 200 2328 \"-\" \"Mozilla/5.0 (X11; Linux x86_64)\"\n203.0.113.31 - - [05/Dec/2026:02:14:35 +0700] \"GET /products/9 HTTP/1.1\" 200 1313 \"-\" \"Mozilla/5.0 (X11; Linux x86_64)\"\n203.0.113.31 - - [05/Dec/2026:02:17:22 +0700] \"GET /contact HTTP/1.1\" 200 6799 \"-\" \"Mozilla/5.0 (X11; Linux x86_64)\"\n203.0.113.31 - - [05/Dec/2026:02:17:54 +0700] \"GET / HTTP/1.1\" 200 3922 \"-\" \"Mozilla/5.0 (X11; Linux x86_64)\"\n192.0.2.44 - - [05/Dec/2026:02:18:25 +0700] \"GET / HTTP/1.1\" 200 2481 \"-\" \"Mozilla/5.0 (X11; Linux x86_64)\"\n192.0.2.44 - - [05/Dec/2026:02:19:59 +0700] \"GET /favicon.ico HTTP/1.1\" 404 162 \"-\" \"Mozilla/5.0 (X11; Linux x86_64)\"\n192.0.2.44 - - [05/Dec/2026:02:22:06 +0700] \"GET /old-page HTTP/1.1\" 404 162 \"-\" \"Mozilla/5.0 (X11; Linux x86_64)\"\n198.51.100.7 - - [05/Dec/2026:02:23:02 +0700] \"GET /admin HTTP/1.1\" 404 162 \"-\" \"python-requests/2.31\"\n198.51.100.7 - - [05/Dec/2026:02:25:40 +0700] \"GET /wp-login.php HTTP/1.1\" 404 162 \"-\" \"python-requests/2.31\"\n198.51.100.7 - - [05/Dec/2026:02:26:30 +0700] \"GET /.env HTTP/1.1\" 404 162 \"-\" \"python-requests/2.31\"\n198.51.100.7 - - [05/Dec/2026:02:29:16 +0700] \"GET /phpmyadmin HTTP/1.1\" 404 162 \"-\" \"python-requests/2.31\"\n198.51.100.7 - - [05/Dec/2026:02:30:54 +0700] \"GET /backup.zip HTTP/1.1\" 404 162 \"-\" \"python-requests/2.31\"\n198.51.100.7 - - [05/Dec/2026:02:33:37 +0700] \"GET /config.php HTTP/1.1\" 404 162 \"-\" \"python-requests/2.31\"\n198.51.100.7 - - [05/Dec/2026:02:36:51 +0700] \"GET /.git/config HTTP/1.1\" 404 162 \"-\" \"python-requests/2.31\"\n198.51.100.7 - - [05/Dec/2026:02:37:57 +0700] \"GET /administrator HTTP/1.1\" 404 162 \"-\" \"python-requests/2.31\"\n198.51.100.7 - - [05/Dec/2026:02:38:43 +0700] \"GET /login.php HTTP/1.1\" 404 162 \"-\" \"python-requests/2.31\"\n198.51.100.7 - - [05/Dec/2026:02:41:31 +0700] \"GET /server-status HTTP/1.1\" 404 162 \"-\" \"python-requests/2.31\"\n198.51.100.7 - - [05/Dec/2026:02:44:17 +0700] \"GET /db.sql HTTP/1.1\" 404 162 \"-\" \"python-requests/2.31\"\n198.51.100.7 - - [05/Dec/2026:02:47:20 +0700] \"GET /test.php HTTP/1.1\" 404 162 \"-\" \"python-requests/2.31\"\n198.51.100.7 - - [05/Dec/2026:02:48:28 +0700] \"GET /shell.php HTTP/1.1\" 404 162 \"-\" \"python-requests/2.31\"\n198.51.100.7 - - [05/Dec/2026:02:50:23 +0700] \"GET /console HTTP/1.1\" 404 162 \"-\" \"python-requests/2.31\"\n198.51.100.7 - - [05/Dec/2026:02:51:07 +0700] \"GET /api/v1/users HTTP/1.1\" 404 162 \"-\" \"python-requests/2.31\"\n198.51.100.7 - - [05/Dec/2026:02:53:47 +0700] \"GET /uploads/ HTTP/1.1\" 200 512 \"-\" \"python-requests/2.31\"\n198.51.100.7 - - [05/Dec/2026:02:54:23 +0700] \"GET /robots.txt HTTP/1.1\" 200 512 \"-\" \"python-requests/2.31\"\n198.51.100.7 - - [05/Dec/2026:02:57:07 +0700] \"POST /uploads/img.php HTTP/1.1\" 200 482 \"-\" \"python-requests/2.31\"\n198.51.100.7 - - [05/Dec/2026:02:57:42 +0700] \"POST /uploads/img.php HTTP/1.1\" 200 482 \"-\" \"python-requests/2.31\"\n198.51.100.7 - - [05/Dec/2026:03:00:40 +0700] \"POST /uploads/img.php HTTP/1.1\" 200 482 \"-\" \"python-requests/2.31\"\n198.51.100.7 - - [05/Dec/2026:03:01:52 +0700] \"GET /uploads/img.php?cmd=id HTTP/1.1\" 200 54 \"-\" \"python-requests/2.31\"\n198.51.100.7 - - [05/Dec/2026:03:04:19 +0700] \"GET /uploads/img.php?cmd=cat%20/etc/passwd HTTP/1.1\" 200 1310 \"-\" \"python-requests/2.31\"\n203.0.113.20 - - [05/Dec/2026:03:07:33 +0700] \"GET /products/12 HTTP/1.1\" 200 4410 \"-\" \"Mozilla/5.0 (X11; Linux x86_64)\"\n"
+  }
+ ],
+ "processes": [],
+ "services": [],
+ "journal": [],
+ "crontabs": {},
+ "goals": [
+  {
+   "id": "g1",
+   "text": "ดูรูปแบบบรรทัด log: เปิด 3 บรรทัดแรกด้วย head",
+   "check": {
+    "type": "ran",
+    "re": "^head\\s.*access\\.log"
+   },
+   "hints": [
+    "head -n 3 ไฟล์",
+    "ไฟล์อยู่ที่ /var/log/nginx/access.log",
+    "head -n 3 /var/log/nginx/access.log"
+   ]
+  },
+  {
+   "id": "q1",
+   "text": "คำถาม: มีคำขอ (บรรทัด) ทั้งหมดกี่รายการ",
+   "check": {
+    "type": "answer",
+    "accept": [
+     "39"
+    ]
+   },
+   "hints": [
+    "wc -l ไฟล์",
+    "นับบรรทัด",
+    "wc -l /var/log/nginx/access.log"
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "คำถาม: IP ใดส่งคำขอมากที่สุด (ใช้ awk '{print $1}' | sort | uniq -c | sort -rn)",
+   "check": {
+    "type": "answer",
+    "accept": [
+     "198.51.100.7"
+    ]
+   },
+   "hints": [
+    "แยกคอลัมน์ IP ด้วย awk หรือ cut -d' ' -f1",
+    "sort ก่อน uniq -c เสมอ แล้ว sort -rn",
+    "awk '{print $1}' /var/log/nginx/access.log | sort | uniq -c | sort -rn | head"
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "คำถาม: มีคำขอที่ตอบสถานะ 404 ทั้งหมดกี่รายการ (ใช้ awk เงื่อนไข $9==404)",
+   "check": {
+    "type": "answer",
+    "accept": [
+     "17"
+    ]
+   },
+   "hints": [
+    "สถานะอยู่คอลัมน์ที่ 9",
+    "awk '$9==404' ไฟล์ | wc -l",
+    "หรือ awk '$9==404{n++} END{print n}' ไฟล์"
+   ]
+  },
+  {
+   "id": "q4",
+   "text": "คำถาม: เซิร์ฟเวอร์ส่งข้อมูลให้ IP ผู้โจมตีรวมกี่ไบต์ (รวมคอลัมน์ $10 เมื่อ $1 เป็น IP นั้น)",
+   "check": {
+    "type": "answer",
+    "accept": [
+     "6264"
+    ]
+   },
+   "hints": [
+    "awk มีตัวแปรสะสมได้ เช่น s+=$10",
+    "เงื่อนไข $1==\"IP\" ใส่ในรูปแบบ pattern",
+    "awk '$1==\"198.51.100.7\"{s+=$10} END{print s}' ไฟล์"
+   ]
+  },
+  {
+   "id": "q5",
+   "text": "คำถาม: มี POST กี่ครั้งในไฟล์ (เมธอดอยู่ $6 มีเครื่องหมาย \" นำหน้า)",
+   "check": {
+    "type": "answer",
+    "accept": [
+     "3"
+    ]
+   },
+   "hints": [
+    "$6==\"\\\"POST\"\" หรือใช้ grep",
+    "grep -c 'POST' ไฟล์ ก็ได้",
+    "awk '$6 ~ /POST/' ไฟล์ | wc -l"
+   ]
+  },
+  {
+   "id": "g2",
+   "text": "เก็บหลักฐาน: บันทึกเฉพาะบรรทัดของ IP ผู้โจมตีลงไฟล์ /home/somchai/evidence.txt",
+   "check": {
+    "type": "fileLines",
+    "path": "/home/somchai/evidence.txt",
+    "re": "^198\\.51\\.100\\.7 ",
+    "min": 20
+   },
+   "hints": [
+    "ใช้ awk '$1==\"IP\"' หรือ grep IP",
+    "ใช้ > เพื่อเขียนลงไฟล์",
+    "grep 198.51.100.7 /var/log/nginx/access.log > evidence.txt"
+   ]
+  },
+  {
+   "id": "g3",
+   "text": "ทำสำเนาที่ปกปิด IP (แทนเลขท้ายด้วย x) ลงไฟล์ /home/somchai/anon.txt เพื่อส่งให้ทีมอื่น ด้วย sed",
+   "check": {
+    "type": "fileLines",
+    "path": "/home/somchai/anon.txt",
+    "re": "^[0-9]+\\.[0-9]+\\.[0-9]+\\.x ",
+    "min": 30
+   },
+   "hints": [
+    "sed 's/แบบ/แทน/' ไฟล์",
+    "แบบ: ตัวเลขท้ายของ IP ตามด้วยช่องว่างแรกของบรรทัด; ^ หมายถึงต้นบรรทัด",
+    "sed 's/^\\([0-9]*\\.[0-9]*\\.[0-9]*\\)\\.[0-9]* /\\1.x /' ไฟล์ > anon.txt"
+   ]
+  },
+  {
+   "id": "g4",
+   "text": "สรุปจำนวนคำขอแยกตามสถานะ (200/404 ...) ด้วย awk '{print $9}' | sort | uniq -c",
+   "check": {
+    "type": "ran",
+    "re": "awk\\s+.*\\$9.*\\|\\s*sort\\s*\\|\\s*uniq\\s+-c"
+   },
+   "hints": [
+    "แยกคอลัมน์ 9",
+    "ต้อง sort ก่อน uniq -c",
+    "awk '{print $9}' /var/log/nginx/access.log | sort | uniq -c"
+   ]
+  },
+  {
+   "id": "g5",
+   "text": "หา path ที่ถูกร้องขอด้วย POST (ควรเป็นไฟล์ที่น่าสงสัย) โดยแสดงเฉพาะ path ไม่ซ้ำ",
+   "check": {
+    "type": "ran",
+    "re": "POST.*(\\$7|cut).*sort|awk.*POST.*\\$7.*sort"
+   },
+   "hints": [
+    "กรองบรรทัด POST แล้วพิมพ์คอลัมน์ 7",
+    "ต่อ | sort -u หรือ sort | uniq",
+    "grep POST ไฟล์ | awk '{print $7}' | sort -u"
+   ]
+  }
+ ],
+ "debrief": "สรุป: ผู้โจมตี 198.51.100.7 สแกนหาไฟล์สำคัญเกือบ 20 path (ส่วนใหญ่ได้ 404) แล้วอัปโหลดและเรียกใช้ web shell /uploads/img.php (POST 3 ครั้ง ตามด้วย ?cmd=id และ ?cmd=cat /etc/passwd ที่ได้ 200) เทคนิคที่ฝึก: awk สกัดคอลัมน์ กรองเงื่อนไข สะสมผล, sed แทนข้อความเพื่อปกปิดข้อมูลก่อนแชร์, sort|uniq -c|sort -rn เพื่อนับความถี่ รายงานควรมี: ไทม์ไลน์ (สแกน → อัปโหลด → สั่งคำสั่ง), IOC (IP, path, User-Agent python-requests), ข้อมูลที่รั่ว (/etc/passwd) และการแก้ไข (ลบ web shell, ห้าม execute ใน uploads, ตรวจ log ย้อนหลัง)"
+}

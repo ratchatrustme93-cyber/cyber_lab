@@ -27,8 +27,8 @@ DB: `cyber_lab_academy` (PostgreSQL) — `cd backend && npx prisma db push` ค�
 - Phase 1 เสร็จ: โครง, DB, ตัวอ่านบท, ความคืบหน้า, โน้ต, flashcard (Leitner)
 - Phase 2 เสร็จ: Simulated Terminal + lab A1-L01 (เทสต์ engine ผ่าน, ทดสอบพิมพ์คำสั่งในเบราว์เซอร์จริงแล้ว)
 - ความคืบหน้าเนื้อหาละเอียด: `docs/CONTENT_PLAN.md`
-- ผังหลักสูตรเต็ม 36 โมดูล 221 บท (เริ่มต้น→Pro) อยู่ใน content/modules.json (`planned`); บทที่เขียนแล้ว: A1-01..10, A2-01..08, A3-01..10, A4-01..08, A5-01..06, A6-01..05, A7-01..05, A8-01..05 (โมดูล A1-A8 เสร็จ = Phase A ครบ), B1-01..09 (Hardening Linux, Phase B เริ่มแล้ว) · lab: A1-L01, A1-L02, A2-L01, A3-L01, A4-L01, A5-L01
-- ถัดไป: B2 (Log และการเฝ้าระวัง) ต่อใน Phase B (Blue Team)
+- ผังหลักสูตรเต็ม 36 โมดูล 221 บท (เริ่มต้น→Pro) อยู่ใน content/modules.json (`planned`); บทที่เขียนแล้ว: A1-01..10, A2-01..08, A3-01..10, A4-01..08, A5-01..06, A6-01..05, A7-01..05, A8-01..05 (โมดูล A1-A8 เสร็จ = Phase A ครบ), B1-01..09 (Hardening Linux), B2-01..07 (Logging) · lab: A1-L01, A1-L02, A2-L01, A3-L01, A4-L01, A5-L01
+- ถัดไป: B3 (Network Defense) ต่อใน Phase B (Blue Team)
 - UI: ธีมสว่าง teal ดั้งเดิม + แถบไล่สีความคืบหน้าการอ่านตอนเลื่อนหน้าบท (read-progress) · dashboard มีการ์ด "เรียนต่อ" และโมดูลพับได้พร้อมแถบความคืบหน้า · หน้าบทมีสรุปหัวข้อ + ปุ่มบทก่อน/ถัดไป
 
 ## Login (Phase 3)

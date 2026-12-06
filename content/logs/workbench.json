@@ -1,0 +1,216 @@
+{
+ "sets": [
+  {
+   "id": "web",
+   "title": "Web access log (nginx)",
+   "file": "web-access.log",
+   "kind": "web",
+   "story": "ร้านค้าออนไลน์ shop.example.test แจ้งว่าเว็บช้าและพบไฟล์แปลกในโฟลเดอร์อัปโหลดเมื่อเช้า 5 ธ.ค. 2026 คุณได้ access log ทั้งวัน (~2901 บรรทัด) มีทั้งผู้ใช้จริง บอตค้นหา และผู้โจมตี หาให้เจอว่าเกิดอะไรขึ้น",
+   "questions": [
+    {
+     "id": "w1",
+     "text": "IP ของผู้โจมตีคืออะไร (พฤติกรรม: 404 ถล่ม ใช้เครื่องมือสคริปต์)",
+     "accept": [
+      "198.51.100.23"
+     ],
+     "hint": "นับ 404 ต่อ IP แล้วดู User-Agent ที่ไม่ใช่เบราว์เซอร์",
+     "points": 10
+    },
+    {
+     "id": "w2",
+     "text": "ผู้โจมตีเริ่มสแกนหาไฟล์ตอนกี่โมง (รูปแบบ HH:MM)",
+     "accept": [
+      "02:10"
+     ],
+     "hint": "กรอง IP ของผู้โจมตีแล้วดูบรรทัดแรก",
+     "points": 10
+    },
+    {
+     "id": "w3",
+     "text": "ไฟล์อ่อนไหวอะไรที่ผู้โจมตีเปิดได้จริง (ตอบ 200) จากการสแกน",
+     "accept": [
+      "/.git/config",
+      ".git/config"
+     ],
+     "hint": "กรอง IP ผู้โจมตีและสถานะ 200",
+     "points": 10
+    },
+    {
+     "id": "w4",
+     "text": "หน้าใดมีช่องโหว่ SQL injection (ระบุชื่อไฟล์)",
+     "accept": [
+      "products.php",
+      "/products.php"
+     ],
+     "hint": "ค้นเครื่องหมาย %27 หรือ UNION",
+     "points": 10
+    },
+    {
+     "id": "w5",
+     "text": "ผู้โจมตีส่ง POST /admin/login ทั้งหมดกี่ครั้ง (รวมครั้งที่สำเร็จ)",
+     "accept": [
+      "56"
+     ],
+     "hint": "กรอง \"POST /admin/login\" + IP ผู้โจมตี แล้วดูจำนวนบรรทัดที่ตรง",
+     "points": 10
+    },
+    {
+     "id": "w6",
+     "text": "ชื่อ web shell ที่ผู้โจมตีอัปโหลด (ชื่อไฟล์)",
+     "accept": [
+      "s.php",
+      "/uploads/s.php"
+     ],
+     "hint": "ค้น cmd=",
+     "points": 10
+    },
+    {
+     "id": "w7",
+     "text": "192.0.2.60 ยิงคำขอจำนวนมาก เป็นผู้โจมตีหรือไม่ (ตอบ yes หรือ no)",
+     "accept": [
+      "no",
+      "ไม่",
+      "ไม่ใช่"
+     ],
+     "hint": "ดู User-Agent และพฤติกรรม (รวมถึง path ที่ขอ)",
+     "points": 10
+    }
+   ]
+  },
+  {
+   "id": "auth",
+   "title": "Linux auth.log (sshd)",
+   "file": "auth.log",
+   "kind": "auth",
+   "story": "เซิร์ฟเวอร์ shop-server ถูกแจ้งเตือนว่ามีบัญชีใหม่ที่ไม่มีใครสร้าง คุณได้ /var/log/auth.log ของวันที่ 5 ธ.ค. (~613 บรรทัด) วิเคราะห์ว่า ใครเข้ามา เข้าอย่างไร และทิ้งอะไรไว้",
+   "questions": [
+    {
+     "id": "a1",
+     "text": "IP ของผู้เดารหัสผ่าน SSH คืออะไร",
+     "accept": [
+      "203.0.113.50"
+     ],
+     "hint": "นับ \"Failed password\" ต่อ IP",
+     "points": 10
+    },
+    {
+     "id": "a2",
+     "text": "ผู้โจมตีเข้าสำเร็จด้วยบัญชีใด",
+     "accept": [
+      "deploy"
+     ],
+     "hint": "หา \"Accepted password\" จาก IP ผู้โจมตี (ไม่ใช่ publickey)",
+     "points": 10
+    },
+    {
+     "id": "a3",
+     "text": "เข้าสำเร็จตอนกี่โมง (HH:MM:SS)",
+     "accept": [
+      "03:41:19"
+     ],
+     "hint": "บรรทัด Accepted password จาก IP ผู้โจมตี",
+     "points": 10
+    },
+    {
+     "id": "a4",
+     "text": "Failed password จาก IP ผู้โจมตีมีกี่บรรทัด",
+     "accept": [
+      "420"
+     ],
+     "hint": "กรอง \"Failed password\" + IP แล้วนับ (ระวัง \"Invalid user\" เป็นอีกชนิดบรรทัด)",
+     "points": 10
+    },
+    {
+     "id": "a5",
+     "text": "บัญชีประตูหลังที่ผู้โจมตีสร้างชื่ออะไร",
+     "accept": [
+      "backup2"
+     ],
+     "hint": "ค้น useradd",
+     "points": 10
+    },
+    {
+     "id": "a6",
+     "text": "พาธโปรแกรมที่ถูกตั้งให้รันซ้ำทุกนาทีผ่าน cron",
+     "accept": [
+      "/tmp/.x/update"
+     ],
+     "hint": "ค้น CRON ที่ไม่ใช่ session",
+     "points": 10
+    }
+   ]
+  },
+  {
+   "id": "win",
+   "title": "Windows Security events (CSV)",
+   "file": "win-security.csv",
+   "kind": "win",
+   "story": "องค์กรขนาดเล็กใช้ Active Directory พบว่ามีบัญชี helpdesk2 ใน Domain Admins ที่ไม่มีใครรู้จัก คุณได้ Event Log ที่ส่งออกของวันที่ 5 ธ.ค. (~1450 แถว) คอลัมน์: Time, EventID, Account, SourceIP, LogonType, Detail",
+   "questions": [
+    {
+     "id": "n1",
+     "text": "IP ที่ทำ password spraying คืออะไร",
+     "accept": [
+      "192.0.2.99"
+     ],
+     "hint": "หา 4625 ที่กระจายหลายบัญชีจาก IP ภายนอกวง 10.0.0.x",
+     "points": 10
+    },
+    {
+     "id": "n2",
+     "text": "บัญชีที่ถูกเดาสำเร็จ",
+     "accept": [
+      "hr-temp"
+     ],
+     "hint": "หา 4624 จาก IP ผู้โจมตี",
+     "points": 10
+    },
+    {
+     "id": "n3",
+     "text": "ผู้โจมตีเดารหัสกับกี่บัญชีที่ต่างกัน (นับจาก 4625 ของ IP นั้น)",
+     "accept": [
+      "28"
+     ],
+     "hint": "นับชื่อบัญชีไม่ซ้ำในผลกรอง",
+     "points": 10
+    },
+    {
+     "id": "n4",
+     "text": "หลังเข้าได้ มี 4769 ถี่ผิดปกติ ชนิดการเข้ารหัสตั๋ว (enc=) คืออะไร (รูปแบบ 0xNN)",
+     "accept": [
+      "0x17"
+     ],
+     "hint": "ดูคอลัมน์ Detail ของ 4769 จากบัญชี hr-temp ตัวเลขนี้คือ RC4",
+     "points": 10
+    },
+    {
+     "id": "n5",
+     "text": "บัญชี service ใดที่ถูกใช้ login เข้า 10.0.0.77 ภายหลัง (น่าจะแคร็กรหัสได้)",
+     "accept": [
+      "svc-sql"
+     ],
+     "hint": "ดู 4624 จาก 10.0.0.77 ช่วงหลัง 06:00",
+     "points": 10
+    },
+    {
+     "id": "n6",
+     "text": "บัญชีประตูหลังที่ถูกเพิ่มเข้า Domain Admins",
+     "accept": [
+      "helpdesk2"
+     ],
+     "hint": "หา 4720 และ 4728",
+     "points": 10
+    },
+    {
+     "id": "n7",
+     "text": "EventID ที่บ่งชี้ว่าผู้โจมตีลบ audit log",
+     "accept": [
+      "1102"
+     ],
+     "hint": "หาแถวที่ Detail บอกว่า log ถูกล้าง",
+     "points": 10
+    }
+   ]
+  }
+ ]
+}

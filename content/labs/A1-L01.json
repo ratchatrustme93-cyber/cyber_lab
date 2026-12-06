@@ -1,0 +1,250 @@
+{
+ "id": "A1-L01",
+ "module": "A1",
+ "title": "ตรวจสิทธิ์ไฟล์เซิร์ฟเวอร์ร้านค้าออนไลน์",
+ "level": "เริ่มต้น",
+ "minutes": 20,
+ "story": "คุณคือ Somchai ผู้ดูแลระบบคนใหม่ของร้านขายของออนไลน์ \"shop-server\" เมื่อวานเจ้าของร้านบอกว่าเห็นคนแปลกหน้าเปิดไฟล์ในเซิร์ฟเวอร์ งานของคุณวันนี้คือตรวจสิทธิ์ไฟล์ ปิดช่องที่หลวมเกินไป และสังเกตว่ามีอะไรผิดปกติใน /etc/passwd หรือไม่ ระบบนี้เป็นเทอร์มินัลจำลอง ไม่มีคำสั่งใดกระทบเครื่องจริงของคุณ เซิร์ฟเวอร์นี้ต้อง login ก่อนใช้งาน: ชื่อผู้ใช้คือชื่อบัญชีที่คุณใช้เข้าเว็บแอปนี้ (ชื่อนี้ถูกใช้แทน somchai ทุกที่ใน lab) และรหัสผ่านที่เจ้าของร้านให้มาคือ Shop#2026",
+ "host": "shop-server",
+ "groups": {
+  "somchai": 1000,
+  "dev": 1001,
+  "sudo": 27,
+  "shadow": 42,
+  "www-data": 33
+ },
+ "users": {
+  "somchai": {
+   "uid": 1000,
+   "primary": "somchai",
+   "groups": [
+    "dev"
+   ],
+   "home": "/home/somchai"
+  },
+  "www-data": {
+   "uid": 33,
+   "primary": "www-data",
+   "groups": [],
+   "home": "/var/www"
+  }
+ },
+ "start": {
+  "user": "somchai",
+  "cwd": "/home/somchai"
+ },
+ "files": [
+  {
+   "path": "/etc/passwd",
+   "owner": "root",
+   "mode": "644",
+   "content": "root:x:0:0:root:/root:/bin/bash\ndaemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin\nwww-data:x:33:33:www-data:/var/www:/usr/sbin/nologin\nsomchai:x:1000:1000:Somchai:/home/somchai:/bin/bash\nbackup:x:0:0:backup:/root:/bin/bash\n"
+  },
+  {
+   "path": "/etc/shadow",
+   "owner": "root",
+   "group": "shadow",
+   "mode": "640",
+   "content": "root:$6$hash...:19700:0:99999:7:::\nsomchai:$6$hash...:19700:0:99999:7:::\n"
+  },
+  {
+   "path": "/etc/group",
+   "owner": "root",
+   "mode": "644",
+   "content": "root:x:0:\nsudo:x:27:\nsomchai:x:1000:\ndev:x:1001:somchai\n"
+  },
+  {
+   "path": "/home/somchai",
+   "type": "d",
+   "owner": "somchai",
+   "mode": "750"
+  },
+  {
+   "path": "/home/somchai/notes.txt",
+   "owner": "somchai",
+   "mode": "644",
+   "content": "TODO: อัปเดต index.php\nTODO: ตรวจ backup ทุกวันศุกร์\n"
+  },
+  {
+   "path": "/home/somchai/deploy.sh",
+   "owner": "somchai",
+   "mode": "644",
+   "content": "#!/bin/bash\necho \"deploying shop...\"\n"
+  },
+  {
+   "path": "/home/somchai/.env",
+   "owner": "somchai",
+   "mode": "666",
+   "content": "DB_HOST=localhost\nDB_USER=shop\nDB_PASSWORD=S3cretP@ss!\n"
+  },
+  {
+   "path": "/home/somchai/.ssh",
+   "type": "d",
+   "owner": "somchai",
+   "mode": "700"
+  },
+  {
+   "path": "/home/somchai/.ssh/id_rsa",
+   "owner": "somchai",
+   "mode": "644",
+   "content": "-----BEGIN LAB FAKE PRIVATE KEY-----\n(ไม่ใช่คีย์จริง ใช้ใน lab เท่านั้น)\n-----END LAB FAKE PRIVATE KEY-----\n"
+  },
+  {
+   "path": "/var/www/shop/index.php",
+   "owner": "www-data",
+   "mode": "644",
+   "content": "<?php echo 'Welcome to the shop'; ?>\n"
+  },
+  {
+   "path": "/var/www/shop/uploads",
+   "type": "d",
+   "owner": "www-data",
+   "mode": "777"
+  },
+  {
+   "path": "/root",
+   "type": "d",
+   "owner": "root",
+   "mode": "700"
+  },
+  {
+   "path": "/root/flag.txt",
+   "owner": "root",
+   "mode": "600",
+   "content": "root only\n"
+  },
+  {
+   "path": "/var/log/auth.log",
+   "owner": "root",
+   "group": "adm",
+   "mode": "640",
+   "content": "Dec  5 08:02:11 shop-server sshd[812]: Accepted publickey for somchai from 10.0.0.12 port 51234 ssh2: ED25519 SHA256:3qZx\nDec  5 08:02:11 shop-server systemd-logind[640]: New session 3 of user somchai.\nDec  5 09:15:40 shop-server sudo:   somchai : TTY=pts/0 ; PWD=/home/somchai ; USER=root ; COMMAND=/usr/bin/systemctl status nginx\nDec  5 11:47:03 shop-server sshd[1290]: Failed password for invalid user admin from 198.51.100.23 port 40122 ssh2\nDec  5 11:47:05 shop-server sshd[1290]: Failed password for invalid user admin from 198.51.100.23 port 40122 ssh2\nDec  5 11:47:09 shop-server sshd[1292]: Failed password for invalid user test from 198.51.100.23 port 40130 ssh2\nDec  5 11:47:14 shop-server sshd[1294]: Failed password for root from 198.51.100.23 port 40144 ssh2\nDec  5 11:47:20 shop-server sshd[1296]: Failed password for root from 198.51.100.23 port 40152 ssh2\nDec  5 12:00:01 shop-server CRON[1331]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)\nDec  5 12:00:01 shop-server CRON[1331]: pam_unix(cron:session): session closed for user root\nDec  5 13:20:44 shop-server sshd[1402]: Accepted publickey for somchai from 10.0.0.12 port 51877 ssh2: ED25519 SHA256:3qZx\n"
+  },
+  {
+   "path": "/var/log/syslog",
+   "owner": "root",
+   "group": "adm",
+   "mode": "640",
+   "content": "Dec  5 07:58:02 shop-server systemd[1]: Started Daily apt download activities.\nDec  5 08:00:01 shop-server systemd[1]: Starting Rotate log files...\nDec  5 08:00:02 shop-server systemd[1]: logrotate.service: Deactivated successfully.\nDec  5 11:47:25 shop-server kernel: [ 4382.1] audit: type=1100 msg=audit(1764910045.1:77): pid=1296 uid=0 auid=4294967295 msg='op=PAM:authentication acct=\"root\" exe=\"/usr/sbin/sshd\" res=failed'\nDec  5 12:30:10 shop-server systemd[1]: Started Session 5 of User somchai.\n"
+  }
+ ],
+ "goals": [
+  {
+   "id": "g0",
+   "text": "login เข้าเซิร์ฟเวอร์ด้วยชื่อบัญชีของคุณ (รหัสผ่าน Shop#2026)",
+   "check": {
+    "type": "loggedIn"
+   },
+   "hints": [
+    "พิมพ์ชื่อผู้ใช้เมื่อเห็น shop-server login: แล้วกด Enter",
+    "จากนั้นพิมพ์รหัสผ่านเมื่อเห็น Password: (ตัวอักษรจะไม่แสดง เป็นเรื่องปกติของ Linux)",
+    "ชื่อผู้ใช้ = ชื่อที่คุณ login เว็บแอป, รหัสผ่าน = Shop#2026"
+   ]
+  },
+  {
+   "id": "g1",
+   "text": "ดูว่าคุณคือใครและอยู่กลุ่มอะไร ด้วยคำสั่ง id",
+   "check": {
+    "type": "ran",
+    "re": "^id(\\s|$)"
+   },
+   "hints": [
+    "คำสั่งสั้นๆ 2 ตัวอักษร เรียกดู uid, gid, groups",
+    "พิมพ์ id แล้วกด Enter",
+    "คำตอบ: id"
+   ]
+  },
+  {
+   "id": "g2",
+   "text": "ลองอ่าน /etc/shadow ในฐานะผู้ใช้ทั่วไป แล้วอ่านข้อความ error ให้เข้าใจ",
+   "check": {
+    "type": "ran",
+    "re": "^cat\\s+/etc/shadow"
+   },
+   "hints": [
+    "ใช้ cat เปิดไฟล์",
+    "ไฟล์อยู่ที่ /etc/shadow",
+    "คำตอบ: cat /etc/shadow แล้วสังเกตว่า Permission denied คือระบบป้องกันทำงานถูกต้อง"
+   ]
+  },
+  {
+   "id": "g3",
+   "text": "ใช้ find หาไฟล์ใน /home/somchai ที่ใครก็เขียนได้ (world-writable)",
+   "check": {
+    "type": "ran",
+    "re": "^find\\s+.*-perm\\s+-0?0?02"
+   },
+   "hints": [
+    "find รับ path ตามด้วยเงื่อนไข -type f และ -perm",
+    "-perm -0002 แปลว่า bit write ของ \"คนอื่น\" ถูกเปิดอยู่",
+    "คำตอบ: find /home/somchai -perm -0002 -type f"
+   ]
+  },
+  {
+   "id": "g4",
+   "text": "ปิดช่อง .env ให้เจ้าของอ่านเขียนได้คนเดียว (600)",
+   "check": {
+    "type": "mode",
+    "path": "/home/somchai/.env",
+    "equals": "600"
+   },
+   "hints": [
+    "chmod เปลี่ยนสิทธิ์ ใช้เลขฐานแปด",
+    "เจ้าของ rw- = 6, กลุ่ม --- = 0, คนอื่น --- = 0",
+    "คำตอบ: chmod 600 .env (ไฟล์ขึ้นต้นด้วยจุด ใช้ ls -la จึงจะเห็น)"
+   ]
+  },
+  {
+   "id": "g5",
+   "text": "ปิดช่อง private key ~/.ssh/id_rsa ให้เป็น 600",
+   "check": {
+    "type": "mode",
+    "path": "/home/somchai/.ssh/id_rsa",
+    "equals": "600"
+   },
+   "hints": [
+    "คีย์ส่วนตัวต้องไม่มีใครอื่นอ่านได้",
+    "ใช้ chmod เลขเดียวกับ .env",
+    "คำตอบ: chmod 600 ~/.ssh/id_rsa"
+   ]
+  },
+  {
+   "id": "g6",
+   "text": "ทำให้ deploy.sh เจ้าของรันได้ และคนอื่นห้ามเขียน (เช่น 750 หรือ 755)",
+   "check": {
+    "type": "mode",
+    "path": "/home/somchai/deploy.sh",
+    "hasBits": "100",
+    "noBits": "002"
+   },
+   "hints": [
+    "ต้องเพิ่ม x ให้เจ้าของ",
+    "chmod u+x หรือใช้เลข 750",
+    "คำตอบ: chmod 750 deploy.sh"
+   ]
+  },
+  {
+   "id": "q1",
+   "text": "คำถาม: ใน /etc/passwd มีบัญชีที่ไม่ใช่ root แต่มี uid เป็น 0 ชื่ออะไร",
+   "check": {
+    "type": "answer",
+    "accept": [
+     "backup"
+    ]
+   },
+   "hints": [
+    "อ่านไฟล์ด้วย cat /etc/passwd ฟิลด์ที่ 3 คือ uid",
+    "ลอง grep ':0:' /etc/passwd",
+    "คำตอบอยู่ในบรรทัดที่ขึ้นต้นด้วยชื่อที่ไม่ใช่ root แต่ uid = 0"
+   ]
+  }
+ ],
+ "debrief": "สรุปบทเรียน: (1) /etc/shadow ปฏิเสธผู้ใช้ทั่วไป = ระบบป้องกันถูกต้อง (2) .env 666 และ id_rsa 644 คือช่องโหว่คลาสสิก (3) บัญชี uid 0 ที่ไม่ใช่ root คือ backdoor ที่ฝั่ง Blue ต้องรายงานทันที ในงานจริงคุณจะรายงาน: ไฟล์ไหนหลวม, ใครเข้าถึงได้, แก้ไขอะไรไปแล้ว, และบัญชี backup ต้องถูกสอบสวนและปิดใช้งาน",
+ "learner": "somchai",
+ "login": true,
+ "passwords": {
+  "somchai": "Shop#2026",
+  "root": "r0ot-not-given-to-you",
+  "www-data": "x-nologin"
+ }
+}
