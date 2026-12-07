@@ -96,3 +96,18 @@ textarea{width:100%;min-height:90px;font:14px/1.6 'IBM Plex Sans Thai',sans-seri
 .selbar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;background:var(--teal-l);border:1px solid #a7d8d2;border-radius:8px;padding:8px 10px;margin-top:8px;font-size:13px}
 .chk2{display:flex;gap:4px;align-items:center;font-size:13px;white-space:nowrap}
 @media(max-width:1000px){.wbgrid{grid-template-columns:1fr}.wbside{position:static;max-height:none}}
+
+.story summary{cursor:pointer;font-weight:600;margin-bottom:4px}
+.howto{max-width:860px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 16px;margin:0 0 16px;font-size:13.5px;line-height:1.6}
+.howto ol{margin:6px 0 0;padding-left:20px}
+.goal{opacity:.8}.goal.cur{opacity:1;border:2px solid var(--teal);background:#fff}
+.goal .chk{display:inline-flex;align-items:center;justify-content:center;font-size:11px;font-weight:600;margin-right:8px}
+.tag{font-style:normal;font-size:11px;font-weight:600;padding:1px 7px;border-radius:99px;margin-right:6px}
+.tag.q{background:#fef3c7;color:#92400e}.tag.a{background:var(--teal-l);color:var(--teal)}
+.hint code{display:block;margin-top:3px;padding:4px 8px;background:#0b1220;color:#d6e2f0;border-radius:6px;font:12px 'IBM Plex Mono',monospace;white-space:pre-wrap;word-break:break-all}
+.goal:not(.done) .chk{color:var(--mute)}.goal.done .chk{color:#fff}
+
+.why{margin-top:8px;padding:8px 10px;background:#f0f9ff;border-left:3px solid #0284c7;font-size:13px;line-height:1.6}
+.parts{margin-top:8px;font-size:12.5px;border-collapse:collapse;width:100%}.parts td{padding:3px 6px;border-top:1px solid var(--line);vertical-align:top}
+.parts code{font:12px 'IBM Plex Mono',monospace;background:#0b1220;color:#d6e2f0;padding:1px 6px;border-radius:4px;white-space:nowrap}
+.cheat{margin:10px 0;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:13px}.cheat summary{cursor:pointer;font-weight:600}

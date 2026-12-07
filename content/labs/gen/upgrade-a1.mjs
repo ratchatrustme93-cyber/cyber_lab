@@ -26,7 +26,7 @@ const ph = () => `<?php // ${pick(['cart', 'order', 'user', 'mail', 'search'])} 
   lab.files.push({ path: '/home/somchai/.env.example', owner: 'somchai', group: 'somchai', mode: '644', content: 'DB_USER=\nDB_PASS=\n' })
   const ww = lab.files.filter((f) => f.type !== 'd' && f.path.startsWith('/home/somchai') && (parseInt(f.mode, 8) & 2)).length
   console.log('A1-L01', { files: lab.files.length, passwd: merged.length, ww })
-  lab.goals.push({ id: 'q2', text: 'คำถามเพิ่ม: ใน /home/somchai มีไฟล์ปกติ (ไม่นับโฟลเดอร์) ที่ใครก็เขียนได้กี่ไฟล์ ตอนนี้ก่อนแก้อะไร (นับก่อนลงมือแก้) (find /home/somchai -type f -perm -002 | wc -l)', check: { type: 'answer', accept: [String(ww)] }, hints: ['find /home/somchai -type f -perm -002', 'ต่อท้ายด้วย | wc -l', 'โฟลเดอร์ open-folder เป็น 777 แต่ -type f ไม่นับ'] },
+  lab.goals.push({ id: 'q2', text: 'คำถามเพิ่ม: ใน /home/somchai มีไฟล์ปกติ (ไม่นับโฟลเดอร์) ที่ใครก็เขียนได้กี่ไฟล์ (นับตอนนี้ ก่อนที่คุณจะลงมือแก้สิทธิ์อะไร เพราะการแก้ทำให้จำนวนเปลี่ยน) (find /home/somchai -type f -perm -002 | wc -l)', check: { type: 'answer', accept: [String(ww)] }, hints: ['find /home/somchai -type f -perm -002', 'ต่อท้ายด้วย | wc -l', 'โฟลเดอร์ open-folder เป็น 777 แต่ -type f ไม่นับ'] },
     { id: 'q3', text: 'คำถามเพิ่ม: ไฟล์ .env.example เป็น 644 ถือเป็นช่องโหว่หรือไม่ (ตอบ ใช่ หรือ ไม่ใช่) — ดูเนื้อหาในไฟล์', check: { type: 'answer', accept: ['ไม่ใช่', 'ไม่', 'no'] }, hints: ['cat /home/somchai/.env.example', 'ไม่มีรหัสผ่านจริง เป็นแม่แบบ', '.env จริง (666 มีรหัส) คือปัญหา แต่ .env.example เปิดอ่านได้ปกติ'] })
   lab.story += ' (เซิร์ฟเวอร์จริงมีผู้ใช้ระบบหลายสิบบัญชีและไฟล์งานจำนวนมาก ต้องแยกของจริงออกจากสิ่งที่ปกติ)'
   fs.writeFileSync(path.join(D, '../A1-L01.json'), JSON.stringify(lab))
@@ -59,15 +59,20 @@ const ph = () => `<?php // ${pick(['cart', 'order', 'user', 'mail', 'search'])} 
   const top = Object.entries(byIp).sort((a, b) => b[1] - a[1])[0]
   console.log('A1-L02', { auth: all.length, fails: fails.length, top, files: lab.files.length })
   G(lab, 'q2').check.accept = [String(fails.length)]; G(lab, 'q3').check.accept = [top[0]]
-  G(lab, 'q3').text = 'คำถาม: IP ไหนพยายาม login ผิดมากที่สุด (ยังไม่ต้องสรุปว่าเป็นผู้บุก ดูข้อต่อไป)'
-  G(lab, 'q3').hints = ['grep Failed ไฟล์ | awk \'{print $(NF-3)}\' | sort | uniq -c | sort -rn | head', 'หรือ cut/awk ตามที่เรียน', 'เมื่อเห็นแล้วลอง grep Accepted ด้วย IP นั้น']
-  G(lab, 'q4').text = 'คำถาม: มี IP ภายนอกที่ล้มเหลวแล้ว "login สำเร็จ (Accepted)" หรือไม่ — IP นั้นสำเร็จในชื่อบัญชีใด (ตอบชื่อบัญชี) — ไม่ใช่ IP ที่ล้มเหลวมากสุดเสมอไป'
-  G(lab, 'q4').hints = ['grep Accepted /var/log/auth.log | grep -v 192.168', 'ดูบรรทัดที่เป็น IP ภายนอก', 'ตรวจ IP ของ q3 ด้วยว่ามี Accepted ไหม']
+  G(lab, 'q3').text = 'คำถาม: IP ใดล้มเหลว (Failed password) มากที่สุดในไฟล์ log'
+  G(lab, 'q3').hints = ["grep Failed /var/log/auth.log | awk '{print $(NF-3)}' | sort | uniq -c | sort -rn | head", 'IP อยู่ก่อนคำว่า port ในแต่ละบรรทัด', 'เลขหน้า = จำนวนครั้ง อันดับแรกคือคำตอบ']
+  G(lab, 'q4').text = 'คำถาม: IP ภายนอกที่ล็อกอินสำเร็จ (บรรทัด Accepted) ใช้ชื่อบัญชีอะไร (ตอบชื่อบัญชี)'
+  G(lab, 'q4').hints = ['grep Accepted /var/log/auth.log | grep -v 192.168', 'IP ที่ไม่ขึ้นต้นด้วย 192.168 คือ IP ภายนอก', 'ชื่อบัญชีอยู่หลังคำว่า "for"']
   const i4 = lab.goals.findIndex((g) => g.id === 'q4')
-  lab.goals.splice(i4 + 1, 0,
-    { id: 'q6', text: 'คำถามเพิ่ม: IP ใดที่ล้มเหลวแล้วสำเร็จจากภายนอก (ผู้บุกจริง) ตอบเป็น IP', check: { type: 'answer', accept: ['203.0.113.45'] }, hints: ['grep Accepted /var/log/auth.log | grep -v 192.168', 'IP ภายนอกที่ปรากฏในบรรทัด Accepted', 'ตามต่อด้วย grep 203.0.113.45 /var/log/auth.log | head'] },
-    { id: 'q7', text: `คำถามเพิ่ม: ${top[0]} ล้มเหลว ${top[1]} ครั้ง แต่เคยสำเร็จ (Accepted) หรือไม่ (ตอบ เคย หรือ ไม่เคย)`, check: { type: 'answer', accept: ['ไม่เคย'] }, hints: [`grep ${top[0]} /var/log/auth.log | grep Accepted`, 'ถ้าไม่มีผลลัพธ์ = ไม่เคย', 'สแกนเนอร์ที่ไม่เคยเข้าได้ ให้บล็อก/เฝ้าดูแต่ไม่ใช่เหตุร้ายแรงที่สุด'] })
+  lab.goals.splice(i4, 1)  // ย้าย q4 ไปไว้หลัง q6 เพื่อให้เรียงเป็นขั้นตอน
+  const q4goal = G(lab, 'q4') || null
+  const orderedQ4 = { id: 'q4', text: 'คำถาม: IP ภายนอกที่ล็อกอินสำเร็จ (บรรทัด Accepted) ใช้ชื่อบัญชีอะไร (ตอบชื่อบัญชี)', check: { type: 'answer', accept: ['nong'] }, hints: ['grep Accepted /var/log/auth.log | grep -v 192.168', 'IP ที่ไม่ขึ้นต้นด้วย 192.168 คือ IP ภายนอก', 'ชื่อบัญชีอยู่หลังคำว่า for'] }
+  const i3 = lab.goals.findIndex((g) => g.id === 'q3')
+  lab.goals.splice(i3 + 1, 0,
+    { id: 'q7', text: 'คำถาม: IP ที่ล้มเหลวมากที่สุด (จากข้อก่อนหน้า) เคยล็อกอินสำเร็จ (Accepted) หรือไม่ (ตอบ เคย หรือ ไม่เคย)', check: { type: 'answer', accept: ['ไม่เคย'] }, hints: ['grep Accepted /var/log/auth.log | grep IPที่ได้จากข้อก่อน', 'ถ้าไม่มีผลลัพธ์ = ไม่เคย', 'สแกนเนอร์ที่ไม่เคยเข้าได้ ไม่ใช่ผู้บุกที่น่ากังวลที่สุด'] },
+    { id: 'q6', text: 'คำถาม: ดูบรรทัด Accepted ที่มาจากภายนอก (ไม่ใช่ 192.168.x.x) แล้วตอบว่า IP ใดคือผู้บุกจริง (ตอบเป็น IP)', check: { type: 'answer', accept: ['203.0.113.45'] }, hints: ['grep Accepted /var/log/auth.log | grep -v 192.168', 'IP ภายนอกที่ปรากฏในบรรทัด Accepted', 'ลองตามต่อด้วย grep IPนั้น /var/log/auth.log | head'] },
+    orderedQ4)
   G(lab, 'q5').text = 'คำถาม: path เต็มของ web shell คืออะไร (grep -r eval อาจเจอไฟล์ที่ไม่ใช่ เช่น retrieval.php — ต้องเปิดดูเนื้อหา)'
-  lab.story += ' (ล็อกและเว็บไซต์เป็นของจริงขนาดใหญ่ มีสแกนเนอร์ ผู้ใช้ปกติ และไฟล์ที่ดูน่าสงสัยแต่ไม่ใช่)'
+  lab.story += ' หมายเหตุ: log และเว็บไซต์ในโจทย์นี้มีข้อมูลปกติปนอยู่เยอะ รวมถึงสแกนเนอร์ที่เข้าไม่ได้และไฟล์ที่ดูน่าสงสัยแต่ไม่ใช่ จึงต้องตรวจให้แน่ใจก่อนสรุป'
   fs.writeFileSync(path.join(D, '../A1-L02.json'), JSON.stringify(lab))
 }

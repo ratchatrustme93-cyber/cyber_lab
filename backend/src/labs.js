@@ -64,12 +64,13 @@ function view(s, extra = {}) {
   const goals = s.lab.goals.map((g) => ({
     id: g.id, text: g.text, kind: g.check.type === 'answer' ? 'question' : 'task',
     done: s.prior.has(g.id) || check(s.st, g), hintLevel: s.st.hints[g.id] ?? 0, hintTotal: g.hints.length,
-    hints: g.hints.slice(0, s.st.hints[g.id] ?? 0),
+    hints: g.hints.slice(0, s.st.hints[g.id] ?? 0), why: g.why || null,
+    parts: (s.prior.has(g.id) || check(s.st, g) || (s.st.hints[g.id] ?? 0) >= g.hints.length) ? g.parts || null : null,
   }))
   const complete = goals.every((g) => g.done)
   return {
     sessionId: s.id,
-    lab: { id: s.lab.id, title: s.lab.title, story: s.lab.story, minutes: s.lab.minutes, level: s.lab.level },
+    lab: { id: s.lab.id, title: s.lab.title, story: s.lab.story, minutes: s.lab.minutes, level: s.lab.level, cheat: s.lab.cheat || null },
     prompt: s.st.input ? s.st.input.label : promptOf(s.st), hidden: !!s.st.input?.hidden,
     goals, complete, debrief: complete ? s.lab.debrief : null, hintsUsed: s.st.hintsUsed, ...extra,
   }
