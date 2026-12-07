@@ -102,3 +102,28 @@ model WorkbenchDone {
 
   @@id([userId, setId, qid])
 }
+
+model Bookmark {
+  userId    Int
+  lessonId  String
+  createdAt DateTime @default(now())
+
+  @@id([userId, lessonId])
+}
+
+model QuizMiss {
+  userId   Int
+  lessonId String
+  qid      String
+  at       DateTime @default(now())
+
+  @@id([userId, lessonId, qid])
+}
+
+model EthicsAck {
+  userId     Int
+  version    Int
+  acceptedAt DateTime @default(now())
+
+  @@id([userId, version])
+}

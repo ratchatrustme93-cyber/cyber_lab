@@ -24,12 +24,12 @@ export default function Cards() {
   const c = q[0]
   const pct = log && log.week ? Math.round((log.weekOk / log.week) * 100) : 0
   return (
-    <>
+    <div className="cardspage">
       <h1>Flashcard</h1>
       <p className="sub">ทบทวนตามระบบ Leitner — ตอบได้จะห่างขึ้น ตอบไม่ได้จะกลับมาเร็ว</p>
-      <div className="row" style={{ marginBottom: 14 }}>
-        <button className={'btn sm ' + (tab === 'review' ? '' : 'ghost')} onClick={() => setTab('review')}>ทบทวน</button>
-        <button className={'btn sm ' + (tab === 'log' ? '' : 'ghost')} onClick={() => setTab('log')}>ประวัติการทบทวน</button>
+      <div className="tabs">
+        <button className={tab === 'review' ? 'on' : ''} onClick={() => setTab('review')}>ทบทวน</button>
+        <button className={tab === 'log' ? 'on' : ''} onClick={() => setTab('log')}>ประวัติการทบทวน</button>
       </div>
 
       {tab === 'review' && (
@@ -41,13 +41,13 @@ export default function Cards() {
           {ready && !c && <div className="card"><b>ไม่มีการ์ดที่ต้องทบทวนในชุดนี้ตอนนี้</b><span className="say">เรียนบทใหม่ หรือสลับไปชุดอื่น</span></div>}
           {c && (
             <>
-              <p className="sub">เหลือ {q.length} ใบในรอบนี้ · ชุด: {c.lessonId === 'LOG' ? 'Log และ Event ID' : 'บท ' + c.lessonId} · กล่อง {c.box}/5</p>
+              <div className="cardmeta"><span>เหลือ {q.length} ใบในรอบนี้</span><span>{c.lessonId === 'LOG' ? 'Log และ Event ID' : 'บท ' + c.lessonId} · กล่อง {c.box}/5</span></div>
               <div className="card">
                 <div className="en">{c.en}</div>
                 <div className="say">อ่านว่า {c.say}</div>
-                {show ? (<><div>{c.th}</div><i className="say">{c.example}</i></>) : null}
+                {show ? (<><div className="meaning">{c.th}</div><i className="say">{c.example}</i></>) : null}
               </div>
-              <div className="row" style={{ marginTop: 14, justifyContent: 'center' }}>
+              <div className="row actions">
                 {!show ? <button className="btn" onClick={() => setShow(true)}>ดูความหมาย</button> : (
                   <>
                     <button className="btn ghost" onClick={() => answer(false)}>ยังจำไม่ได้</button>
@@ -78,6 +78,6 @@ export default function Cards() {
           </>
         )
       )}
-    </>
+    </div>
   )
 }

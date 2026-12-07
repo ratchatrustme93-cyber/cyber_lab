@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import { get } from '../api.js'
 
 const PHASES = {
-  A: ['Phase A — Foundations (พื้นฐาน)', '#0f766e'],
+  A: ['Phase A — Foundations (พื้นฐาน)', '#64748b'],
   B: ['Phase B — Blue Team (ป้องกัน)', '#1d4ed8'],
   C: ['Phase C — Red Team (โจมตีใน lab)', '#b42318'],
   D: ['Phase D — Purple Team (ผสาน)', '#6d28d9'],
@@ -49,7 +49,7 @@ export default function Dashboard() {
               {m.lessons.map((l) => (
                 <div className="lesson-row" key={l.id}>
                   {l.planned ? <span className="soon">{l.id} · {l.title}</span> : <Link to={`/lesson/${l.id}`}>{l.title}</Link>}
-                  <span className="m">{l.planned ? 'กำลังจะมา' : l.done ? <span className="tag">เรียนแล้ว</span> : `${l.minutes} นาที`}</span>
+                  <span className="m">{l.planned ? 'กำลังจะมา' : l.done ? <span className="tag ok">เรียนแล้ว</span> : `${l.minutes} นาที`}</span>
                 </div>
               ))}
             </details>

@@ -56,6 +56,7 @@ print(re.findall(r"\b[a-fA-F0-9]{64}\b", t))
 - **Technique (เทคนิค):** วิธีบรรลุเป้า เช่น T1566 Phishing, T1053 Scheduled Task/Job, T1110 Brute Force
 - **Procedure (ขั้นตอนเฉพาะ):** วิธีที่กลุ่มหนึ่งทำจริง เช่น "สร้าง cron ที่ดาวน์โหลดสคริปต์จาก /tmp ทุก 5 นาทีเรียก Python reverse shell" (เหมือน A3-L01/A2-L01 ที่คุณฝึก)
 **ตัวอย่างเทียบ:**
+
 | สถานการณ์ | IOC | TTP |
 |---|---|---|
 | Brute force SSH (B2-02) | IP 203.0.113.50 | T1110: ล้มเหลวจำนวนมากแล้ว Accepted |

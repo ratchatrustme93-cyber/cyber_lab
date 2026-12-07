@@ -1,0 +1,16 @@
+{
+  "name": "cyber-lab-academy",
+  "version": "0.1.0",
+  "private": true,
+  "description": "รันทั้ง backend และ frontend ด้วยคำสั่งเดียว: npm run dev",
+  "scripts": {
+    "dev": "concurrently -n backend,frontend -c green,cyan \"npm:dev:backend\" \"npm:dev:frontend\"",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "db:push": "npm --prefix backend run db:push"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

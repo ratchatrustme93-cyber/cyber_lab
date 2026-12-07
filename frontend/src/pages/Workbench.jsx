@@ -15,7 +15,7 @@ function Timeline({ lines, range, setRange }) {
       <svg viewBox={`0 0 ${counts.length * 4} 60`} preserveAspectRatio="none" width="100%" height="60">
         {counts.map((c, i) => {
           const on = range && i * BUCKET >= range[0] && i * BUCKET < range[1]
-          return <rect key={i} x={i * 4} y={58 - (c / max) * 56} width="3.2" height={Math.max(0.6, (c / max) * 56)} fill={on ? '#b42318' : '#0f766e'} opacity={range && !on ? 0.35 : 1}
+          return <rect key={i} x={i * 4} y={58 - (c / max) * 56} width="3.2" height={Math.max(0.6, (c / max) * 56)} fill={on ? '#e5484d' : 'var(--accent)'} opacity={range && !on ? 0.35 : 1}
             onClick={() => setRange(range && range[0] === i * BUCKET ? null : [i * BUCKET, (i + 1) * BUCKET])} style={{ cursor: 'pointer' }}><title>{hhmm(i * BUCKET)} · {c} บรรทัด</title></rect>
         })}
       </svg>
@@ -73,7 +73,7 @@ export default function Workbench() {
       <div className="row" style={{ marginBottom: 10 }}>
         {sets.map((x, i) => <button key={x.id} className={'chip' + (i === cur ? ' on' : '')} onClick={() => setCur(i)}>{x.title} <span className="m">{x.questions.filter((q) => q.done).length}/{x.questions.length}</span></button>)}
       </div>
-      <p className="story">{s.story}</p>
+      <div className="brief"><b>สถานการณ์</b>{s.story}</div>
       <div className="wbgrid">
         <section className="wbmain">
           <div className="row" style={{ marginBottom: 6 }}>
@@ -102,9 +102,9 @@ export default function Workbench() {
         </section>
         <aside className="wbside">
           <div className="row" style={{ justifyContent: 'space-between' }}><b>คำถาม</b><span className="tag">{score}/{full} คะแนน</span></div>
-          {s.questions.map((q) => (
+          {s.questions.map((q, n) => (
             <div className={'goal' + (q.done ? ' done' : '')} key={q.id}>
-              <div className="gtext"><span className="chk">{q.done ? '✓' : ''}</span>{q.text}</div>
+              <div className="gtext"><span className="chk">{q.done ? '✓' : n + 1}</span>{q.text}</div>
               {!q.done && (
                 <div className="row" style={{ marginTop: 6 }}>
                   <input className="txt" value={ans[q.id] ?? ''} onChange={(e) => setAns({ ...ans, [q.id]: e.target.value })} onKeyDown={(e) => e.key === 'Enter' && submit(q)} placeholder="คำตอบ" maxLength={100} />
@@ -117,7 +117,7 @@ export default function Workbench() {
           ))}
           <div className="row" style={{ justifyContent: 'space-between', marginTop: 14 }}><b>IOC ที่ทำเครื่องหมาย ({iocs.length})</b>
             {iocs.length > 0 && <button className="link" onClick={() => navigator.clipboard?.writeText(iocs.join('\n'))}>คัดลอก</button>}</div>
-          {iocs.length === 0 && <p className="soon">คลิกบรรทัดใน log แล้วเลือกค่าที่จะเก็บ</p>}
+          {iocs.length === 0 && <p className="soon empty">คลิกบรรทัดใน log แล้วเลือกค่าที่จะเก็บ</p>}
           <div className="row" style={{ gap: 6 }}>
             {iocs.map((t) => <button key={t} className="chip" title="ลบ" onClick={() => saveIocs(iocs.filter((x) => x !== t))}>{t} ×</button>)}
           </div>

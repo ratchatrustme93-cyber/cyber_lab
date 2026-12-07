@@ -6,6 +6,7 @@ import { PrismaClient } from '@prisma/client'
 import { loadModules, loadLesson, allGlossary, ID_RE, loadWorkbench, readLogFile } from './content.js'
 import * as labs from './labs.js'
 import { authRouter, requireAuth, csrfGuard } from './auth.js'
+import { featureRouter } from './features.js'
 
 const prisma = new PrismaClient()
 const app = express()
@@ -21,6 +22,7 @@ app.get('/api/health', (_req, res) => res.json({ ok: true }))
 app.use('/api/auth', authRouter(prisma))
 // ทุก route ต่อจากนี้ต้อง login
 app.use('/api', requireAuth(prisma))
+app.use('/api', featureRouter(prisma))
 
 app.get('/api/modules', async (req, res) => {
   const done = new Set((await prisma.lessonProgress.findMany({ where: { userId: req.user.id } })).map((p) => p.lessonId))

@@ -3,6 +3,7 @@ import { useParams, Link } from 'react-router-dom'
 import ReactMarkdown from 'react-markdown'
 import remarkGfm from 'remark-gfm'
 import { get, send } from '../api.js'
+import { rehypeTerms, TermArea } from '../components/terms.jsx'
 
 
 export default function Lesson() {
@@ -14,6 +15,10 @@ export default function Lesson() {
   const [pct, setPct] = useState(0)
   const artRef = useRef(null)
   const [order, setOrder] = useState([])
+  const [terms, setTerms] = useState([])
+  const [marked, setMarked] = useState(false)
+  useEffect(() => { get('/api/glossary').then(setTerms).catch(() => {}) }, [])
+  useEffect(() => { setMarked(false); get('/api/bookmarks').then((b) => setMarked(b.some((x) => x.lessonId === id))).catch(() => {}) }, [id])
   useEffect(() => { get('/api/modules').then((m) => setOrder(m.flatMap((x) => x.lessons).filter((x) => !x.planned))) }, [id])
 
   useEffect(() => {
@@ -38,6 +43,9 @@ export default function Lesson() {
   const idx = order.findIndex((x) => x.id === id)
   const prev = idx > 0 ? order[idx - 1] : null, nxt = idx >= 0 ? order[idx + 1] : null
   const heads = [...l.body.matchAll(/^## (.+)$/gm)].map((m) => m[1])
+  // ศัพท์ของบทนี้มาก่อน แล้วค่อยศัพท์จากบทอื่น
+  const plugin = rehypeTerms([...(l.glossary ?? []), ...terms.filter((t) => t.lessonId !== 'LOG')])
+  const bookmark = async () => { const r = await send(`/api/bookmarks/${id}`, 'POST', { on: !marked }); setMarked(r.on) }
   const toggle = async () => { const r = await send(`/api/lessons/${id}/toggle`, 'POST'); setL({ ...l, done: r.done }) }
   const saveNote = async () => { await send(`/api/notes/${id}`, 'PUT', { body: note }); setSaved(true); setTimeout(() => setSaved(false), 1500) }
 
@@ -46,9 +54,14 @@ export default function Lesson() {
       <div className="read-progress"><span style={{ width: pct + '%' }} /></div>
       <p className="sub"><Link to="/">← หลักสูตร</Link> · {l.id} · อ่านประมาณ {l.minutes} นาที</p>
       <h1>{l.title}</h1>
+      <div className="row lessonbar">
+        <button className={'chip' + (marked ? ' on' : '')} aria-pressed={marked} onClick={bookmark}>{marked ? 'คั่นไว้แล้ว' : 'คั่นบทนี้'}</button>
+        <Link className="chip" to={`/quiz/${l.id}`}>ทำ Quiz</Link>
+        <span className="soon">ชี้หรือแตะคำที่ขีดเส้นประเพื่อดูคำแปล</span>
+      </div>
       {heads.length > 2 && <div className="outline"><b>ในบทนี้</b> {heads.join(' · ')}</div>}
-      <article className="prose" ref={artRef}>
-        <ReactMarkdown remarkPlugins={[remarkGfm]}>{l.body}</ReactMarkdown>
+      <TermArea className="prose" innerRef={artRef}>
+        <ReactMarkdown remarkPlugins={[remarkGfm]} rehypePlugins={[plugin]}>{l.body}</ReactMarkdown>
 
         {l.glossary?.length > 0 && (
           <>
@@ -64,7 +77,8 @@ export default function Lesson() {
           </>
         )}
         {l.sources?.length > 0 && <p className="soon">อ้างอิง: {l.sources.join(' · ')}</p>}
-      </article>
+      </TermArea>
+      <p><Link className="btn ghost" to={`/quiz/${l.id}`}>ทำ Quiz ท้ายบท</Link></p>
       {l.lab && (
         <div className="win" style={{ margin: '20px 0' }}>
           <b>พร้อมลองจริงแล้ว</b>

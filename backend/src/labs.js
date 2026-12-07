@@ -70,7 +70,7 @@ function view(s, extra = {}) {
   const complete = goals.every((g) => g.done)
   return {
     sessionId: s.id,
-    lab: { id: s.lab.id, title: s.lab.title, story: s.lab.story, minutes: s.lab.minutes, level: s.lab.level, cheat: s.lab.cheat || null },
+    lab: { id: s.lab.id, title: s.lab.title, story: s.lab.story, minutes: s.lab.minutes, level: s.lab.level, cheat: s.lab.cheat || null, login: !!s.st.hasLogin },
     prompt: s.st.input ? s.st.input.label : promptOf(s.st), hidden: !!s.st.input?.hidden,
     goals, complete, debrief: complete ? s.lab.debrief : null, hintsUsed: s.st.hintsUsed, ...extra,
   }

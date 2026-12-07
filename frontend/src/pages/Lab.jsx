@@ -1,17 +1,18 @@
 import { useEffect, useState } from 'react'
-import { useParams, Link } from 'react-router-dom'
+import { useParams, Link, useNavigate } from 'react-router-dom'
 import { send } from '../api.js'
 import Terminal from '../components/Terminal.jsx'
 
 export default function Lab() {
   const { id } = useParams()
+  const nav = useNavigate()
   const [v, setV] = useState(null)
   const [err, setErr] = useState(false)
   const [ans, setAns] = useState({}); const [wrong, setWrong] = useState(null)
   const [rk, setRk] = useState(0)
   const [showAll, setShowAll] = useState(false)
 
-  useEffect(() => { setV(null); setErr(false); send(`/api/labs/${id}/start`, 'POST').then(setV).catch(() => setErr(true)) }, [id])
+  useEffect(() => { setV(null); setErr(false); send(`/api/labs/${id}/start`, 'POST').then(setV).catch((e) => (e.message === 'ethics' ? nav(`/ethics?next=${id}`, { replace: true }) : setErr(true))) }, [id])
   if (err) return <p>ไม่พบ lab นี้ · <Link to="/labs">กลับรายการ lab</Link></p>
   if (!v) return <p>กำลังเตรียม lab…</p>
 
@@ -29,17 +30,19 @@ export default function Lab() {
 
   return (
     <>
-      <p className="sub"><Link to="/labs">← Lab ทั้งหมด</Link> · {v.lab.id} · ระดับ{v.lab.level}</p>
-      <h1>{v.lab.title}</h1>
-      <details className="story" open><summary>อ่านโจทย์</summary><p>{v.lab.story}</p></details>
-      <div className="howto">
-        <b>วิธีเล่น (4 ขั้น)</b>
-        <ol>
-          <li><b>ซ้าย</b> คือรายการสิ่งที่ต้องทำ ทำทีละข้อจากบนลงล่าง ข้อที่กำลังทำจะมีกรอบสีเขียว</li>
-          <li><b>ขวา</b> คือเทอร์มินัลจำลอง คลิกในกรอบดำแล้วพิมพ์ได้เลย (ไม่กระทบเครื่องจริง)</li>
-          <li>ข้อแรกคือ <b>ล็อกอิน</b>: พิมพ์ชื่อผู้ใช้ กด Enter แล้วพิมพ์รหัสผ่านที่ระบุในโจทย์ กด Enter (ตอนพิมพ์รหัสจะไม่เห็นตัวอักษร เป็นเรื่องปกติ)</li>
-          <li>ข้อ <b>"คำถาม"</b>: พิมพ์คำสั่งหาคำตอบในเทอร์มินัล แล้วเอาคำตอบมาพิมพ์ใต้ข้อนั้นฝั่งซ้าย กด "ตอบ" ถ้าติดกด "ขอคำใบ้" ใบ้แรกเป็นแนวทางกว้างๆ ใบ้สุดท้ายเกือบบอกคำสั่งตรงๆ</li>
-        </ol>
+      <div className="labhead">
+        <p className="sub"><Link to="/labs">← Lab ทั้งหมด</Link> · {v.lab.id} · ระดับ{v.lab.level}</p>
+        <h1>{v.lab.title}</h1>
+        <details className="story"><summary>อ่านโจทย์</summary><p>{v.lab.story}</p></details>
+        <details className="howto">
+          <summary>วิธีเล่น ({v.lab.login ? 4 : 3} ขั้น)</summary>
+          <ol>
+            <li><b>ซ้าย</b> คือรายการสิ่งที่ต้องทำ ทำทีละข้อจากบนลงล่าง ข้อที่กำลังทำจะมีกรอบสีเขียว</li>
+            <li><b>ขวา</b> คือเทอร์มินัลจำลอง คลิกในกรอบดำแล้วพิมพ์ได้เลย (ไม่กระทบเครื่องจริง)</li>
+            {v.lab.login && <li>ข้อแรกคือ <b>ล็อกอิน</b>: พิมพ์ชื่อผู้ใช้ กด Enter แล้วพิมพ์รหัสผ่านที่ระบุในโจทย์ กด Enter (ตอนพิมพ์รหัสจะไม่เห็นตัวอักษร เป็นเรื่องปกติ)</li>}
+            <li>ข้อ <b>"คำถาม"</b>: พิมพ์คำสั่งหาคำตอบในเทอร์มินัล แล้วเอาคำตอบมาพิมพ์ใต้ข้อนั้นฝั่งซ้าย กด "ตอบ" ถ้าติดกด "ขอคำใบ้" ใบ้แรกเป็นแนวทางกว้างๆ ใบ้สุดท้ายเกือบบอกคำสั่งตรงๆ</li>
+          </ol>
+        </details>
       </div>
       <div className="labgrid">
         <section>

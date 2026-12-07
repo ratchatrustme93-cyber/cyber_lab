@@ -1,0 +1,104 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// บทเรียนที่เรียนจบแล้ว / completed lessons
+model LessonProgress {
+  userId      Int      @default(0)
+  lessonId    String
+  completedAt DateTime @default(now())
+
+  @@id([userId, lessonId])
+}
+
+// โน้ตส่วนตัวต่อบท / personal notes per lesson
+model Note {
+  userId    Int      @default(0)
+  lessonId  String
+  body      String
+  updatedAt DateTime @updatedAt
+
+  @@id([userId, lessonId])
+}
+
+// คลังศัพท์ + flashcard (SRS แบบ Leitner) / glossary + flashcards
+model GlossaryTerm {
+  id       Int      @id @default(autoincrement())
+  userId   Int      @default(0)
+  en       String
+  say      String   // คำอ่านภาษาไทย
+  th       String
+  example  String   @default("")
+  lessonId String
+  box      Int      @default(1)      // Leitner box 1..5
+  dueAt    DateTime @default(now())
+  seen     Int      @default(0)
+
+  @@unique([userId, lessonId, en])
+  @@index([userId, dueAt])
+}
+
+// lab ที่ทำผ่านแล้ว / completed labs
+model LabResult {
+  userId      Int      @default(0)
+  labId       String
+  hintsUsed   Int      @default(0)
+  completedAt DateTime @default(now())
+
+  @@id([userId, labId])
+}
+
+// บัญชีผู้เรียน (ชื่อผู้ใช้ = ชื่อบัญชีในเทอร์มินัลจำลอง)
+model User {
+  id          Int           @id @default(autoincrement())
+  username    String        @unique
+  displayName String
+  passHash    String
+  createdAt   DateTime      @default(now())
+  sessions    AuthSession[]
+}
+
+model AuthSession {
+  id        String   @id // sha256(token)
+  userId    Int
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  expiresAt DateTime
+
+  @@index([userId])
+}
+
+model LabGoalDone {
+  userId Int
+  labId  String
+  goalId String
+  doneAt DateTime @default(now())
+
+  @@id([userId, labId, goalId])
+}
+
+model ReviewLog {
+  id      Int      @id @default(autoincrement())
+  userId  Int
+  termId  Int
+  deck    String
+  en      String
+  correct Boolean
+  box     Int
+  at      DateTime @default(now())
+
+  @@index([userId, at])
+}
+
+model WorkbenchDone {
+  userId Int
+  setId  String
+  qid    String
+  doneAt DateTime @default(now())
+
+  @@id([userId, setId, qid])
+}
